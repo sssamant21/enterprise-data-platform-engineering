@@ -1,0 +1,6 @@
+2026-12-03 America/New_York | Windows | Python 3.13.15
+V01: Relative navigation checked against the source chapter and planned commit paths.
+V02: Author checked terminology against W3C Data Cube and PROV-DM. Independent review pending.
+V03/V04: Python parsed and executed snapshot.py. python -B snapshot.py printed "On hand: 73 each". python -B -m unittest -v snapshot ran 6 tests, OK.
+V05: Tests cover invalid counts, unknown definitions, duplicate delivery, conflict rejection, corrected replay, and missing versus zero. Directory contained only snapshot.py after execution. Registry access controls, real warehouse reconciliation, multi-SKU processing, and persistent recovery are outside the local lab.
+V06: Independent technical review and publication approval pending.
