@@ -1,12 +1,12 @@
 # Manuscript progress
 
-Updated 2026-12-03 | Version 0.1
+Updated 2026-12-04 | Version 0.1
 
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 3 / 180 |
-| Local runtime labs | 3 executed; 14 unit tests passed across the three labs |
+| Draft manuscripts | 4 / 180 |
+| Local runtime labs | 4 executed; 18 unit tests passed across the four labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -16,4 +16,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 003](chapters/003-data-information-metadata-and-semantics.md) is drafted. Its [lab evidence](labs/chapter-003/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 004 — Operational, transactional and analytical workloads.
+[Chapter 004](chapters/004-operational-transactional-and-analytical-workloads.md) is drafted. Its [lab evidence](labs/chapter-004/VALIDATION.txt) records four passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 005 — Search, caching and archival workloads.
