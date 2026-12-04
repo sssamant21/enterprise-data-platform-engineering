@@ -5,8 +5,8 @@ Updated 2026-12-04 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 7 / 180 |
-| Local runtime labs | 7 executed; 34 unit tests passed across the seven labs |
+| Draft manuscripts | 8 / 180 |
+| Local runtime labs | 8 executed; 38 unit tests passed across the eight labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -24,4 +24,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 007](chapters/007-platform-components-and-interfaces.md) is drafted. Its [lab evidence](labs/chapter-007/VALIDATION.txt) records five passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 008 — Distributed systems fundamentals.
+[Chapter 008](chapters/008-distributed-systems-fundamentals.md) is drafted. Its [lab evidence](labs/chapter-008/VALIDATION.txt) records four passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 009 — Cloud and on-premises deployment models.

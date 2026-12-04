@@ -1,0 +1,11 @@
+2026-12-04 America/New_York | Windows | Python 3.13.15
+V01: Relative chapter navigation targets Chapter 007, the lab instructions and this record.
+V02: Author consulted the Raft extended paper and AWS Builders' Library idempotent API guidance.
+V03/V04: python -B reserve.py executed and printed:
+outcome unknown
+retry: ('granted', 1)
+follower before catch-up: (0, 5)
+follower after catch-up: (1, 3)
+python -B -m unittest -v reserve: 4 tests ran, OK.
+V05: Injected lost request and lost reply; verified retry effects, changed-intent conflict, stale-read behavior and stable decline receipt. Only reserve.py remained after execution. No actual network, concurrent writes, disk persistence, authorization, election or quorum protocol was exercised.
+V06: Independent technical review and publication approval pending.
