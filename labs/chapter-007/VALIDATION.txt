@@ -1,0 +1,12 @@
+2026-12-04 America/New_York | Windows | Python 3.13.15
+V01: Chapter references Chapter 006, lab instructions and this execution record.
+V02: Author consulted OpenAPI 3.1.1 and CloudEvents 1.0.2. The payload is an application-specific example.
+V03/V04: python -B dock.py executed and printed:
+applied
+duplicate
+applied
+stale
+(3, 'closed')
+python -B -m unittest -v dock: 5 tests ran, OK.
+V05: Tested duplicate, late, conflicting and malformed deliveries, newer schema rejection and optional-field compatibility. Only dock.py remained in the lab directory. Authentication, broker replay, durable checkpoints, concurrent consumers and outage recovery were not exercised.
+V06: Independent technical review and publication approval pending.
