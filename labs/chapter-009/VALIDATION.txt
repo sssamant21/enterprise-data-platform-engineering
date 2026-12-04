@@ -1,0 +1,9 @@
+2026-12-04 America/New_York | Windows | Python 3.13.15
+V01: Chapter navigation targets Chapter 008, lab instructions and this record.
+V02: Author consulted NIST SP 800-145 and AWS shared responsibility documentation.
+V03/V04: python -B buffer_plan.py executed the example:
+Forwarding 10 MiB/s: Estimate(required_mib=3600, headroom_mib=496, drain_seconds=600)
+Forwarding 4 MiB/s: Estimate(required_mib=3600, headroom_mib=496, drain_seconds=None)
+python -B -m unittest -v buffer_plan: 6 tests ran, OK.
+V05: Model checked negative headroom and insufficient recovery throughput. Only buffer_plan.py remained in the lab directory. This arithmetic model did not exercise real links, power failure, cloud provisioning, restore procedures, access controls or billing.
+V06: Independent technical review and publication approval pending.
