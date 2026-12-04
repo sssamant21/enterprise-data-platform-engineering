@@ -1,0 +1,18 @@
+Python 3.13.5
+recent: 10.00 TB
+older_active: 0.00 TB
+archive: 40.00 TB
+online: 10.00 TB
+recent: 15.00 TB
+older_active: 3.50 TB
+archive: 31.50 TB
+online: 18.50 TB
+test_active_history (test_capacity.CapacityTests.test_active_history) ... ok
+test_baseline (test_capacity.CapacityTests.test_baseline) ... ok
+test_invalid_input (test_capacity.CapacityTests.test_invalid_input) ... ok
+test_no_archival (test_capacity.CapacityTests.test_no_archival) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
