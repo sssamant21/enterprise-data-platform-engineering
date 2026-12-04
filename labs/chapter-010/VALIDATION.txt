@@ -1,0 +1,9 @@
+2026-12-04 America/New_York | Windows | Python 3.13.15
+V01: Relative navigation targets Chapter 009, lab instructions and this record.
+V02: Author consulted SEI's ATAM report and Nygard's architecture decision record article.
+V03/V04: python -B decision.py executed and printed:
+Age limit 10s: ['replica']
+Age limit 30s: ['projection']
+python -B -m unittest -v decision: 6 tests ran, OK.
+V05: Exercised missing and invalid measurements, a no-feasible-option case, ties and changed constraints. Only decision.py remained in the lab directory. Production latency, cost, failure recovery and authorization were not measured.
+V06: Independent technical review and publication approval pending.
