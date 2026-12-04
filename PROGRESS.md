@@ -5,8 +5,8 @@ Updated 2026-12-04 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 4 / 180 |
-| Local runtime labs | 4 executed; 18 unit tests passed across the four labs |
+| Draft manuscripts | 5 / 180 |
+| Local runtime labs | 5 executed; 23 unit tests passed across the five labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -18,4 +18,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 004](chapters/004-operational-transactional-and-analytical-workloads.md) is drafted. Its [lab evidence](labs/chapter-004/VALIDATION.txt) records four passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 005 — Search, caching and archival workloads.
+[Chapter 005](chapters/005-search-caching-and-archival-workloads.md) is drafted. Its [lab evidence](labs/chapter-005/VALIDATION.txt) records five passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 006 — Data lifecycle from generation to destruction.

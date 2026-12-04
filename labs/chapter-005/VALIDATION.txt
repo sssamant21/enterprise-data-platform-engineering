@@ -1,0 +1,10 @@
+2026-12-04 America/New_York | Windows | Python 3.13.15
+V01: Relative links target Chapter 004, lab instructions and this evidence file.
+V02: Author consulted primary Elastic, Redis and Amazon S3 references. Independent review pending.
+V03/V04: python -B read_paths.py executed the published example and printed:
+Index before refresh: []
+First and second read: miss hit
+Restored revision 1: amber valve
+python -B -m unittest -v read_paths: 5 tests ran, OK.
+V05: Checked stale-term removal on rebuild, version-separated cache hits, cold refill, restored bytes, checksum mismatch and missing archive. Directory contained only read_paths.py after execution. External engines, asynchronous delivery, permissions, timed expiry and durability were not exercised.
+V06: Independent technical review and publication approval pending.
