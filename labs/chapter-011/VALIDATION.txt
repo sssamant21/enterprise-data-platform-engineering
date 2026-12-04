@@ -1,0 +1,10 @@
+2026-12-04 America/New_York | Windows | Python 3.13.15
+V01: Relative navigation targets Chapter 010, lab instructions and this record.
+V02: Author consulted Fowler on bounded contexts and Dehghani on domain-oriented data ownership.
+V03/V04: python -B ownership.py executed and printed:
+Published shortage: 4
+analytics: refresh and reconcile
+Rebuilt shortage: 2
+python -B -m unittest -v ownership: 6 tests ran, OK.
+V05: Checked routing for stale lineage, unavailable revisions, same-revision arithmetic discrepancy, identity mismatch and corrected rebuild. Only ownership.py remained in the lab directory. No external access controls, stream delivery, retention or organizational escalation were tested.
+V06: Independent technical review and publication approval pending.

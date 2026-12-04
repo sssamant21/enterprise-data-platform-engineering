@@ -5,8 +5,8 @@ Updated 2026-12-04 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 10 / 180 |
-| Local runtime labs | 10 executed; 50 unit tests passed across the ten labs |
+| Draft manuscripts | 11 / 180 |
+| Local runtime labs | 11 executed; 56 unit tests passed across the eleven labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -30,4 +30,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 010](chapters/010-requirements-constraints-and-architecture-trade-offs.md) is drafted. Its [lab evidence](labs/chapter-010/VALIDATION.txt) records six passing tests. All ten Part I chapters are drafted. Independent review and publication approval are pending.
 
-Next: Chapter 011 — Business domains and dataset ownership.
+[Chapter 011](chapters/011-business-domains-and-dataset-ownership.md) opens Part II. Its [lab evidence](labs/chapter-011/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 012 — Structured, semi-structured and unstructured data.
