@@ -1,0 +1,10 @@
+2026-12-05 America/New_York | Windows | Python 3.13.15
+V01: Relative navigation targets Chapter 018, lab instructions and this record.
+V02: Author consulted W3C DQV, PROV-DM and DCAT 3. The fixture uses a local manifest, not a standards serialization.
+V03/V04: python -B quality.py executed and printed:
+Published R1: 30 cartons
+Held R2: missing B, duplicate A
+Published runs: ['R1']
+python -B -m unittest -v quality: 6 tests ran, OK.
+V05: Tested failed publication preserving an earlier accepted run, corrected edition, duplicate-run replay and conflicting reuse. Only quality.py remained after execution. No durable catalog, concurrent publication, source accuracy checks or access controls were tested.
+V06: Independent technical review and publication approval pending.
