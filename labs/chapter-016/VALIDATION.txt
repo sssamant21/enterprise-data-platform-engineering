@@ -1,0 +1,9 @@
+2026-12-05 America/New_York | Windows | Python 3.13.15
+V01: Relative navigation targets Chapter 015, lab instructions and this record.
+V02: Author consulted MongoDB documentation on embedding, references and single-document atomicity.
+V03/V04: python -B dispatch.py executed and printed:
+Total scans: 3
+Embedded stations: ['sort', 'dock']
+python -B -m unittest -v dispatch: 6 tests ran, OK.
+V05: Tested replay, conflicting sequence, gap rejection and successful reconstruction from complete history. Only dispatch.py remained in the lab directory. Database writes, transaction isolation, permissions, failover and production load were not exercised.
+V06: Independent technical review and publication approval pending.
