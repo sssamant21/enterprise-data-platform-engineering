@@ -5,8 +5,8 @@ Updated 2026-12-04 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 12 / 180 |
-| Local runtime labs | 12 executed; 62 unit tests passed across the twelve labs |
+| Draft manuscripts | 13 / 180 |
+| Local runtime labs | 13 executed; 68 unit tests passed across the thirteen labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -34,4 +34,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 012](chapters/012-structured-semi-structured-and-unstructured-data.md) is drafted. Its [lab evidence](labs/chapter-012/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 013 — Data sensitivity and criticality.
+[Chapter 013](chapters/013-data-sensitivity-and-criticality.md) is drafted. Its [lab evidence](labs/chapter-013/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 014 — Entities, identifiers and master data.
