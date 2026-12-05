@@ -5,8 +5,8 @@ Updated 2026-12-04 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 11 / 180 |
-| Local runtime labs | 11 executed; 56 unit tests passed across the eleven labs |
+| Draft manuscripts | 12 / 180 |
+| Local runtime labs | 12 executed; 62 unit tests passed across the twelve labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -32,4 +32,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 011](chapters/011-business-domains-and-dataset-ownership.md) opens Part II. Its [lab evidence](labs/chapter-011/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 012 — Structured, semi-structured and unstructured data.
+[Chapter 012](chapters/012-structured-semi-structured-and-unstructured-data.md) is drafted. Its [lab evidence](labs/chapter-012/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 013 — Data sensitivity and criticality.

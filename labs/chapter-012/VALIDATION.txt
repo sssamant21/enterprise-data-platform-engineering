@@ -1,0 +1,9 @@
+2026-12-04 America/New_York | Windows | Python 3.13.15
+V01: Relative navigation targets Chapter 011, lab instructions and this record.
+V02: Author consulted RFC 4180 and RFC 8259 for interchange-format semantics.
+V03/V04: python -B inspection.py executed and printed:
+Inspection: I7 | readings: 2 | note: N7-v1
+Mean sensor temperature: 5.0 C
+python -B -m unittest -v inspection: 6 tests ran, OK.
+V05: Checked malformed or missing readings, duplicate sensor IDs, missing and corrupted evidence, recovery with original bytes, and schema compatibility. Only inspection.py remained in the lab directory. The lab starts after decoding; no wire parser, object store, access control or transactional publication was tested.
+V06: Independent technical review and publication approval pending.
