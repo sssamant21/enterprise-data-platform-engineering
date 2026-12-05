@@ -1,12 +1,12 @@
 # Manuscript progress
 
-Updated 2026-12-04 | Version 0.1
+Updated 2026-12-05 | Version 0.1
 
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 13 / 180 |
-| Local runtime labs | 13 executed; 68 unit tests passed across the thirteen labs |
+| Draft manuscripts | 14 / 180 |
+| Local runtime labs | 14 executed; 74 unit tests passed across the fourteen labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -36,4 +36,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 013](chapters/013-data-sensitivity-and-criticality.md) is drafted. Its [lab evidence](labs/chapter-013/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 014 — Entities, identifiers and master data.
+[Chapter 014](chapters/014-entities-identifiers-and-master-data.md) is drafted. Its [lab evidence](labs/chapter-014/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 015 — Relational modeling and normalization.

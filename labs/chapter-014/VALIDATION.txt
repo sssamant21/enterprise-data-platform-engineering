@@ -1,0 +1,10 @@
+2026-12-05 America/New_York | Windows | Python 3.13.15
+V01: Relative navigation targets Chapter 013, lab instructions and this record.
+V02: Author consulted RFC 9562 and GS1's Global Location Number overview. Local facility identifiers are synthetic.
+V03/V04: python -B identity.py executed and printed:
+2026-06-30 dispatch/007 -> F-A
+2026-07-01 dispatch/007 -> F-B
+2026-06-30 billing/007 -> F-C
+python -B -m unittest -v identity: 6 tests ran, OK.
+V05: Checked ambiguous intervals, invalid duration, unknown codes and exact reassignment boundaries. Only identity.py remained in the lab directory. No persistence, steward authorization, concurrent publication or production merge reversal was tested.
+V06: Independent technical review and publication approval pending.
