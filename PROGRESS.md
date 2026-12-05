@@ -5,8 +5,8 @@ Updated 2026-12-05 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 14 / 180 |
-| Local runtime labs | 14 executed; 74 unit tests passed across the fourteen labs |
+| Draft manuscripts | 15 / 180 |
+| Local runtime labs | 15 executed; 80 unit tests passed across the fifteen labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -38,4 +38,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 014](chapters/014-entities-identifiers-and-master-data.md) is drafted. Its [lab evidence](labs/chapter-014/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 015 — Relational modeling and normalization.
+[Chapter 015](chapters/015-relational-modeling-and-normalization.md) is drafted. Its [lab evidence](labs/chapter-015/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 016 — Document modeling and denormalization.
