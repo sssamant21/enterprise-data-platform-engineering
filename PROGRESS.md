@@ -5,8 +5,8 @@ Updated 2026-12-05 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 19 / 180 |
-| Local runtime labs | 19 executed; 105 unit tests passed across the nineteen labs |
+| Draft manuscripts | 20 / 180 |
+| Local runtime labs | 20 executed; 111 unit tests passed across the twenty labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -48,4 +48,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 019](chapters/019-data-quality-lineage-and-cataloging.md) is drafted. Its [lab evidence](labs/chapter-019/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 020 — Workload and dataset classification lab.
+[Chapter 020](chapters/020-workload-and-dataset-classification-lab.md) completes the Part II draft. Its [lab evidence](labs/chapter-020/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 021 — Reference architecture and system boundaries.

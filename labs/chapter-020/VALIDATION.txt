@@ -1,0 +1,10 @@
+2026-12-05 America/New_York | Windows | Python 3.13.15
+V01: Chapter links target Chapters 011, 013 and 019, lab instructions and this record.
+V02: Author consulted W3C DCAT 3 and NIST FIPS 199. Routing and thresholds are synthetic exercise assumptions.
+V03/V04: python -B classify.py executed and printed:
+release -> ['release ledger']
+lookup -> ['loading board']
+aggregate -> ['daily summary']
+python -B -m unittest -v classify: 6 tests ran, OK.
+V05: Model rejected wrong authority, unavailable fields, disallowed audience, missing/excess lag and invalid freshness limit. Only classify.py remained after execution. Service authorization, measured lag, concurrency, partition completeness and recovery were not exercised.
+V06: Independent technical review and publication approval pending.
