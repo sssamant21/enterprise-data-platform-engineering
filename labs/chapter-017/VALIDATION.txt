@@ -1,0 +1,10 @@
+2026-12-05 America/New_York | Windows | Python 3.13.15
+V01: Chapter navigation targets Chapter 016, lab instructions and this record.
+V02: Author consulted CloudEvents 1.0.2 and Apache Avro 1.12.0. Fixtures model an application payload rather than either wire format.
+V03/V04: python -B contracts.py executed and printed:
+parcel.weighed.v1 -> 1250000 mg
+parcel.weighed.v1 -> 1250000 mg
+parcel.weighed.v2 -> 1250500 mg
+python -B -m unittest -v contracts: 7 tests ran, OK.
+V05: Exercised old and new reader behavior, invalid values and replay conversion. Only contracts.py remained after execution. Broker delivery, registry availability, publisher authorization, binary serialization and billing effects were not exercised.
+V06: Independent technical review and publication approval pending.

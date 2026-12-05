@@ -5,8 +5,8 @@ Updated 2026-12-05 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 16 / 180 |
-| Local runtime labs | 16 executed; 86 unit tests passed across the sixteen labs |
+| Draft manuscripts | 17 / 180 |
+| Local runtime labs | 17 executed; 93 unit tests passed across the seventeen labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -42,4 +42,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 016](chapters/016-document-modeling-and-denormalization.md) is drafted. Its [lab evidence](labs/chapter-016/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 017 — Events, schemas and contracts.
+[Chapter 017](chapters/017-events-schemas-and-contracts.md) is drafted. Its [lab evidence](labs/chapter-017/VALIDATION.txt) records seven passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 018 — Time, versions and historical corrections.
