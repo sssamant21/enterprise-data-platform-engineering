@@ -1,0 +1,9 @@
+2026-12-05 America/New_York | Windows | Python 3.13.15
+V01: Chapter navigation targets Chapter 017, lab instructions and this record.
+V02: Author consulted Fowler on bitemporal history and PostgreSQL 17 on range boundaries.
+V03/V04: python -B history.py executed and printed:
+Feb 1 service, known on 2026-02-01 : 120 cents/carton
+Feb 1 service, known on 2026-02-10 : 150 cents/carton
+python -B -m unittest -v history: 6 tests ran, OK.
+V05: Tested idempotent replay, conflicting and backdated publication, exclusive boundaries and rejection of overlapping rates without replacing the accepted schedule. Only history.py remained in the lab directory. Multiwriter isolation, authorization, retention and durable restore were not exercised.
+V06: Independent technical review and publication approval pending.

@@ -5,8 +5,8 @@ Updated 2026-12-05 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 17 / 180 |
-| Local runtime labs | 17 executed; 93 unit tests passed across the seventeen labs |
+| Draft manuscripts | 18 / 180 |
+| Local runtime labs | 18 executed; 99 unit tests passed across the eighteen labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -44,4 +44,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 017](chapters/017-events-schemas-and-contracts.md) is drafted. Its [lab evidence](labs/chapter-017/VALIDATION.txt) records seven passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 018 — Time, versions and historical corrections.
+[Chapter 018](chapters/018-time-versions-and-historical-corrections.md) is drafted. Its [lab evidence](labs/chapter-018/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 019 — Data quality, lineage and cataloging.
