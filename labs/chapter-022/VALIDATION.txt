@@ -1,0 +1,10 @@
+2026-12-06 America/New_York | Windows | Python 3.13.15
+V01: Relative navigation targets Chapter 021, the lab instructions and this record.
+V02: Author consulted PostgreSQL 17 materialized view documentation and the Azure Materialized View pattern.
+V03/V04: python -B reconcile.py executed and printed:
+Before: {'L7': 'behind', 'L8': 'missing'}
+After: {}
+Released: ['L8']
+python -B -m unittest -v reconcile: 6 tests ran, OK.
+V05: Rebuilt missing and stale state, verified repeated reconstruction, and rejected a newer board revision, conflicting content and an unknown lot. Only reconcile.py remained. Live writer fencing, access control, source completeness and durable recovery were not tested.
+V06: Independent technical review and publication approval pending.

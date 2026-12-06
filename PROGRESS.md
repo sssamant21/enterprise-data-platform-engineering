@@ -5,8 +5,8 @@ Updated 2026-12-06 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 21 / 180 |
-| Local runtime labs | 21 executed; 115 unit tests passed across the twenty-one labs |
+| Draft manuscripts | 22 / 180 |
+| Local runtime labs | 22 executed; 121 unit tests passed across the twenty-two labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -52,4 +52,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 021](chapters/021-reference-architecture-and-system-boundaries.md) opens Part III. Its [lab evidence](labs/chapter-021/VALIDATION.txt) records four passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 022 — Authoritative systems and derived representations.
+[Chapter 022](chapters/022-authoritative-systems-and-derived-representations.md) is drafted. Its [lab evidence](labs/chapter-022/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 023 — Relational database selection.
