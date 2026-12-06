@@ -5,8 +5,8 @@ Updated 2026-12-06 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 22 / 180 |
-| Local runtime labs | 22 executed; 121 unit tests passed across the twenty-two labs |
+| Draft manuscripts | 23 / 180 |
+| Local runtime labs | 23 executed; 127 unit tests passed across the twenty-three labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -54,4 +54,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 022](chapters/022-authoritative-systems-and-derived-representations.md) is drafted. Its [lab evidence](labs/chapter-022/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 023 — Relational database selection.
+[Chapter 023](chapters/023-relational-database-selection.md) is drafted. Its [lab evidence](labs/chapter-023/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 024 — Document and key-value database selection.

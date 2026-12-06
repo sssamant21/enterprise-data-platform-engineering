@@ -1,0 +1,25 @@
+2026-12-06 | Windows | synthetic data only
+python -c "import sys,sqlite3; print(sys.version.split()[0],sqlite3.sqlite_version)"
+python -B selection.py
+Directory listing after run follows OK.
+3.13.15 3.50.4
+test_collision (__main__.Reservations.test_collision) ... ok
+test_parallel_capacity (__main__.Reservations.test_parallel_capacity) ... ok
+test_request_reuse (__main__.Reservations.test_request_reuse) ... ok
+test_rollback (__main__.Reservations.test_rollback) ... ok
+test_unknown_dock (__main__.Reservations.test_unknown_dock) ... ok
+test_writer_retry (__main__.Reservations.test_writer_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.197s
+
+OK
+selection.py
+
+V01 Structure and relative path review. No automated link crawl.
+V02 SQLite isolation and PostgreSQL 17 constraints consulted. Independent review pending.
+V03 Python and SQL exercised at runtime. No separate linter.
+V04 Six tests passed on local temporary databases.
+V05 Collision, invalid dock, request reuse, rollback, lock retry and normal cleanup covered.
+No production security, crash recovery, PostgreSQL, throughput or failover tests.
+V06 Pending independent review and publication approval.
