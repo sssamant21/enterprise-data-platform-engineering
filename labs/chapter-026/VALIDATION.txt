@@ -1,0 +1,27 @@
+2026-12-06 | Windows | synthetic SQLite in memory
+python -c "import sys,sqlite3; print(sys.version.split()[0],sqlite3.sqlite_version)"
+python -B -m tabnanny analytics.py
+python -B analytics.py
+Get-ChildItem -Name
+3.13.15 3.50.4
+test_correction (__main__.Releases.test_correction) ... ok
+test_day_change (__main__.Releases.test_day_change) ... ok
+test_duplicate (__main__.Releases.test_duplicate) ... ok
+test_failed_publish (__main__.Releases.test_failed_publish) ... ok
+test_pinned (__main__.Releases.test_pinned) ... ok
+test_staging_hidden (__main__.Releases.test_staging_hidden) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.010s
+
+OK
+analytics.py
+
+V01 Structure, navigation and relative paths reviewed manually.
+V02 Iceberg specification and BigQuery partition pruning documentation consulted.
+V03 tabnanny emitted no diagnostics. Embedded SQL exercised at runtime.
+V04 Six tests passed on CPython 3.13.15 and SQLite 3.50.4.
+V05 Staging visibility, correction, pinned replay, duplicate rejection,
+rollback and business-date reassignment tested. Only analytics.py remained.
+No cloud engine, security, distributed concurrency, restore or performance tests.
+V06 Independent review and publication approval pending.
