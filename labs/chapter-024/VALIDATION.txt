@@ -1,0 +1,26 @@
+2026-12-06 | Windows | isolated sequential model
+python -V
+python -B -m tabnanny catalog.py
+python -B catalog.py
+Get-ChildItem -Name
+Python 3.13.15
+test_duplicate_create (__main__.Checks.test_duplicate_create) ... ok
+test_repair (__main__.Checks.test_repair) ... ok
+test_snapshot (__main__.Checks.test_snapshot) ... ok
+test_stale_editor (__main__.Checks.test_stale_editor) ... ok
+test_tenant_scope (__main__.Checks.test_tenant_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+catalog.py
+
+V01 Structure and relative paths reviewed manually.
+V02 MongoDB atomicity and DynamoDB condition documentation consulted.
+V03 tabnanny emitted no diagnostics.
+V04 Five local tests passed.
+V05 Duplicate creation, stale writes, snapshot isolation from caller mutation,
+tenant filtering and repeated projection repair exercised. Only catalog.py remained.
+No concurrency, access control, live database, performance or restore verification.
+V06 Independent review and publication approval pending.
