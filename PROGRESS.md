@@ -5,8 +5,8 @@ Updated 2026-12-06 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 24 / 180 |
-| Local runtime labs | 24 executed; 132 unit tests passed across the twenty-four labs |
+| Draft manuscripts | 25 / 180 |
+| Local runtime labs | 25 executed; 138 unit tests passed across the twenty-five labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -58,4 +58,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 024](chapters/024-document-and-key-value-database-selection.md) is drafted. Its [lab evidence](labs/chapter-024/VALIDATION.txt) records five passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 025 — Search engine selection.
+[Chapter 025](chapters/025-search-engine-selection.md) is drafted. Its [lab evidence](labs/chapter-025/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 026 — Analytical warehouse and lakehouse selection.

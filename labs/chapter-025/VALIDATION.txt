@@ -1,0 +1,27 @@
+2026-12-06 | Windows | synthetic SQLite FTS5 in memory
+python -c "import sys,sqlite3; print(sys.version.split()[0],sqlite3.sqlite_version)"
+python -B -m tabnanny search_lab.py
+python -B search_lab.py
+Get-ChildItem -Name
+3.13.15 3.50.4
+test_exact (__main__.Search.test_exact) ... ok
+test_phrase (__main__.Search.test_phrase) ... ok
+test_precision_recall (__main__.Search.test_precision_recall) ... ok
+test_refresh (__main__.Search.test_refresh) ... ok
+test_revocation (__main__.Search.test_revocation) ... ok
+test_terms (__main__.Search.test_terms) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.010s
+
+OK
+search_lab.py
+
+V01 Structure and relative paths manually reviewed.
+V02 SQLite FTS5 and PostgreSQL 17 index documentation consulted.
+V03 tabnanny emitted no diagnostics. SQL exercised at runtime.
+V04 Six tests passed on CPython 3.13.15 and SQLite 3.50.4.
+V05 Ownership change, stale revision suppression and refresh covered.
+In-memory connections closed by unittest cleanup. Only search_lab.py remained.
+No distributed replay, production authorization, PostgreSQL or load tests.
+V06 Independent technical review and publication approval pending.
