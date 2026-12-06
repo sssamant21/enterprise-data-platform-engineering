@@ -1,12 +1,12 @@
 # Manuscript progress
 
-Updated 2026-12-05 | Version 0.1
+Updated 2026-12-06 | Version 0.1
 
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 20 / 180 |
-| Local runtime labs | 20 executed; 111 unit tests passed across the twenty labs |
+| Draft manuscripts | 21 / 180 |
+| Local runtime labs | 21 executed; 115 unit tests passed across the twenty-one labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -50,4 +50,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 020](chapters/020-workload-and-dataset-classification-lab.md) completes the Part II draft. Its [lab evidence](labs/chapter-020/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 021 — Reference architecture and system boundaries.
+[Chapter 021](chapters/021-reference-architecture-and-system-boundaries.md) opens Part III. Its [lab evidence](labs/chapter-021/VALIDATION.txt) records four passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 022 — Authoritative systems and derived representations.

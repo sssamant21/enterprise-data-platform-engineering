@@ -1,0 +1,10 @@
+2026-12-06 America/New_York | Windows | Python 3.13.15 | SQLite 3.50.4
+V01: Relative navigation targets Chapter 020, lab instructions and this record.
+V02: Author consulted C4 system context and AWS transactional outbox guidance.
+V03/V04: python -B boundary.py executed and printed:
+Committed lots: 1
+Visible before relay: 0
+Visible after relay: ['L7']
+python -B -m unittest -v boundary: 4 tests ran, OK.
+V05: Injected a local write interruption, unavailable board and lost acknowledgement. Verified rollback, recovery and one visible membership after redelivery. Only boundary.py remained. The fixture omits external transport, authorization, durable restart, concurrent relay workers and recall transitions.
+V06: Independent technical review and publication approval pending.
