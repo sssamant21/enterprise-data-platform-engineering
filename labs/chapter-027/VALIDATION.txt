@@ -1,0 +1,28 @@
+2026-12-06 US Eastern | Windows | synthetic in-memory objects
+python -c "import sys; print(sys.version.split()[0])"
+python -B -m tabnanny objects_lab.py
+python -B objects_lab.py
+Get-ChildItem -Name
+3.13.15
+test_corrupt (__main__.Release.test_corrupt) ... ok
+test_count (__main__.Release.test_count) ... ok
+test_duplicate_id (__main__.Release.test_duplicate_id) ... ok
+test_missing_and_restore (__main__.Release.test_missing_and_restore) ... ok
+test_repeated_key (__main__.Release.test_repeated_key) ... ok
+test_schema (__main__.Release.test_schema) ... ok
+test_unlisted_retry (__main__.Release.test_unlisted_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+OK
+objects_lab.py
+
+V01 Structure and relative paths manually reviewed.
+V02 Amazon S3 consistency and Apache Parquet layout documentation consulted.
+V03 tabnanny emitted no diagnostics.
+V04 Seven tests passed on CPython 3.13.15.
+V05 Unlisted retry, missing object and recovery, corrupted bytes, repeated key,
+duplicate business ID, schema and count checks covered. Only objects_lab.py remained.
+No live storage, permissions, concurrent publication, Parquet or load tests.
+V06 Independent technical review and publication approval pending.

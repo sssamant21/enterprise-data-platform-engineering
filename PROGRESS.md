@@ -5,8 +5,8 @@ Updated 2026-12-06 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 26 / 180 |
-| Local runtime labs | 26 executed; 144 unit tests passed across the twenty-six labs |
+| Draft manuscripts | 27 / 180 |
+| Local runtime labs | 27 executed; 151 unit tests passed across the twenty-seven labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -62,4 +62,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 026](chapters/026-analytical-warehouse-and-lakehouse-selection.md) is drafted. Its [lab evidence](labs/chapter-026/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 027 — Object storage and file formats.
+[Chapter 027](chapters/027-object-storage-and-file-formats.md) is drafted. Its [lab evidence](labs/chapter-027/VALIDATION.txt) records seven passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 028 — Consistency, availability and latency trade-offs.
