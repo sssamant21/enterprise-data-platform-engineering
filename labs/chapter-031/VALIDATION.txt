@@ -1,0 +1,29 @@
+2026-12-07 | Windows | synthetic CSV bytes and SQLite in memory
+python -c "import sys,sqlite3; print(sys.version.split()[0],sqlite3.sqlite_version)"
+python -B -m tabnanny ingest.py
+python -B ingest.py
+Get-ChildItem -Name
+3.13.15 3.50.4
+test_conflict (__main__.Delivery.test_conflict) ... ok
+test_controls (__main__.Delivery.test_controls) ... ok
+test_csv (__main__.Delivery.test_csv) ... ok
+test_digest (__main__.Delivery.test_digest) ... ok
+test_duplicate (__main__.Delivery.test_duplicate) ... ok
+test_invalid_units (__main__.Delivery.test_invalid_units) ... ok
+test_lost_ack (__main__.Delivery.test_lost_ack) ... ok
+test_recovery (__main__.Delivery.test_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+OK
+ingest.py
+
+V01 Structure, navigation and relative paths manually reviewed.
+V02 Python 3.13 CSV and SQLite documentation consulted.
+V03 tabnanny emitted no diagnostics. SQL exercised at runtime.
+V04 Eight tests passed on CPython 3.13.15 and SQLite 3.50.4.
+V05 Multiline CSV, digest mismatch, invalid controls and units, duplicate ID,
+conflicting batch, replay and rollback recovery covered. Only ingest.py remained.
+No live transport, security, concurrency, disk durability or load tests.
+V06 Independent technical review and publication approval pending.

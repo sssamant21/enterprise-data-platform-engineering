@@ -5,8 +5,8 @@ Updated 2026-12-07 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 30 / 180 |
-| Local runtime labs | 30 executed; 171 unit tests passed across the thirty labs |
+| Draft manuscripts | 31 / 180 |
+| Local runtime labs | 31 executed; 179 unit tests passed across the thirty-one labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -70,4 +70,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 030](chapters/030-architecture-decision-records-and-selection-lab.md) is drafted. Its [lab evidence](labs/chapter-030/VALIDATION.txt) records seven passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 031 — Batch ingestion and file delivery.
+[Chapter 031](chapters/031-batch-ingestion-and-file-delivery.md) is drafted. Its [lab evidence](labs/chapter-031/VALIDATION.txt) records eight passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 032 — Streaming and event-driven integration.
