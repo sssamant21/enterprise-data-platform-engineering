@@ -1,0 +1,28 @@
+2026-12-07 | Windows | deterministic single-record model
+python -V
+python -B -m tabnanny replicas.py
+python -B replicas.py
+Get-ChildItem -Name
+Python 3.13.15
+test_catch_up_and_reordering (__main__.Policy.test_catch_up_and_reordering) ... ok
+test_exact_deadline (__main__.Policy.test_exact_deadline) ... ok
+test_future_revision (__main__.Policy.test_future_revision) ... ok
+test_lost_reply (__main__.Policy.test_lost_reply) ... ok
+test_partition (__main__.Policy.test_partition) ... ok
+test_second_buyer (__main__.Policy.test_second_buyer) ... ok
+test_stale_browse (__main__.Policy.test_stale_browse) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+replicas.py
+
+V01 Structure, navigation and relative paths manually reviewed.
+V02 etcd 3.6 and DynamoDB read guarantees consulted.
+V03 tabnanny emitted no diagnostics.
+V04 Seven tests passed on CPython 3.13.15.
+V05 Stale read, deadline boundary, partition, catch-up, reordered snapshots,
+lost reply, second buyer and future revision exercised. Only replicas.py remained.
+No live network, concurrent writes, failover, authorization or measured latency.
+V06 Independent technical review and publication approval pending.
