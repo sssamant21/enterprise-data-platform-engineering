@@ -1,0 +1,27 @@
+2026-12-07 | Windows | synthetic events and SQLite in memory
+python -c "import sys,sqlite3; print(sys.version.split()[0],sqlite3.sqlite_version)"
+python -B -m tabnanny consumer.py
+python -B consumer.py
+Get-ChildItem -Name
+3.13.15 3.50.4
+test_boundary_and_late (__main__.Stream.test_boundary_and_late) ... ok
+test_conflict (__main__.Stream.test_conflict) ... ok
+test_invalid (__main__.Stream.test_invalid) ... ok
+test_lost_ack (__main__.Stream.test_lost_ack) ... ok
+test_recovery (__main__.Stream.test_recovery) ... ok
+test_sources (__main__.Stream.test_sources) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.012s
+
+OK
+consumer.py
+
+V01 Structure, navigation and relative paths manually reviewed.
+V02 CloudEvents v1.0.2 and Apache Beam programming guide consulted.
+V03 tabnanny emitted no diagnostics. SQL exercised at runtime.
+V04 Six tests passed on CPython 3.13.15 and SQLite 3.50.4.
+V05 Window boundary, out-of-order arrival, duplicate delivery, source identity,
+conflicting payload, invalid input and rollback recovery covered. Only consumer.py remained.
+No broker, watermark engine, security, concurrency, durability or load tests.
+V06 Independent technical review and publication approval pending.
