@@ -5,8 +5,8 @@ Updated 2026-12-07 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 28 / 180 |
-| Local runtime labs | 28 executed; 158 unit tests passed across the twenty-eight labs |
+| Draft manuscripts | 29 / 180 |
+| Local runtime labs | 29 executed; 164 unit tests passed across the twenty-nine labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -66,4 +66,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 028](chapters/028-consistency-availability-and-latency-trade-offs.md) is drafted. Its [lab evidence](labs/chapter-028/VALIDATION.txt) records seven passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 029 — Polyglot persistence versus consolidation.
+[Chapter 029](chapters/029-polyglot-persistence-versus-consolidation.md) is drafted. Its [lab evidence](labs/chapter-029/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 030 — Architecture decision records and selection lab.

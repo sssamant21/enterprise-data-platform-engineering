@@ -1,0 +1,27 @@
+2026-12-07 | Windows | two in-memory SQLite databases
+python -c "import sys,sqlite3; print(sys.version.split()[0],sqlite3.sqlite_version)"
+python -B -m tabnanny outbox.py
+python -B outbox.py
+Get-ChildItem -Name
+3.13.15 3.50.4
+test_duplicate (__main__.Catalog.test_duplicate) ... ok
+test_lag_and_repair (__main__.Catalog.test_lag_and_repair) ... ok
+test_out_of_order (__main__.Catalog.test_out_of_order) ... ok
+test_rollback (__main__.Catalog.test_rollback) ... ok
+test_stale_source (__main__.Catalog.test_stale_source) ... ok
+test_withdrawal (__main__.Catalog.test_withdrawal) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.005s
+
+OK
+outbox.py
+
+V01 Structure, navigation and relative paths manually reviewed.
+V02 AWS transactional outbox guidance and SQLite UPSERT documentation consulted.
+V03 tabnanny emitted no diagnostics. Embedded SQL exercised at runtime.
+V04 Six tests passed on CPython 3.13.15 and SQLite 3.50.4.
+V05 Rollback, lag repair, duplicate delivery, reordering, withdrawal and stale
+source edits exercised. Only outbox.py remained.
+No broker, search engine, concurrent writer, security or load tests.
+V06 Independent technical review and publication approval pending.
