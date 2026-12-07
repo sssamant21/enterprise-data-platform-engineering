@@ -1,0 +1,34 @@
+2026-12-07 | Windows | synthetic selection model
+python -V
+python -B -m tabnanny selection.py
+python -B selection.py
+Get-ChildItem -Name
+Python 3.13.15
+0 ['replica']
+324 ['replica']
+325 ['replica', 'specialist']
+326 ['specialist']
+test_bad_forecast (__main__.Selection.test_bad_forecast) ... ok
+test_baseline (__main__.Selection.test_baseline) ... ok
+test_break_even (__main__.Selection.test_break_even) ... ok
+test_isolation (__main__.Selection.test_isolation) ... ok
+test_limits (__main__.Selection.test_limits) ... ok
+test_missing_or_invalid (__main__.Selection.test_missing_or_invalid) ... ok
+test_no_candidate (__main__.Selection.test_no_candidate) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+selection.py
+
+V01 Structure, relative paths and navigation manually reviewed.
+V02 Nygard's original ADR guidance consulted.
+V03 tabnanny emitted no diagnostics.
+V04 Seven tests passed on CPython 3.13.15.
+V05 Missing and invalid values, failed isolation flag, strict and inclusive
+limits, empty shortlist, ties and forecast sensitivity exercised.
+Only selection.py remained. No live authorization, performance or recovery tests.
+V06 Independent review and publication approval pending.
+
+README sensitivity command with shared reservation p99 of 149 ms returned ['shared'].

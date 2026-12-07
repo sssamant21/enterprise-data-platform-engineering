@@ -5,8 +5,8 @@ Updated 2026-12-07 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 29 / 180 |
-| Local runtime labs | 29 executed; 164 unit tests passed across the twenty-nine labs |
+| Draft manuscripts | 30 / 180 |
+| Local runtime labs | 30 executed; 171 unit tests passed across the thirty labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -68,4 +68,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 029](chapters/029-polyglot-persistence-versus-consolidation.md) is drafted. Its [lab evidence](labs/chapter-029/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 030 — Architecture decision records and selection lab.
+[Chapter 030](chapters/030-architecture-decision-records-and-selection-lab.md) is drafted. Its [lab evidence](labs/chapter-030/VALIDATION.txt) records seven passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 031 — Batch ingestion and file delivery.
