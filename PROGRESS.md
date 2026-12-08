@@ -1,12 +1,12 @@
 # Manuscript progress
 
-Updated 2026-12-07 | Version 0.1
+Updated 2026-12-08 | Version 0.1
 
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 33 / 180 |
-| Local runtime labs | 33 executed; 192 unit tests passed across the thirty-three labs |
+| Draft manuscripts | 34 / 180 |
+| Local runtime labs | 34 executed; 199 unit tests passed across the thirty-four labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -76,4 +76,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 033](chapters/033-kafka-topics-partitions-and-consumer-groups.md) is drafted. Its [lab evidence](labs/chapter-033/VALIDATION.txt) records seven passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 034 — Source-native CDC and Debezium.
+[Chapter 034](chapters/034-source-native-cdc-and-debezium.md) is drafted. Its [lab evidence](labs/chapter-034/VALIDATION.txt) records seven passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 035 — Snowflake change publication patterns.

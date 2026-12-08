@@ -1,0 +1,28 @@
+2026-12-08 | Windows | synthetic row events and SQLite in memory
+python -c "import sys,sqlite3; print(sys.version.split()[0],sqlite3.sqlite_version)"
+python -B -m tabnanny cdc.py
+python -B cdc.py
+Get-ChildItem -Name
+3.13.15 3.50.4
+test_delete_and_tombstone (__main__.Capture.test_delete_and_tombstone) ... ok
+test_gap (__main__.Capture.test_gap) ... ok
+test_invalid_image (__main__.Capture.test_invalid_image) ... ok
+test_old_replay (__main__.Capture.test_old_replay) ... ok
+test_rollback (__main__.Capture.test_rollback) ... ok
+test_snapshot_and_tail (__main__.Capture.test_snapshot_and_tail) ... ok
+test_unknown (__main__.Capture.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.009s
+
+OK
+cdc.py
+
+V01 Structure, relative paths and navigation manually reviewed.
+V02 PostgreSQL 17 logical decoding and Debezium 3.2 connector references consulted.
+V03 tabnanny emitted no diagnostics. SQL exercised at runtime.
+V04 Seven tests passed on CPython 3.13.15 and SQLite 3.50.4.
+V05 Snapshot, update, insert, withdrawal, tombstone, replay, synthetic gap,
+invalid image, unsupported operation and rollback covered. Only cdc.py remained.
+No PostgreSQL, Debezium, Kafka, live security, failover or load tests.
+V06 Independent review and publication approval pending.
