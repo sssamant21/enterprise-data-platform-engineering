@@ -1,0 +1,28 @@
+2026-12-07 US Eastern | Windows | synthetic offset model
+python -V
+python -B -m tabnanny offsets.py
+python -B offsets.py
+Get-ChildItem -Name
+Python 3.13.15
+test_gap_in_work (__main__.Checks.test_gap_in_work) ... ok
+test_independent_groups (__main__.Checks.test_independent_groups) ... ok
+test_independent_partitions (__main__.Checks.test_independent_partitions) ... ok
+test_invalid_batch (__main__.Checks.test_invalid_batch) ... ok
+test_lost_ownership (__main__.Checks.test_lost_ownership) ... ok
+test_replay (__main__.Checks.test_replay) ... ok
+test_sparse_offsets (__main__.Checks.test_sparse_offsets) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+offsets.py
+
+V01 Structure, navigation and relative paths manually reviewed.
+V02 Kafka 4.1 Java consumer API and configuration references consulted.
+V03 tabnanny emitted no diagnostics.
+V04 Seven tests passed on CPython 3.13.15.
+V05 Completion gaps, sparse offsets, independent partition and group state,
+replay, simulated ownership loss and invalid batches covered. Only offsets.py remained.
+No broker, Java client, live coordination, security, durability or load tests.
+V06 Independent technical review and publication approval pending.

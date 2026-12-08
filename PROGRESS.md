@@ -5,8 +5,8 @@ Updated 2026-12-07 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 32 / 180 |
-| Local runtime labs | 32 executed; 185 unit tests passed across the thirty-two labs |
+| Draft manuscripts | 33 / 180 |
+| Local runtime labs | 33 executed; 192 unit tests passed across the thirty-three labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -74,4 +74,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 032](chapters/032-streaming-and-event-driven-integration.md) is drafted. Its [lab evidence](labs/chapter-032/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 033 — Kafka topics, partitions and consumer groups.
+[Chapter 033](chapters/033-kafka-topics-partitions-and-consumer-groups.md) is drafted. Its [lab evidence](labs/chapter-033/VALIDATION.txt) records seven passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 034 — Source-native CDC and Debezium.
