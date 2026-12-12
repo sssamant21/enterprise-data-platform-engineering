@@ -1,0 +1,23 @@
+2026-12-12 | Windows | synthetic dispatch manifest and SQLite in memory
+python -c "import sys,sqlite3; print(sys.version.split()[0],sqlite3.sqlite_version)"
+python -B -m tabnanny redrive.py
+python -B redrive.py
+3.13.15 3.50.4
+test_conflict (__main__.Recovery.test_conflict) ... ok
+test_equal_totals (__main__.Recovery.test_equal_totals) ... ok
+test_missing (__main__.Recovery.test_missing) ... ok
+test_redrive (__main__.Recovery.test_redrive) ... ok
+test_repeated_failure (__main__.Recovery.test_repeated_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.007s
+
+OK
+
+V01 Chapter structure and relative paths reviewed.
+V02 Amazon SQS retention and redrive documentation consulted.
+V03 tabnanny emitted no diagnostics. SQL exercised at runtime.
+V04 Five tests passed.
+V05 Missing record, repeated quarantine, conflicting payload, duplicate redrive and equal-total substitution exercised.
+Live broker integration, permissions, concurrency and load testing remain pending.
+V06 Independent technical review and publication approval pending.

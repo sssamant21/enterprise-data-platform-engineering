@@ -5,8 +5,8 @@ Updated 2026-12-12 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 37 / 180 |
-| Local runtime labs | 37 executed; 216 unit tests passed across the thirty-seven labs |
+| Draft manuscripts | 38 / 180 |
+| Local runtime labs | 38 executed; 221 unit tests passed across the thirty-eight labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -84,4 +84,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 037](chapters/037-ordering-idempotency-and-duplicate-delivery.md) is drafted. Its [lab evidence](labs/chapter-037/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 038 — Replay, dead letters and reconciliation.
+[Chapter 038](chapters/038-replay-dead-letters-and-reconciliation.md) is drafted. Its [lab evidence](labs/chapter-038/VALIDATION.txt) records five passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 039 — Pipeline security and observability.
