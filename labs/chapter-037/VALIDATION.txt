@@ -1,0 +1,24 @@
+2026-12-12 | Windows | synthetic single-bin SQLite model
+python -c "import sys,sqlite3; print(sys.version.split()[0],sqlite3.sqlite_version)"
+python -B -m tabnanny ledger.py
+python -B ledger.py
+3.13.15 3.50.4
+test_competing_identity (__main__.Movement.test_competing_identity) ... ok
+test_conflicting_intent (__main__.Movement.test_conflicting_intent) ... ok
+test_gap_then_retry (__main__.Movement.test_gap_then_retry) ... ok
+test_negative_balance (__main__.Movement.test_negative_balance) ... ok
+test_original_receipt (__main__.Movement.test_original_receipt) ... ok
+test_rollback (__main__.Movement.test_rollback) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.013s
+
+OK
+
+V01 Structure and relative links manually reviewed.
+V02 AWS Builders' Library and SQLite transaction documentation consulted.
+V03 tabnanny emitted no diagnostics. SQL exercised at runtime.
+V04 Six local tests passed.
+V05 Gap, retry, identity conflict, competing sequence, insufficient stock and rollback exercised.
+Live transport, concurrent writers, durable crash recovery and security controls await deployment testing.
+V06 Independent technical review and publication approval pending.

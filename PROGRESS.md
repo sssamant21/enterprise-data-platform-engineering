@@ -5,8 +5,8 @@ Updated 2026-12-12 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 36 / 180 |
-| Local runtime labs | 36 executed; 210 unit tests passed across the thirty-six labs |
+| Draft manuscripts | 37 / 180 |
+| Local runtime labs | 37 executed; 216 unit tests passed across the thirty-seven labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -82,4 +82,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 036](chapters/036-schema-evolution-and-compatibility.md) is drafted. Its [lab evidence](labs/chapter-036/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 037 — Ordering, idempotency and duplicate delivery.
+[Chapter 037](chapters/037-ordering-idempotency-and-duplicate-delivery.md) is drafted. Its [lab evidence](labs/chapter-037/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 038 — Replay, dead letters and reconciliation.
