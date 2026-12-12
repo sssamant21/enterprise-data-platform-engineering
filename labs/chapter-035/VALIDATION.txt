@@ -1,0 +1,23 @@
+2026-12-12 | Windows | synthetic SQLite model
+python -c "import sys,sqlite3; print(sys.version.split()[0],sqlite3.sqlite_version)"
+python -B -m tabnanny publish.py
+python -B publish.py
+3.13.15 3.50.4
+test_net_change (__main__.Publication.test_net_change) ... ok
+test_older_snapshot (__main__.Publication.test_older_snapshot) ... ok
+test_retry (__main__.Publication.test_retry) ... ok
+test_rollback_and_recovery (__main__.Publication.test_rollback_and_recovery) ... ok
+test_two_intervals (__main__.Publication.test_two_intervals) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.005s
+
+OK
+
+V01 Structure and relative references reviewed.
+V02 Snowflake streams and task predicate documentation consulted.
+V03 tabnanny emitted no diagnostics. SQLite statements executed during tests.
+V04 Five local tests passed.
+V05 Retry, rollback, stale target rejection and snapshot interval effects exercised.
+Live Snowflake SQL, task behavior, privileges and performance await deployment validation.
+V06 Independent review and publication approval pending.
