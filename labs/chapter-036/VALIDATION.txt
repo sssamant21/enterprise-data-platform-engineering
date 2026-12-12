@@ -1,0 +1,25 @@
+2026-12-12 | Windows | Draft 2020-12 validator
+python -V
+python -B -m tabnanny compatibility.py
+python -B compatibility.py
+Python 3.13.15
+jsonschema 4.26.0
+test_archive (__main__.Contracts.test_archive) ... ok
+test_closed_reader (__main__.Contracts.test_closed_reader) ... ok
+test_null_differs_from_absence (__main__.Contracts.test_null_differs_from_absence) ... ok
+test_required_default (__main__.Contracts.test_required_default) ... ok
+test_rolling_upgrade (__main__.Contracts.test_rolling_upgrade) ... ok
+test_semantic_change (__main__.Contracts.test_semantic_change) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.011s
+
+OK
+
+V01 Chapter structure and relative navigation reviewed.
+V02 Apache Avro 1.12.0, JSON Schema and Confluent references consulted.
+V03 tabnanny emitted no diagnostics.
+V04 Six tests passed with the installed jsonschema dependency.
+V05 Closed readers, null, missing fields, historical records and unit conversion exercised.
+The tests use in-memory fixtures. Registry policy, Avro decoding, deployed clients and operational recovery await validation.
+V06 Independent review and publication approval pending.

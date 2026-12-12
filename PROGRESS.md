@@ -5,8 +5,8 @@ Updated 2026-12-12 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 35 / 180 |
-| Local runtime labs | 35 executed; 204 unit tests passed across the thirty-five labs |
+| Draft manuscripts | 36 / 180 |
+| Local runtime labs | 36 executed; 210 unit tests passed across the thirty-six labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -80,4 +80,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 035](chapters/035-snowflake-change-publication-patterns.md) is drafted. Its [lab evidence](labs/chapter-035/VALIDATION.txt) records five passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 036 — Schema evolution and compatibility.
+[Chapter 036](chapters/036-schema-evolution-and-compatibility.md) is drafted. Its [lab evidence](labs/chapter-036/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 037 — Ordering, idempotency and duplicate delivery.
