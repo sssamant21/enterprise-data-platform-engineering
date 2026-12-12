@@ -1,0 +1,26 @@
+2026-12-12 | Windows | synthetic authorization and monitoring model
+python -V
+python -B -m tabnanny monitor.py
+python -B monitor.py
+Python 3.13.15
+test_allowed_fields (__main__.Monitoring.test_allowed_fields) ... ok
+test_deadline (__main__.Monitoring.test_deadline) ... ok
+test_deny (__main__.Monitoring.test_deny) ... ok
+test_invalid_window (__main__.Monitoring.test_invalid_window) ... ok
+test_later_window (__main__.Monitoring.test_later_window) ... ok
+test_monitor_silence (__main__.Monitoring.test_monitor_silence) ... ok
+test_retry (__main__.Monitoring.test_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+
+V01 Structure, navigation and relative paths reviewed.
+V02 OpenTelemetry sensitive data and Prometheus instrumentation guidance consulted.
+V03 tabnanny emitted no diagnostics.
+V04 Seven local tests passed on CPython 3.13.15.
+V05 Denied publication, invalid window, telemetry field selection, deadline,
+missing observation, out-of-order receipt and duplicate retry exercised.
+Live authentication, export, storage recovery and load trials pending.
+V06 Independent technical review and publication approval pending.

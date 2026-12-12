@@ -5,8 +5,8 @@ Updated 2026-12-12 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 38 / 180 |
-| Local runtime labs | 38 executed; 221 unit tests passed across the thirty-eight labs |
+| Draft manuscripts | 39 / 180 |
+| Local runtime labs | 39 executed; 228 unit tests passed across the thirty-nine labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -86,4 +86,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 038](chapters/038-replay-dead-letters-and-reconciliation.md) is drafted. Its [lab evidence](labs/chapter-038/VALIDATION.txt) records five passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 039 — Pipeline security and observability.
+[Chapter 039](chapters/039-pipeline-security-and-observability.md) is drafted. Its [lab evidence](labs/chapter-039/VALIDATION.txt) records seven passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 040 — End-to-end ingestion lab.
