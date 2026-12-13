@@ -1,0 +1,23 @@
+2026-12-12 | Windows | temporary JSON Lines file and on-disk SQLite
+python -c "import sys,sqlite3; print(sys.version.split()[0],sqlite3.sqlite_version)"
+python -B -m tabnanny pipeline.py
+python -B pipeline.py
+3.13.15 3.50.4
+test_changed_bytes (__main__.Pipeline.test_changed_bytes) ... ok
+test_duplicate (__main__.Pipeline.test_duplicate) ... ok
+test_equal_total_substitution (__main__.Pipeline.test_equal_total_substitution) ... ok
+test_publication_and_replay (__main__.Pipeline.test_publication_and_replay) ... ok
+test_rollback_and_restart (__main__.Pipeline.test_rollback_and_restart) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.220s
+
+OK
+
+V01 Chapter structure and relative navigation reviewed.
+V02 Python 3.13 SQLite documentation consulted.
+V03 tabnanny emitted no diagnostics. SQL executed during runtime tests.
+V04 Five local tests passed.
+V05 Reopened database after rollback, replay, conflicting bytes, duplicate ID and substitution exercised.
+Transport authentication, operating-system crashes and production load await deployment testing.
+V06 Independent technical review and publication approval pending.

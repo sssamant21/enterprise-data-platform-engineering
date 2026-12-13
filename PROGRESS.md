@@ -5,8 +5,8 @@ Updated 2026-12-12 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 39 / 180 |
-| Local runtime labs | 39 executed; 228 unit tests passed across the thirty-nine labs |
+| Draft manuscripts | 40 / 180 |
+| Local runtime labs | 40 executed; 233 unit tests passed across the forty labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -88,4 +88,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 039](chapters/039-pipeline-security-and-observability.md) is drafted. Its [lab evidence](labs/chapter-039/VALIDATION.txt) records seven passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 040 — End-to-end ingestion lab.
+[Chapter 040](chapters/040-end-to-end-ingestion-lab.md) is drafted. Its [lab evidence](labs/chapter-040/VALIDATION.txt) records five passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 041 — Document database fundamentals.
