@@ -1,0 +1,24 @@
+2026-12-13 | Windows | synthetic tariff history in SQLite
+python -c "import sys,sqlite3; print(sys.version.split()[0],sqlite3.sqlite_version)"
+python -B -m tabnanny history.py
+python -B history.py
+3.13.15 3.50.4
+test_as_reported (__main__.History.test_as_reported) ... ok
+test_corrected (__main__.History.test_corrected) ... ok
+test_duplicate_position (__main__.History.test_duplicate_position) ... ok
+test_later_effective_boundary (__main__.History.test_later_effective_boundary) ... ok
+test_no_known_fact (__main__.History.test_no_known_fact) ... ok
+test_scope (__main__.History.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.013s
+
+OK
+
+V01 Structure and relative navigation reviewed.
+V02 Fowler's bitemporal history article and SQLite planner documentation consulted.
+V03 tabnanny emitted no diagnostics. SQL executed at runtime.
+V04 Six local tests passed.
+V05 Historical replay, effective boundary, absent fact, tenant filtering and conflicting revision exercised.
+Concurrent publishing, cloud archive access, authorization and load trials pending.
+V06 Independent review and publication approval pending.
