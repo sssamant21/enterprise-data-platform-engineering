@@ -1,0 +1,23 @@
+2026-12-13 | Windows | synthetic tenant directory and two in-memory shards
+python -V
+python -B -m tabnanny routing.py
+python -B routing.py
+Python 3.13.15
+test_failed_shard (__main__.Routing.test_failed_shard) ... ok
+test_merge (__main__.Routing.test_merge) ... ok
+test_scope (__main__.Routing.test_scope) ... ok
+test_target (__main__.Routing.test_target) ... ok
+test_unknown (__main__.Routing.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK
+
+V01 Structure and navigation reviewed.
+V02 MongoDB 8.0 routing and shard-key documentation consulted.
+V03 tabnanny emitted no diagnostics.
+V04 Five local tests passed.
+V05 Targeted placement, tenant filtering, ordered merge, unknown tenant and unavailable owner exercised.
+The fixture assumes trusted tenant scope. Live cluster, migration, authentication and performance tests pending.
+V06 Independent review and publication approval pending.

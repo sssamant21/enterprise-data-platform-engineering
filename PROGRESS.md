@@ -5,8 +5,8 @@ Updated 2026-12-13 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 44 / 180 |
-| Local runtime labs | 44 executed; 250 unit tests passed across the forty-four labs |
+| Draft manuscripts | 45 / 180 |
+| Local runtime labs | 45 executed; 255 unit tests passed across the forty-five labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -98,4 +98,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 044](chapters/044-replication-and-read-write-guarantees.md) is drafted. Its [lab evidence](labs/chapter-044/VALIDATION.txt) records five passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 045 — Sharding and tenant-aware routing.
+[Chapter 045](chapters/045-sharding-and-tenant-aware-routing.md) is drafted. Its [lab evidence](labs/chapter-045/VALIDATION.txt) records five passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 046 — Bulk ingestion and change streams.
