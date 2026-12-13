@@ -1,0 +1,14 @@
+2026-12-13 | Windows | offline reconciliation branch
+node --version
+node --check integration.js
+node integration.js
+v24.24.0
+PASS: four offline reconciliation cases
+
+V01 Structure and relative navigation reviewed.
+V02 MongoDB 8.0 atomicity and transaction references consulted.
+V03 Node syntax check passed.
+V04 Offline oracle accepted the expected pair and rejected missing, duplicate and wrong-state fixtures.
+MongoDB integration execution blocked: docker image ls could not connect to the desktop-linux named pipe. mongod and mongosh were absent from PATH.
+V05 Offline mismatch detection exercised. Server behavior, cleanup commands, access controls and failover await live validation.
+V06 Independent review and publication approval pending.
