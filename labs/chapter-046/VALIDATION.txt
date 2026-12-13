@@ -1,0 +1,22 @@
+2026-12-13 | Windows | synthetic snapshot and SQLite projection
+python -c "import sys,sqlite3; print(sys.version.split()[0],sqlite3.sqlite_version)"
+python -B -m tabnanny handoff.py
+python -B handoff.py
+3.13.15 3.50.4
+test_duplicate (__main__.Handoff.test_duplicate) ... ok
+test_gap (__main__.Handoff.test_gap) ... ok
+test_handoff (__main__.Handoff.test_handoff) ... ok
+test_recovery (__main__.Handoff.test_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.004s
+
+OK
+
+V01 Structure and navigation reviewed.
+V02 MongoDB 8.0 change-stream and bulk-write documentation consulted.
+V03 tabnanny emitted no diagnostics. SQL executed at runtime.
+V04 Four local tests passed.
+V05 Retry, predecessor mismatch, withdrawal and rollback exercised.
+Live capture, security controls, retention expiry and load trials pending.
+V06 Independent review and publication approval pending.

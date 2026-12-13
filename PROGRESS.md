@@ -5,8 +5,8 @@ Updated 2026-12-13 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 45 / 180 |
-| Local runtime labs | 45 executed; 255 unit tests passed across the forty-five labs |
+| Draft manuscripts | 46 / 180 |
+| Local runtime labs | 46 executed; 259 unit tests passed across the forty-six labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -100,4 +100,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 045](chapters/045-sharding-and-tenant-aware-routing.md) is drafted. Its [lab evidence](labs/chapter-045/VALIDATION.txt) records five passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 046 — Bulk ingestion and change streams.
+[Chapter 046](chapters/046-bulk-ingestion-and-change-streams.md) is drafted. Its [lab evidence](labs/chapter-046/VALIDATION.txt) records four passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 047 — Operational data lifecycle and archive catalog.
