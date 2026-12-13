@@ -1,0 +1,23 @@
+2026-12-13 | Windows | deterministic simulation
+python -V
+python -B -m tabnanny guarantees.py
+python -B guarantees.py
+Python 3.13.15
+test_copy_latency (__main__.Timeline.test_copy_latency) ... ok
+test_majority_boundary (__main__.Timeline.test_majority_boundary) ... ok
+test_minimum_revision (__main__.Timeline.test_minimum_revision) ... ok
+test_secondary_after_ack (__main__.Timeline.test_secondary_after_ack) ... ok
+test_uncertain_outcome (__main__.Timeline.test_uncertain_outcome) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+
+V01 Structure and relative paths reviewed.
+V02 MongoDB 8.0 write concern and causal consistency documentation consulted.
+V03 tabnanny emitted no diagnostics.
+V04 Five local tests passed.
+V05 Acknowledgment deadline, delayed apply, revision floor and later completion exercised.
+Live journaling, failover, sessions, authorization and load require deployment testing.
+V06 Independent technical review and publication approval pending.

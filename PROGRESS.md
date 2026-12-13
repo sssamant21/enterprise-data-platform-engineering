@@ -5,8 +5,8 @@ Updated 2026-12-13 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 43 / 180 |
-| Local runtime labs | 43 executed; 245 unit tests passed across the forty-three labs |
+| Draft manuscripts | 44 / 180 |
+| Local runtime labs | 44 executed; 250 unit tests passed across the forty-four labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -96,4 +96,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 043](chapters/043-indexing-and-query-plans.md) is drafted. Its [lab evidence](labs/chapter-043/VALIDATION.txt) records three passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 044 — Replication and read/write guarantees.
+[Chapter 044](chapters/044-replication-and-read-write-guarantees.md) is drafted. Its [lab evidence](labs/chapter-044/VALIDATION.txt) records five passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 045 — Sharding and tenant-aware routing.
