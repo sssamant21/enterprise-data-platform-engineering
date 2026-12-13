@@ -1,0 +1,22 @@
+2026-12-13 | Windows | synthetic SQLite dispatch queue
+python -c "import sys,sqlite3; print(sys.version.split()[0],sqlite3.sqlite_version)"
+python -B -m tabnanny workload.py
+python -B workload.py
+3.13.15 3.50.4
+test_close (__main__.Dispatch.test_close) ... ok
+test_line_change (__main__.Dispatch.test_line_change) ... ok
+test_queue (__main__.Dispatch.test_queue) ... ok
+test_rollback (__main__.Dispatch.test_rollback) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.007s
+
+OK
+
+V01 Structure and relative paths reviewed.
+V02 MongoDB schema design and SQLite query planner references consulted.
+V03 tabnanny emitted no diagnostics. SQL exercised at runtime.
+V04 Four local tests passed.
+V05 Queue order, tenant predicate, closure, edited lines and interrupted projection update exercised.
+Production concurrency, authorization, query-plan benchmarking and recovery trials pending.
+V06 Independent technical review and publication approval pending.

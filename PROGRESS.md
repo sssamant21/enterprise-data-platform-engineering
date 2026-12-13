@@ -1,12 +1,12 @@
 # Manuscript progress
 
-Updated 2026-12-12 | Version 0.1
+Updated 2026-12-13 | Version 0.1
 
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 41 / 180 |
-| Local runtime labs | 41 executed; 238 unit tests passed across the forty-one labs |
+| Draft manuscripts | 42 / 180 |
+| Local runtime labs | 42 executed; 242 unit tests passed across the forty-two labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -92,4 +92,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 041](chapters/041-document-database-fundamentals.md) is drafted. Its [lab evidence](labs/chapter-041/VALIDATION.txt) records five passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 042 — Workload-driven schema design.
+[Chapter 042](chapters/042-workload-driven-schema-design.md) is drafted. Its [lab evidence](labs/chapter-042/VALIDATION.txt) records four passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 043 — Indexing and query plans.
