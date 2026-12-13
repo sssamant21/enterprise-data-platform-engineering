@@ -1,0 +1,23 @@
+2026-12-13 | Windows | deterministic queue and service indicator model
+python -V
+python -B -m tabnanny capacity.py
+python -B capacity.py
+Python 3.13.15
+test_error_budget (__main__.Capacity.test_error_budget) ... ok
+test_invalid (__main__.Capacity.test_invalid) ... ok
+test_no_spare_capacity (__main__.Capacity.test_no_spare_capacity) ... ok
+test_recovery (__main__.Capacity.test_recovery) ... ok
+test_retry_load (__main__.Capacity.test_retry_load) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+
+V01 Structure and relative navigation reviewed.
+V02 MongoDB 8.0 election documentation and Google SRE Workbook consulted.
+V03 tabnanny emitted no diagnostics.
+V04 Five local tests passed.
+V05 Interruption, spare capacity, retry pressure, empty observation and invalid inputs exercised.
+Live database failover, backup recovery, security controls and production load pending.
+V06 Independent review and publication approval pending.

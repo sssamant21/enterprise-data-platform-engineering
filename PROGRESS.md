@@ -5,8 +5,8 @@ Updated 2026-12-13 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 48 / 180 |
-| Local runtime labs | 48 executed; 270 unit tests passed across the forty-eight labs |
+| Draft manuscripts | 49 / 180 |
+| Local runtime labs | 49 executed; 275 unit tests passed across the forty-nine labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -106,4 +106,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 048](chapters/048-historical-updates-and-online-retrieval.md) is drafted. Its [lab evidence](labs/chapter-048/VALIDATION.txt) records six passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 049 — Performance, HA and monitoring.
+[Chapter 049](chapters/049-performance-ha-and-monitoring.md) is drafted. Its [lab evidence](labs/chapter-049/VALIDATION.txt) records five passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 050 — MongoDB production integration lab.
