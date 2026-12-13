@@ -5,8 +5,8 @@ Updated 2026-12-13 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 46 / 180 |
-| Local runtime labs | 46 executed; 259 unit tests passed across the forty-six labs |
+| Draft manuscripts | 47 / 180 |
+| Local runtime labs | 47 executed; 264 unit tests passed across the forty-seven labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -102,4 +102,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 046](chapters/046-bulk-ingestion-and-change-streams.md) is drafted. Its [lab evidence](labs/chapter-046/VALIDATION.txt) records four passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 047 — Operational data lifecycle and archive catalog.
+[Chapter 047](chapters/047-operational-data-lifecycle-and-archive-catalog.md) is drafted. Its [lab evidence](labs/chapter-047/VALIDATION.txt) records five passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 048 — Historical updates and online retrieval.

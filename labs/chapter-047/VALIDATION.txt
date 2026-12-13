@@ -1,0 +1,23 @@
+2026-12-13 | Windows | synthetic archive metadata and in-memory versions
+python -V
+python -B -m tabnanny archive.py
+python -B archive.py
+Python 3.13.15
+test_control_total (__main__.Archive.test_control_total) ... ok
+test_cross_tenant (__main__.Archive.test_cross_tenant) ... ok
+test_integrity (__main__.Archive.test_integrity) ... ok
+test_pinned_restore (__main__.Archive.test_pinned_restore) ... ok
+test_preview (__main__.Archive.test_preview) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK
+
+V01 Structure and relative paths reviewed.
+V02 Amazon S3 restore and Object Lock documentation consulted.
+V03 tabnanny emitted no diagnostics.
+V04 Five local tests passed.
+V05 Pinned restore, scope denial, corruption, count mismatch and read-only hold/retention preview exercised.
+Cloud retrieval, identity, storage enforcement and catalog disaster recovery pending.
+V06 Independent review and publication approval pending.
