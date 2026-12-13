@@ -1,0 +1,25 @@
+2026-12-12 US Eastern | Windows | synthetic order documents in SQLite
+python -c "import sys,sqlite3; print(sys.version.split()[0],sqlite3.sqlite_version)"
+3.13.15 3.50.4
+python -B -m tabnanny documents.py
+python -B documents.py
+Initial run: four passed, test_total failed with ambiguous column name: id.
+Qualified orders.id, reran indentation check and full suite.
+test_absent_and_null (__main__.Orders.test_absent_and_null) ... ok
+test_invalid_json (__main__.Orders.test_invalid_json) ... ok
+test_stale_editor (__main__.Orders.test_stale_editor) ... ok
+test_tenant_scope (__main__.Orders.test_tenant_scope) ... ok
+test_total (__main__.Orders.test_total) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.006s
+
+OK
+
+V01 Structure and navigation manually reviewed.
+V02 MongoDB document and atomicity references, SQLite JSON documentation consulted.
+V03 tabnanny emitted no diagnostics. SQL executed at runtime.
+V04 Five tests passed after the query correction.
+V05 Malformed document, stale update, tenant predicate and missing/null behavior exercised.
+Deployment authorization, concurrent clients, MongoDB and restore trials pending.
+V06 Independent review and publication approval pending.
