@@ -1,0 +1,24 @@
+2026-12-13 | Windows | 2,000 synthetic SQLite orders per fixture
+python -c "import sys,sqlite3; print(sys.version.split()[0],sqlite3.sqlite_version)"
+python -B -m tabnanny plans.py
+python -B plans.py
+3.13.15 3.50.4
+test_access_paths (__main__.Plans.test_access_paths) ... baseline ['SCAN orders', 'USE TEMP B-TREE FOR ORDER BY']
+filter ['SEARCH orders USING INDEX by_filter (tenant=? AND state=?)', 'USE TEMP B-TREE FOR ORDER BY']
+covering ['SEARCH orders USING COVERING INDEX queue (tenant=? AND state=?)']
+ok
+test_empty (__main__.Plans.test_empty) ... ok
+test_index_tracks_edits (__main__.Plans.test_index_tracks_edits) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.032s
+
+OK
+
+V01 Structure and relative navigation reviewed.
+V02 SQLite plan and MongoDB execution statistics references consulted.
+V03 tabnanny emitted no diagnostics. SQL executed at runtime.
+V04 Three local tests passed. Three plans observed.
+V05 Closed-order update and empty queue covered. Each test closed its in-memory database.
+Authorization, restore, production latency and MongoDB execution require deployment trials.
+V06 Independent technical review and publication approval pending.

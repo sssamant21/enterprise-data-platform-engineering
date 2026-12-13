@@ -5,8 +5,8 @@ Updated 2026-12-13 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 42 / 180 |
-| Local runtime labs | 42 executed; 242 unit tests passed across the forty-two labs |
+| Draft manuscripts | 43 / 180 |
+| Local runtime labs | 43 executed; 245 unit tests passed across the forty-three labs |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -94,4 +94,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 042](chapters/042-workload-driven-schema-design.md) is drafted. Its [lab evidence](labs/chapter-042/VALIDATION.txt) records four passing tests. Independent review and publication approval are pending.
 
-Next: Chapter 043 — Indexing and query plans.
+[Chapter 043](chapters/043-indexing-and-query-plans.md) is drafted. Its [lab evidence](labs/chapter-043/VALIDATION.txt) records three passing tests. Independent review and publication approval are pending.
+
+Next: Chapter 044 — Replication and read/write guarantees.
