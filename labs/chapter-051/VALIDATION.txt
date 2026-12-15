@@ -1,0 +1,10 @@
+Chapter 051 | 2026-12-15 | Synthetic order ledger
+Python 3.13.15, SQLite 3.50.4, Windows.
+python -m py_compile work/ch051-run/lab.py: passed.
+python work/ch051-run/lab.py: Ran 4 tests in 0.003s, OK.
+Verified order totals including empty orders, join cardinality, orphan rejection,
+and rollback of header and line after duplicate-key failure. Each test used an
+isolated in-memory database with connection cleanup. Repository replay command:
+python labs/chapter-051/lab.py
+No disk, concurrency, backup, failover or access-control test was run.
+Independent technical review and publication approval pending.

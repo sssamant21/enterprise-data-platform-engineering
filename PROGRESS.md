@@ -1,12 +1,12 @@
 # Manuscript progress
 
-Updated 2026-12-13 | Version 0.1
+Updated 2026-12-15 | Version 0.1
 
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 50 / 180 |
-| Local runtime labs | 49 executed; 275 unit tests passed across the forty-nine labs. Chapter 050 passed four additional offline checks; live integration pending |
+| Draft manuscripts | 51 / 180 |
+| Local runtime labs | 50 executed; 279 unit tests passed across the fifty labs. Chapter 050 passed four additional offline checks; live integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -110,4 +110,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 050](chapters/050-mongodb-production-integration-lab.md) is drafted. Its [validation record](labs/chapter-050/VALIDATION.txt) records four offline reconciliation checks. Live MongoDB integration is pending because the local Docker engine was unavailable. Independent review and publication approval are pending.
 
-Next: Chapter 051 — Relational database fundamentals.
+[Chapter 051](chapters/051-relational-database-fundamentals.md) is drafted. Its [lab evidence](labs/chapter-051/VALIDATION.txt) records four passing SQLite tests. Independent review and publication approval are pending.
+
+Next: Chapter 052 — Constraints and business invariants.
