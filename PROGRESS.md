@@ -5,8 +5,8 @@ Updated 2026-12-16 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 52 / 180 |
-| Local runtime labs | 51 executed; 285 unit tests passed across the fifty-one labs. Chapter 050 passed four additional offline checks; live integration pending |
+| Draft manuscripts | 53 / 180 |
+| Local runtime labs | 52 executed; 290 unit tests passed across the fifty-two labs. Chapter 050 passed four additional offline checks; live integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -114,4 +114,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 052](chapters/052-constraints-and-business-invariants.md) is drafted. Its [lab evidence](labs/chapter-052/VALIDATION.txt) records six passing SQLite tests. Independent review and publication approval are pending.
 
-Next: Chapter 053 — Transactions and isolation.
+[Chapter 053](chapters/053-transactions-and-isolation.md) is drafted. Its [lab evidence](labs/chapter-053/VALIDATION.txt) records five passing two-connection SQLite tests. Independent review and publication approval are pending.
+
+Next: Chapter 054 — Indexing and query optimization.

@@ -1,0 +1,23 @@
+Chapter 053 | 2026-12-16 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch053-run/lab.py (exit 0)
+python work/ch053-run/lab.py (exit 0)
+SQLite 3.50.4
+test_invalid_quantity (__main__.InventoryTests.test_invalid_quantity) ... ok
+test_snapshot_restart (__main__.InventoryTests.test_snapshot_restart) ... ok
+test_stale_absolute_write_loses_reservation (__main__.InventoryTests.test_stale_absolute_write_loses_reservation) ... ok
+test_uncommitted_change_and_rollback (__main__.InventoryTests.test_uncommitted_change_and_rollback) ... ok
+test_writer_contention (__main__.InventoryTests.test_writer_contention) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.131s
+
+OK
+
+Replay: python labs/chapter-053/lab.py
+V01-V02: Author checked chapter structure and SQLite and PostgreSQL documentation.
+V03-V04: Python compiled. Five tests executed against temporary WAL databases.
+V05: Rollback, stale snapshot restart, writer contention, quantity validation
+and a deliberately lost update exercised. Registered cleanup completed.
+Two connections used deterministic sequencing. No stress, crash recovery,
+authorization, external delivery or PostgreSQL runtime tests performed.
+V06: Independent review and publication approval pending.
