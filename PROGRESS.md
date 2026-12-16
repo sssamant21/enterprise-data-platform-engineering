@@ -5,8 +5,8 @@ Updated 2026-12-16 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 56 / 180 |
-| Local runtime labs | 55 executed; 305 unit tests passed across the fifty-five labs. Chapter 050 passed four additional offline checks; live integration pending |
+| Draft manuscripts | 57 / 180 |
+| Local runtime labs | 56 executed; 310 unit tests passed across the fifty-six labs. Chapter 050 passed four additional offline checks; live integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -122,4 +122,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 056](chapters/056-wal-replication-and-cdc.md) is drafted. Its [lab evidence](labs/chapter-056/VALIDATION.txt) records five passing SQLite destination replay tests. Independent review and publication approval are pending.
 
-Next: Chapter 057 — Connection pooling and concurrency.
+[Chapter 057](chapters/057-connection-pooling-and-concurrency.md) is drafted. Its [lab evidence](labs/chapter-057/VALIDATION.txt) records five passing local connection pool tests. Independent review and publication approval are pending.
+
+Next: Chapter 058 — Historical transactions and archival.

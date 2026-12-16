@@ -1,0 +1,23 @@
+Chapter 057 | 2026-12-16 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch057-run/lab.py (exit 0)
+python work/ch057-run/lab.py (exit 0)
+SQLite 3.50.4
+test_exception_rolls_back_on_same_handle (__main__.PoolTests.test_exception_rolls_back_on_same_handle) ... ok
+test_explicit_commit_survives_return (__main__.PoolTests.test_explicit_commit_survives_return) ... ok
+test_saturation_then_recovery (__main__.PoolTests.test_saturation_then_recovery) ... ok
+test_session_state_survives_rollback (__main__.PoolTests.test_session_state_survives_rollback) ... ok
+test_uncommitted_work_is_discarded (__main__.PoolTests.test_uncommitted_work_is_discarded) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.189s
+
+OK
+
+Repository replay: python labs/chapter-057/lab.py
+V01-V02: Author checked structure, PostgreSQL 17 limits and PgBouncer feature matrix.
+V03-V04: Python compilation and five isolated SQLite tests passed.
+V05: Saturation, checkout timeout, recovery, commit, rollback and temporary
+state persistence exercised. Connections and temporary directories cleaned up.
+Session marker persistence demonstrates a limitation of rollback-only cleanup.
+No production access-control, PostgreSQL, PgBouncer, failover or load tests.
+V06: Independent review and publication approval pending.
