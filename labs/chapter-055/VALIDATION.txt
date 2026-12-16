@@ -1,0 +1,23 @@
+Chapter 055 | 2026-12-16 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch055-run/lab.py (exit 0)
+python work/ch055-run/lab.py (exit 0)
+test_corrupted_archive (__main__.LifecycleTests.test_corrupted_archive) ... ok
+test_late_arrival_then_reconcile (__main__.LifecycleTests.test_late_arrival_then_reconcile) ... ok
+test_misrouted_partition (__main__.LifecycleTests.test_misrouted_partition) ... ok
+test_restore_and_repeat (__main__.LifecycleTests.test_restore_and_repeat) ... ok
+test_scope_and_hold (__main__.LifecycleTests.test_scope_and_hold) ... ok
+test_utc_boundary (__main__.LifecycleTests.test_utc_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.031s
+
+OK
+
+Repository replay: python labs/chapter-055/lab.py
+V01-V02: Author checked structure and PostgreSQL 17 documentation.
+V03-V04: Python compilation and six isolated runtime tests passed.
+V05: UTC routing, missing policy inputs, holds, corrupted copy, wrong day,
+repeated restore and late-arrival reconciliation tested. Cleanup completed.
+The synthetic lab uses local files only. postgres and psql were absent from PATH.
+No native database, concurrent cutover, permissions or production recovery tests.
+V06: Independent review and publication approval pending.
