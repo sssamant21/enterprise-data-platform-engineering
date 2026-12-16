@@ -5,8 +5,8 @@ Updated 2026-12-16 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 57 / 180 |
-| Local runtime labs | 56 executed; 310 unit tests passed across the fifty-six labs. Chapter 050 passed four additional offline checks; live integration pending |
+| Draft manuscripts | 58 / 180 |
+| Local runtime labs | 57 executed; 316 unit tests passed across the fifty-seven labs. Chapter 050 passed four additional offline checks; live integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -124,4 +124,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 057](chapters/057-connection-pooling-and-concurrency.md) is drafted. Its [lab evidence](labs/chapter-057/VALIDATION.txt) records five passing local connection pool tests. Independent review and publication approval are pending.
 
-Next: Chapter 058 — Historical transactions and archival.
+[Chapter 058](chapters/058-historical-transactions-and-archival.md) is drafted. Its [lab evidence](labs/chapter-058/VALIDATION.txt) records six passing historical report and archive tests. Independent review and publication approval are pending.
+
+Next: Chapter 059 — Backup, recovery and HA.

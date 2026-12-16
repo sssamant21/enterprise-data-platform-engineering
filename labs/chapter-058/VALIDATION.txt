@@ -1,0 +1,24 @@
+Chapter 058 | 2026-12-16 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch058-run/lab.py (exit 0)
+python work/ch058-run/lab.py (exit 0)
+SQLite 3.50.4
+test_archive_read_only (__main__.HistoryTests.test_archive_read_only) ... ok
+test_damage_and_reopen (__main__.HistoryTests.test_damage_and_reopen) ... ok
+test_knowledge_boundary (__main__.HistoryTests.test_knowledge_boundary) ... ok
+test_original_close (__main__.HistoryTests.test_original_close) ... ok
+test_overlap_stops_report (__main__.HistoryTests.test_overlap_stops_report) ... ok
+test_restatement_and_adjacent_period (__main__.HistoryTests.test_restatement_and_adjacent_period) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.322s
+
+OK
+
+Repository replay: python labs/chapter-058/lab.py
+V01-V02: Author checked chapter structure and SQLite documentation.
+V03-V04: Python compilation and six isolated SQLite tests passed.
+V05: Original close, exclusive cutoff, restatement, adjacent period, duplicate
+revision rejection, read-only enforcement, damage detection and reopening
+the intact archive exercised. Connection and temporary cleanup completed.
+No distributed snapshot, cloud permissions, concurrent cutover or load tests.
+V06: Independent review and publication approval pending.
