@@ -1,0 +1,24 @@
+Chapter 056 | 2026-12-16 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch056-run/lab.py (exit 0)
+python work/ch056-run/lab.py (exit 0)
+SQLite 3.50.4
+test_constraint_failure (__main__.ReplayTests.test_constraint_failure) ... ok
+test_failed_second_change (__main__.ReplayTests.test_failed_second_change) ... ok
+test_gap_then_catch_up (__main__.ReplayTests.test_gap_then_catch_up) ... ok
+test_lost_acknowledgement (__main__.ReplayTests.test_lost_acknowledgement) ... ok
+test_transfer (__main__.ReplayTests.test_transfer) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.220s
+
+OK
+
+Repository replay: python labs/chapter-056/lab.py
+V01-V02: Author checked structure and PostgreSQL 17 documentation.
+V03-V04: Python compilation and five isolated destination tests passed.
+V05: Transfer, replay after clean reopen, sequence gap recovery, unknown
+depot and constraint rollback exercised. Temporary cleanup completed.
+Source batches were synthetic. postgres and psql were absent from PATH.
+PostgreSQL monitoring SQL, WAL streaming, failover, security controls,
+network failures and actual crashes were not tested.
+V06: Independent review and publication approval pending.

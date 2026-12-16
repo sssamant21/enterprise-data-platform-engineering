@@ -5,8 +5,8 @@ Updated 2026-12-16 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 55 / 180 |
-| Local runtime labs | 54 executed; 300 unit tests passed across the fifty-four labs. Chapter 050 passed four additional offline checks; live integration pending |
+| Draft manuscripts | 56 / 180 |
+| Local runtime labs | 55 executed; 305 unit tests passed across the fifty-five labs. Chapter 050 passed four additional offline checks; live integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -120,4 +120,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 055](chapters/055-partitioning-and-data-lifecycle.md) is drafted. Its [lab evidence](labs/chapter-055/VALIDATION.txt) records six passing partition policy and file recovery tests. Independent review and publication approval are pending.
 
-Next: Chapter 056 — WAL, replication and CDC.
+[Chapter 056](chapters/056-wal-replication-and-cdc.md) is drafted. Its [lab evidence](labs/chapter-056/VALIDATION.txt) records five passing SQLite destination replay tests. Independent review and publication approval are pending.
+
+Next: Chapter 057 — Connection pooling and concurrency.
