@@ -1,0 +1,24 @@
+Chapter 052 | 2026-12-16 UTC | Python 3.13.15 | Windows
+python -m py_compile work/ch052-run/lab.py (exit 0)
+python work/ch052-run/lab.py (exit 0)
+SQLite 3.50.4
+test_closed_overlap_is_permitted (__main__.AssignmentTests.test_closed_overlap_is_permitted) ... ok
+test_duplicate_open (__main__.AssignmentTests.test_duplicate_open) ... ok
+test_invalid_times (__main__.AssignmentTests.test_invalid_times) ... ok
+test_recovery_and_stale_retry (__main__.AssignmentTests.test_recovery_and_stale_retry) ... ok
+test_same_label_other_tenant (__main__.AssignmentTests.test_same_label_other_tenant) ... ok
+test_wrong_tenant (__main__.AssignmentTests.test_wrong_tenant) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.005s
+
+OK
+
+Replay from repository root with python labs/chapter-052/lab.py.
+V01-V02: Draft structure and source review by author only.
+V03-V04: Python compilation and six isolated SQLite tests passed.
+V05: Duplicate open assignment, invalid times, tenant mismatch, rollback,
+corrected retry and stale replay exercised. Connection cleanup ran via unittest.
+Closed overlap deliberately accepted. No multi-session load, access control,
+disk recovery or production migration testing.
+V06: Independent review pending.
