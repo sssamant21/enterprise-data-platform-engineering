@@ -1,0 +1,27 @@
+Chapter 054 | 2026-12-16 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch054-run/lab.py (exit 0)
+python work/ch054-run/lab.py (exit 0)
+SQLite 3.50.4
+test_access_path (__main__.FeedTests.test_access_path) ... Before: ['SCAN events', 'USE TEMP B-TREE FOR ORDER BY'] After: ['SEARCH events USING COVERING INDEX feed (tenant=? AND sku=? AND tick>? AND tick<?)']
+ok
+test_lower_bound_and_empty_window (__main__.FeedTests.test_lower_bound_and_empty_window) ... ok
+test_rollback_restores_feed (__main__.FeedTests.test_rollback_restores_feed) ... ok
+test_tie_break_and_upper_bound (__main__.FeedTests.test_tie_break_and_upper_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.261s
+
+OK
+
+Repository replay: python labs/chapter-054/lab.py
+Additional manual check on a fresh FeedTests fixture using the four-column
+narrow index described in the chapter, followed by ANALYZE:
+SEARCH events USING INDEX narrow (tenant=? AND sku=? AND tick>? AND tick<?)
+Ordered result matched baseline:
+[(13560, 79, 2), (13559, 79, -1), (13558, 78, 2), (13557, 78, -1), (13556, 77, 2)]
+V01-V02: Author checked structure and SQLite planner documentation.
+V03-V04: Python compilation and four isolated runtime tests passed.
+V05: Boundary cases, rollback and connection cleanup exercised.
+No deployment, authorization, load, latency or disk measurements.
+Plan text assertions are specific to the tested SQLite build.
+V06: Independent review and publication approval pending.

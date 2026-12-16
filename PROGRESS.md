@@ -5,8 +5,8 @@ Updated 2026-12-16 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 53 / 180 |
-| Local runtime labs | 52 executed; 290 unit tests passed across the fifty-two labs. Chapter 050 passed four additional offline checks; live integration pending |
+| Draft manuscripts | 54 / 180 |
+| Local runtime labs | 53 executed; 294 unit tests passed across the fifty-three labs. Chapter 050 passed four additional offline checks; live integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -116,4 +116,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 053](chapters/053-transactions-and-isolation.md) is drafted. Its [lab evidence](labs/chapter-053/VALIDATION.txt) records five passing two-connection SQLite tests. Independent review and publication approval are pending.
 
-Next: Chapter 054 — Indexing and query optimization.
+[Chapter 054](chapters/054-indexing-and-query-optimization.md) is drafted. Its [lab evidence](labs/chapter-054/VALIDATION.txt) records four passing SQLite tests and a separate narrow-index comparison. Independent review and publication approval are pending.
+
+Next: Chapter 055 — Partitioning and data lifecycle.
