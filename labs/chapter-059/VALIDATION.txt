@@ -1,0 +1,24 @@
+Chapter 059 | 2026-12-17 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch059-run/lab.py (exit 0)
+python work/ch059-run/lab.py (exit 0)
+SQLite 3.50.4
+test_balanced_but_wrong (__main__.RecoveryTests.test_balanced_but_wrong) ... ok
+test_damaged_copy_stops_before_restore (__main__.RecoveryTests.test_damaged_copy_stops_before_restore) ... ok
+test_newer_receipt_needs_reconciliation (__main__.RecoveryTests.test_newer_receipt_needs_reconciliation) ... ok
+test_orphan_detected (__main__.RecoveryTests.test_orphan_detected) ... ok
+test_preserve_existing_target (__main__.RecoveryTests.test_preserve_existing_target) ... ok
+test_restore_before_bad_update (__main__.RecoveryTests.test_restore_before_bad_update) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.335s
+
+OK
+
+Repository replay: python labs/chapter-059/lab.py
+V01-V02: Author checked chapter structure and PostgreSQL 17 and SQLite documentation.
+V03-V04: Python compilation and six isolated SQLite tests passed.
+V05: Verified snapshot restore, source isolation, missing later receipt,
+corrupt copy rejection, existing target protection, depot reconciliation
+and foreign-key validation. Temporary cleanup completed.
+No live failover, PostgreSQL replay, key management or production RTO/RPO tests.
+V06: Independent review and publication approval pending.
