@@ -1,0 +1,24 @@
+Chapter 062 | 2026-12-20 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch062-run/lab.py (exit 0)
+python work/ch062-run/lab.py (exit 0)
+SQLite 3.50.4
+test_analyzer_migration (__main__.MappingTests.test_analyzer_migration) ... ok
+test_exact_scope_and_padding (__main__.MappingTests.test_exact_scope_and_padding) ... ok
+test_invalid_input (__main__.MappingTests.test_invalid_input) ... ok
+test_phrase_collision (__main__.MappingTests.test_phrase_collision) ... ok
+test_tokens (__main__.MappingTests.test_tokens) ... ok
+test_whole_zone_facet (__main__.MappingTests.test_whole_zone_facet) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.010s
+
+OK
+
+Repository replay: python labs/chapter-062/lab.py
+V01-V02: Author checked structure and SQLite and Elasticsearch documentation.
+V03-V04: Python compiled. Six isolated runtime tests passed.
+V05: Checked token collisions, tenant scoping, zero padding, invalid input,
+whole-label grouping and candidate analyzer behavior with original index retained.
+Connections closed during cleanup. No Elasticsearch runtime, production
+authorization or migration load tests.
+V06: Independent review and publication approval pending.
