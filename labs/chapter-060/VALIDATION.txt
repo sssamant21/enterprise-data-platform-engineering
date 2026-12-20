@@ -1,0 +1,25 @@
+Chapter 060 | 2026-12-19 UTC | Windows | Python 3.13.15
+Target: PostgreSQL 17 and psql 17. Status: draft, integration pending.
+python -m py_compile work/ch060-run/check.py (exit 0)
+python work/ch060-run/check.py (exit 0)
+Offline SQLite 3.50.4
+test_claim_once (__main__.FragmentTests.test_claim_once) ... ok
+test_guard (__main__.FragmentTests.test_guard) ... ok
+test_invalid_quantity (__main__.FragmentTests.test_invalid_quantity) ... ok
+test_orphan_event (__main__.FragmentTests.test_orphan_event) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.006s
+
+OK
+
+Repository replay: python labs/chapter-060/check.py
+Pending: psql -X -h localhost -d edpe_lab -v ON_ERROR_STOP=1 -f labs/chapter-060/lab.sql
+V01-V02: Author checked chapter structure and PostgreSQL 17 documentation.
+V03: Python compiled. SQLite executed shared SQL fragments with adapted bindings.
+PostgreSQL syntax and PL/pgSQL compilation remain unverified.
+V04-V05: PostgreSQL runtime, rollback, cleanup and retry checks pending.
+postgres, initdb and psql were absent from PATH. Docker reported the
+dockerDesktopLinuxEngine named pipe was unavailable during image listing.
+No multi-session, production security, network failure or delivery tests.
+V06: Independent review and publication approval pending.
