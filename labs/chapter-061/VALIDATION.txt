@@ -1,0 +1,24 @@
+Chapter 061 | 2026-12-20 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch061-run/lab.py (exit 0)
+python work/ch061-run/lab.py (exit 0)
+SQLite 3.50.4
+test_conjunction (__main__.SearchTests.test_conjunction) ... ok
+test_missing_term (__main__.SearchTests.test_missing_term) ... ok
+test_phrase_and_ranking (__main__.SearchTests.test_phrase_and_ranking) ... ok
+test_revoked_access (__main__.SearchTests.test_revoked_access) ... ok
+test_scope_before_limit (__main__.SearchTests.test_scope_before_limit) ... ok
+test_stale_index_and_recovery (__main__.SearchTests.test_stale_index_and_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.011s
+
+OK
+
+Repository replay: python labs/chapter-061/lab.py
+Additional run: swapped BM25 weights to 1.0, 5.0 in memory and changed
+both ordered [1, 2] expectations to [2, 1]. Same six tests passed in 0.013s.
+V01-V02: Author checked chapter structure and SQLite FTS5 documentation.
+V03-V04: Python compilation and six isolated FTS5 tests passed.
+V05: Tenant filtering, access change, stale postings, rebuild and connection
+cleanup exercised. No distributed, production authorization or load testing.
+V06: Independent review and publication approval pending.

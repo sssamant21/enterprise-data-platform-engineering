@@ -1,12 +1,12 @@
 # Manuscript progress
 
-Updated 2026-12-19 | Version 0.1
+Updated 2026-12-20 | Version 0.1
 
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 60 / 180 |
-| Local runtime labs | 58 executed; 322 unit tests passed across the fifty-eight labs. Chapters 050 and 060 each passed four additional offline checks; live MongoDB and PostgreSQL integration pending |
+| Draft manuscripts | 61 / 180 |
+| Local runtime labs | 59 executed; 328 unit tests passed across the fifty-nine labs. Chapters 050 and 060 each passed four additional offline checks; live MongoDB and PostgreSQL integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -130,4 +130,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 060](chapters/060-postgresql-transactional-integration-lab.md) is drafted. Its [validation record](labs/chapter-060/VALIDATION.txt) covers four offline SQLite fragment checks. PostgreSQL integration is pending because local PostgreSQL tools and the Docker engine were unavailable. Independent review and publication approval are pending.
 
-Next: Chapter 061 — Search engine fundamentals.
+[Chapter 061](chapters/061-search-engine-fundamentals.md) is drafted. Its [lab evidence](labs/chapter-061/VALIDATION.txt) records six passing SQLite FTS5 tests and a reversed-weight experiment. Independent review and publication approval are pending.
+
+Next: Chapter 062 — Mappings, analyzers and keywords.
