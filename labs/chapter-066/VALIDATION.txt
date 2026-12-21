@@ -1,0 +1,23 @@
+Chapter 066 | 2026-12-21 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch066-run/lab.py (exit 0)
+python work/ch066-run/lab.py (exit 0)
+test_changed_placement (__main__.CatalogTests.test_changed_placement) ... ok
+test_collision_and_scope (__main__.CatalogTests.test_collision_and_scope) ... ok
+test_guarded_return (__main__.CatalogTests.test_guarded_return) ... ok
+test_missing_context (__main__.CatalogTests.test_missing_context) ... ok
+test_same_count_stale_content (__main__.CatalogTests.test_same_count_stale_content) ... ok
+test_stale_operator (__main__.CatalogTests.test_stale_operator) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+
+Repository replay: python labs/chapter-066/lab.py
+V01-V02: Author checked structure and Elasticsearch 8.19 documentation.
+V03-V04: Python compiled. Six in-memory model tests passed.
+V05: Routing collision, missing context, changed placement, stale revision,
+replay before rollback and stale operator expectations tested. No persistent
+resources. Synthetic modulo routing only. No live Elasticsearch, concurrent
+migration, production authorization or throughput testing.
+V06: Independent review and publication approval pending.
