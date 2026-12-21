@@ -1,0 +1,26 @@
+Chapter 063 | 2026-12-21 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch063-run/lab.py (exit 0)
+python work/ch063-run/lab.py (exit 0)
+Baseline: {'shard_copies': 56, 'full_window_groups': 28, 'required_mib': 1720320, 'margin_mib': 430080, 'distinct_nodes_possible': True, 'largest_fits_node': True, 'copy_seconds': 384, 'within_deadline': True}
+One node lost: {'shard_copies': 56, 'full_window_groups': 28, 'required_mib': 1720320, 'margin_mib': -107520, 'distinct_nodes_possible': True, 'largest_fits_node': True, 'copy_seconds': 384, 'within_deadline': True}
+test_baseline (__main__.LayoutTests.test_baseline) ... ok
+test_boundary (__main__.LayoutTests.test_boundary) ... ok
+test_invalid_inputs (__main__.LayoutTests.test_invalid_inputs) ... ok
+test_loss_and_extra_node (__main__.LayoutTests.test_loss_and_extra_node) ... ok
+test_placement (__main__.LayoutTests.test_placement) ... ok
+test_skew (__main__.LayoutTests.test_skew) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+
+Repository replay: python labs/chapter-063/lab.py
+Eight-primary variant in chapter (exit 0): 112 copies, 56 groups,
+-107520 MiB margin, 192 seconds per largest copy.
+V01-V02: Author reviewed chapter structure and Elasticsearch 8.19 guidance.
+V03-V04: Python compiled and six in-memory model tests passed.
+V05: Modeled node loss, added capacity, placement, skew, deadline and invalid inputs.
+No persistent resources required cleanup. No live Elasticsearch allocation,
+recovery, access control or throughput tests performed.
+V06: Independent review and publication approval pending.

@@ -1,12 +1,12 @@
 # Manuscript progress
 
-Updated 2026-12-20 | Version 0.1
+Updated 2026-12-21 | Version 0.1
 
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 62 / 180 |
-| Local runtime labs | 60 executed; 334 unit tests passed across the sixty labs. Chapters 050 and 060 each passed four additional offline checks; live MongoDB and PostgreSQL integration pending |
+| Draft manuscripts | 63 / 180 |
+| Local runtime labs | 61 executed; 340 unit tests passed across the sixty-one labs. Chapters 050 and 060 each passed four additional offline checks; live MongoDB and PostgreSQL integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -134,4 +134,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 062](chapters/062-mappings-analyzers-and-keywords.md) is drafted. Its [lab evidence](labs/chapter-062/VALIDATION.txt) records six passing SQLite FTS5 and catalog lookup tests. Independent review and publication approval are pending.
 
-Next: Chapter 063 — Index design and shard sizing.
+[Chapter 063](chapters/063-index-design-and-shard-sizing.md) is drafted. Its [lab evidence](labs/chapter-063/VALIDATION.txt) records six passing shard sizing model tests. Independent review and publication approval are pending.
+
+Next: Chapter 064 — Full-text search and relevance.
