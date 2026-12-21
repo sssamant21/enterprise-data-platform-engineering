@@ -1,0 +1,24 @@
+Chapter 067 | 2026-12-21 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch067-run/lab.py (exit 0)
+python work/ch067-run/lab.py (exit 0)
+SQLite 3.50.4
+test_all_delivery_orders (__main__.ProjectionTests.test_all_delivery_orders) ... ok
+test_duplicate_and_conflict (__main__.ProjectionTests.test_duplicate_and_conflict) ... ok
+test_index_failure_rolls_back_version (__main__.ProjectionTests.test_index_failure_rolls_back_version) ... ok
+test_replacement_and_delay (__main__.ProjectionTests.test_replacement_and_delay) ... ok
+test_tenant_scope (__main__.ProjectionTests.test_tenant_scope) ... ok
+test_withdrawal_survives_reopen (__main__.ProjectionTests.test_withdrawal_survives_reopen) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.321s
+
+OK
+
+Repository replay: python labs/chapter-067/lab.py
+V01-V02: Author reviewed structure and SQLite and Elasticsearch 8.19 documentation.
+V03-V04: Python compiled. Six isolated SQLite FTS5 tests passed.
+V05: Delayed and duplicate updates, conflicting versions, withdrawal after reopen,
+six delivery permutations, tenant separation and rollback after a denied index
+operation exercised. Temporary connection and directory cleanup completed.
+No live Elasticsearch, remote concurrency, transport or production access tests.
+V06: Independent review and publication approval pending.

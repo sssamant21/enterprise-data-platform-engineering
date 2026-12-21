@@ -5,8 +5,8 @@ Updated 2026-12-21 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 66 / 180 |
-| Local runtime labs | 64 executed; 358 unit tests passed across the sixty-four labs. Chapters 050 and 060 each passed four additional offline checks; live MongoDB and PostgreSQL integration pending |
+| Draft manuscripts | 67 / 180 |
+| Local runtime labs | 65 executed; 364 unit tests passed across the sixty-five labs. Chapters 050 and 060 each passed four additional offline checks; live MongoDB and PostgreSQL integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -142,4 +142,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 066](chapters/066-routing-aliases-and-multi-tenancy.md) is drafted. Its [lab evidence](labs/chapter-066/VALIDATION.txt) records six passing routing and alias model tests. Independent review and publication approval are pending.
 
-Next: Chapter 067 — Mutable records and versioned indexing.
+[Chapter 067](chapters/067-mutable-records-and-versioned-indexing.md) is drafted. Its [lab evidence](labs/chapter-067/VALIDATION.txt) records six passing SQLite versioned indexing tests. Independent review and publication approval are pending.
+
+Next: Chapter 068 — ILM and historical search.
