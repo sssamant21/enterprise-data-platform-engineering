@@ -5,8 +5,8 @@ Updated 2026-12-21 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 64 / 180 |
-| Local runtime labs | 62 executed; 346 unit tests passed across the sixty-two labs. Chapters 050 and 060 each passed four additional offline checks; live MongoDB and PostgreSQL integration pending |
+| Draft manuscripts | 65 / 180 |
+| Local runtime labs | 63 executed; 352 unit tests passed across the sixty-three labs. Chapters 050 and 060 each passed four additional offline checks; live MongoDB and PostgreSQL integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -138,4 +138,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 064](chapters/064-full-text-search-and-relevance.md) is drafted. Its [lab evidence](labs/chapter-064/VALIDATION.txt) records six passing SQLite FTS5 relevance tests and a top-one experiment. Independent review and publication approval are pending.
 
-Next: Chapter 065 — Filters, sorting and aggregations.
+[Chapter 065](chapters/065-filters-sorting-and-aggregations.md) is drafted. Its [lab evidence](labs/chapter-065/VALIDATION.txt) records six passing SQLite filtering, pagination and aggregation tests. Independent review and publication approval are pending.
+
+Next: Chapter 066 — Routing, aliases and multi-tenancy.
