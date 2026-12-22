@@ -5,8 +5,8 @@ Updated 2026-12-21 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 68 / 180 |
-| Local runtime labs | 66 executed; 370 unit tests passed across the sixty-six labs. Chapters 050 and 060 each passed four additional offline checks; live MongoDB and PostgreSQL integration pending |
+| Draft manuscripts | 69 / 180 |
+| Local runtime labs | 67 executed; 375 unit tests passed across the sixty-seven labs. Chapters 050 and 060 each passed four additional offline checks; live MongoDB and PostgreSQL integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -146,4 +146,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 068](chapters/068-ilm-and-historical-search.md) is drafted. Its [lab evidence](labs/chapter-068/VALIDATION.txt) records six passing lifecycle and historical routing model tests. Independent review and publication approval are pending.
 
-Next: Chapter 069 — Performance, recovery and rebuildability.
+[Chapter 069](chapters/069-performance-recovery-and-rebuildability.md) is drafted. Its [lab evidence](labs/chapter-069/VALIDATION.txt) records five passing SQLite FTS5 tests and a timed 20,000-row rebuild. Independent review and publication approval are pending.
+
+Next: Chapter 070 — Elasticsearch integration lab.

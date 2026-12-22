@@ -1,0 +1,24 @@
+Chapter 069 | 2026-12-21 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch069-run/lab.py (exit 0)
+python work/ch069-run/lab.py (exit 0)
+SQLite 3.50.4
+20000 rows: copy 0.0610s, verify and switch 0.0492s
+test_extra_document (__main__.RecoveryTests.test_extra_document) ... ok
+test_interrupted_copy_and_retry (__main__.RecoveryTests.test_interrupted_copy_and_retry) ... ok
+test_live_view_uses_promoted_copy (__main__.RecoveryTests.test_live_view_uses_promoted_copy) ... ok
+test_missing_document (__main__.RecoveryTests.test_missing_document) ... ok
+test_same_count_drift_and_replay (__main__.RecoveryTests.test_same_count_drift_and_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.013s
+
+OK
+
+Repository replay: python labs/chapter-069/lab.py
+V01-V02: Author checked structure and SQLite and Elasticsearch 8.19 documentation.
+V03-V04: Python compiled. Five tests passed. The 20,000-row timing was a
+separate in-memory trial excluding seeding. Test runner duration excludes it.
+V05: Interrupted copy, rollback and retry, stale data replay, extra and missing
+documents and post-switch view checked. Connections closed during cleanup.
+No live Elasticsearch, distributed replay, production load or access tests.
+V06: Independent review and publication approval pending.
