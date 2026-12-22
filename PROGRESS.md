@@ -5,8 +5,8 @@ Updated 2026-12-22 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 71 / 180 |
-| Local runtime labs | 68 executed; 381 unit tests passed across the sixty-eight labs. Chapters 050 and 060 each passed four additional offline checks, and 070 passed five. Live MongoDB, PostgreSQL and Elasticsearch integration pending |
+| Draft manuscripts | 72 / 180 |
+| Local runtime labs | 69 executed; 387 unit tests passed across the sixty-nine labs. Chapters 050 and 060 each passed four additional offline checks, and 070 passed five. Live MongoDB, PostgreSQL and Elasticsearch integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -152,4 +152,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 071](chapters/071-caching-fundamentals-and-data-structures.md) is drafted. Its [lab evidence](labs/chapter-071/VALIDATION.txt) records six passing cache tests and a 500-read capacity comparison. Independent review and publication approval are pending.
 
-Next: Chapter 072 — Cache-aside and read-through patterns.
+[Chapter 072](chapters/072-cache-aside-and-read-through-patterns.md) is drafted. Its [lab evidence](labs/chapter-072/VALIDATION.txt) records six passing asynchronous cache tests. Independent review and publication approval are pending.
+
+Next: Chapter 073 — Cache keys, TTL and eviction.

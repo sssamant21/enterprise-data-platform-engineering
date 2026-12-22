@@ -1,0 +1,26 @@
+Chapter 072 | 2026-12-22 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch072-run/lab.py (exit 0)
+python work/ch072-run/lab.py (exit 0, test summary with local paths omitted)
+test_cancel_one_waiter (__main__.PatternTests.test_cancel_one_waiter) ... ok
+test_failed_load_and_retry (__main__.PatternTests.test_failed_load_and_retry) ... ok
+test_independent_tenants (__main__.PatternTests.test_independent_tenants) ... ok
+test_invalidation_during_load (__main__.PatternTests.test_invalidation_during_load) ... ok
+test_shared_fill (__main__.PatternTests.test_shared_fill) ... ok
+test_uncoordinated_aside (__main__.PatternTests.test_uncoordinated_aside) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.516s
+
+OK
+
+Asyncio reported a 0.113 s slow task during uncoordinated burst setup.
+python -X dev work/ch072-run/lab.py also passed all six tests in 1.317s,
+with a 0.102 s slow task diagnostic during the shared burst test.
+These timings are not performance benchmarks.
+Repository replay: python labs/chapter-072/lab.py
+V01-V02: Author checked structure and Microsoft and Python documentation.
+V03-V04: Python compiled. Six isolated asynchronous tests passed.
+V05: Twenty callers yielded 20 uncoordinated loads versus one shared load.
+Cancellation, invalidation, failed load and retry, and scoped keys exercised.
+No persistent resources. No live Redis, distributed or production access tests.
+V06: Independent review and publication approval pending.
