@@ -5,8 +5,8 @@ Updated 2026-12-22 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 70 / 180 |
-| Local runtime labs | 67 executed; 375 unit tests passed across the sixty-seven labs. Chapters 050 and 060 each passed four additional offline checks, and 070 passed five. Live MongoDB, PostgreSQL and Elasticsearch integration pending |
+| Draft manuscripts | 71 / 180 |
+| Local runtime labs | 68 executed; 381 unit tests passed across the sixty-eight labs. Chapters 050 and 060 each passed four additional offline checks, and 070 passed five. Live MongoDB, PostgreSQL and Elasticsearch integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -150,4 +150,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 070](chapters/070-elasticsearch-integration-lab.md) is drafted. Its [validation record](labs/chapter-070/VALIDATION.txt) covers five passing offline checks. Live Elasticsearch integration is pending because the Docker Linux engine was unavailable. Independent review and publication approval are pending.
 
-Next: Chapter 071 — Caching fundamentals and data structures.
+[Chapter 071](chapters/071-caching-fundamentals-and-data-structures.md) is drafted. Its [lab evidence](labs/chapter-071/VALIDATION.txt) records six passing cache tests and a 500-read capacity comparison. Independent review and publication approval are pending.
+
+Next: Chapter 072 — Cache-aside and read-through patterns.

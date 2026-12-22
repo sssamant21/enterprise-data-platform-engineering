@@ -1,0 +1,26 @@
+Chapter 071 | 2026-12-22 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch071-run/lab.py (exit 0)
+python work/ch071-run/lab.py (exit 0)
+test_expired_recent_entry_before_live_victim (__main__.CacheTests.test_expired_recent_entry_before_live_victim) ... ok
+test_fixed_expiry (__main__.CacheTests.test_fixed_expiry) ... ok
+test_invalid_limits (__main__.CacheTests.test_invalid_limits) ... ok
+test_loader_failure_and_retry (__main__.CacheTests.test_loader_failure_and_retry) ... ok
+test_recency_trace (__main__.CacheTests.test_recency_trace) ... ok
+test_tenant_and_locale (__main__.CacheTests.test_tenant_and_locale) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+
+Repository replay: python labs/chapter-071/lab.py
+Capacity experiment in chapter: 100 repetitions of A B A C B, clock frozen.
+capacity hits misses evictions
+2 199 301 299
+3 497 3 0
+V01-V02: Author reviewed structure and Python and Redis documentation.
+V03-V04: Python compiled. Six in-memory tests passed.
+V05: Fixed expiration, LRU order, tenant and locale keys, failed fill and retry,
+expired entry reclamation and invalid limits checked. No persistent resources.
+No live Redis, concurrent load, production authorization or memory tests.
+V06: Independent review and publication approval pending.
