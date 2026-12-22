@@ -1,0 +1,26 @@
+Chapter 070 | 2026-12-22 UTC | Windows | Python 3.13.15
+Target: docker.elastic.co/elasticsearch/elasticsearch:8.19.26
+python -m py_compile work/ch070-run/lab.py (exit 0)
+python work/ch070-run/lab.py (exit 0)
+test_framing (__main__.OfflineTests.test_framing) ... ok
+test_item_failure (__main__.OfflineTests.test_item_failure) ... ok
+test_partial_response (__main__.OfflineTests.test_partial_response) ... ok
+test_scope (__main__.OfflineTests.test_scope) ... ok
+test_unexpected_bucket (__main__.OfflineTests.test_unexpected_bucket) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.010s
+
+OK
+
+python work/ch070-run/lab.py --live (exit 1)
+Docker could not connect to the dockerDesktopLinuxEngine named pipe.
+The failure occurred before container creation. No Elasticsearch requests ran.
+Repository replay:
+python labs/chapter-070/lab.py
+python labs/chapter-070/lab.py --live
+V01-V02: Author checked chapter structure and Elasticsearch 8.19 documentation.
+V03: Python compiled. Five offline request and response checks passed.
+V04-V05: Live ingest, search, conflict handling, isolation and container cleanup
+remain unverified. No production permissions, failover or load tests.
+V06: Independent review and publication approval pending.
