@@ -1,0 +1,22 @@
+Chapter 076 | 2026-12-23 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch076-run/lab.py (exit 0)
+python work/ch076-run/lab.py (exit 0)
+test_cooldown_and_recovery (__main__.GuardTests.test_cooldown_and_recovery) ... ok
+test_full_capacity_still_accepts_joiners (__main__.GuardTests.test_full_capacity_still_accepts_joiners) ... ok
+test_hot_key (__main__.GuardTests.test_hot_key) ... ok
+test_stale_boundary (__main__.GuardTests.test_stale_boundary) ... ok
+test_waiter_cancellation (__main__.GuardTests.test_waiter_cancellation) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.712s
+
+OK
+
+Repository replay: python labs/chapter-076/lab.py
+V01-V02: Author reviewed structure, Python documentation, RFC 5861 and AWS guidance.
+V03-V04: Python compiled. Five isolated event-loop tests passed.
+V05: Twenty readers shared one load. Full capacity, recovery, cooldown,
+strict and stale-tolerant reads, hard expiry and cancellation exercised.
+No persistent resources. No distributed coordination, live Redis, production
+authorization or load testing. Policy time was simulated.
+V06: Independent review and publication approval pending.

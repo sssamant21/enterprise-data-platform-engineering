@@ -5,8 +5,8 @@ Updated 2026-12-23 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 75 / 180 |
-| Local runtime labs | 72 executed; 405 unit tests passed across the seventy-two labs. Chapters 050 and 060 each passed four additional offline checks, and 070 passed five. Live MongoDB, PostgreSQL and Elasticsearch integration pending |
+| Draft manuscripts | 76 / 180 |
+| Local runtime labs | 73 executed; 410 unit tests passed across the seventy-three labs. Chapters 050 and 060 each passed four additional offline checks, and 070 passed five. Live MongoDB, PostgreSQL and Elasticsearch integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -160,4 +160,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 075](chapters/075-event-driven-invalidation-and-versioning.md) is drafted. Its [lab evidence](labs/chapter-075/VALIDATION.txt) records six passing SQLite invalidation and versioning tests. Independent review and publication approval are pending.
 
-Next: Chapter 076 — Cache stampede and failure protection.
+[Chapter 076](chapters/076-cache-stampede-and-failure-protection.md) is drafted. Its [lab evidence](labs/chapter-076/VALIDATION.txt) records five passing asynchronous cache protection tests. Independent review and publication approval are pending.
+
+Next: Chapter 077 — Tenant isolation and PHI-aware caching.
