@@ -1,0 +1,24 @@
+Chapter 077 | 2026-12-23 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch077-run/lab.py (exit 0)
+python work/ch077-run/lab.py (exit 0)
+test_cache_outage (__main__.IsolationTests.test_cache_outage) ... ok
+test_change_during_load (__main__.IsolationTests.test_change_during_load) ... ok
+test_policy_outage (__main__.IsolationTests.test_policy_outage) ... ok
+test_restricted_bypass (__main__.IsolationTests.test_restricted_bypass) ... ok
+test_revocation_on_hit (__main__.IsolationTests.test_revocation_on_hit) ... ok
+test_same_local_id (__main__.IsolationTests.test_same_local_id) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+
+Repository replay: python labs/chapter-077/lab.py
+V01-V02: Author checked structure and consulted HHS and HTTP caching guidance.
+V03-V04: Python compiled. Six synthetic in-memory tests passed.
+V05: Same local ID across tenants, revoked warm access, policy outage and
+recovery, grant change during load, restricted bypass and cache outage tested.
+No persistent resources. No real identities, health records or credentials.
+No production authentication, HTTP enforcement, Redis, distributed revocation
+or compliance assessment. The no-store marker is a simulated response field.
+V06: Independent review and publication approval pending.
