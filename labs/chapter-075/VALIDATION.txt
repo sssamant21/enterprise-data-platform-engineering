@@ -1,0 +1,24 @@
+Chapter 075 | 2026-12-23 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch075-run/lab.py (exit 0)
+python work/ch075-run/lab.py (exit 0)
+SQLite 3.50.4
+test_all_orders (__main__.FenceTests.test_all_orders) ... ok
+test_delayed_fill (__main__.FenceTests.test_delayed_fill) ... ok
+test_duplicate_and_conflict (__main__.FenceTests.test_duplicate_and_conflict) ... ok
+test_eviction_and_reopen (__main__.FenceTests.test_eviction_and_reopen) ... ok
+test_failed_fill_rolls_back_fence (__main__.FenceTests.test_failed_fill_rolls_back_fence) ... ok
+test_tenant_scope (__main__.FenceTests.test_tenant_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.386s
+
+OK
+
+Repository replay: python labs/chapter-075/lab.py
+V01-V02: Author checked structure and Redis documentation.
+V03-V04: Python compiled. Six isolated SQLite tests passed.
+V05: Delayed fill, six event permutations, duplicate and conflict,
+eviction and reopen, failed price admission rollback and tenant scope tested.
+Temporary database cleanup completed. No live Redis, distributed delivery,
+concurrent writer, production authorization or load tests.
+V06: Independent review and publication approval pending.
