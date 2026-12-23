@@ -1,0 +1,24 @@
+Chapter 073 | 2026-12-23 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch073-run/lab.py (exit 0)
+python work/ch073-run/lab.py (exit 0)
+Key bytes: 24 Two-entry budget: 56
+test_byte_pressure (__main__.PolicyTests.test_byte_pressure) ... ok
+test_component_boundaries (__main__.PolicyTests.test_component_boundaries) ... ok
+test_expired_before_live (__main__.PolicyTests.test_expired_before_live) ... ok
+test_key_bytes (__main__.PolicyTests.test_key_bytes) ... ok
+test_oversize_replacement (__main__.PolicyTests.test_oversize_replacement) ... ok
+test_promotion_keeps_deadline (__main__.PolicyTests.test_promotion_keeps_deadline) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+
+Repository replay: python labs/chapter-073/lab.py
+V01-V02: Author checked structure and Redis command and eviction documentation.
+V03-V04: Python compiled. Six isolated in-memory model tests passed.
+V05: Key boundaries, UTF-8 lengths, deadline preservation across tiers,
+eviction, expiration and oversized replacement exercised. No persistent resources.
+redis-server and redis-cli were absent from PATH. No live Redis, distributed
+clock, concurrency, authorization or production memory tests.
+V06: Independent review and publication approval pending.
