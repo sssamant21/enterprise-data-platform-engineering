@@ -1,0 +1,24 @@
+Chapter 078 | Draft | 2026-12-23
+Windows, Python 3.13.15, standard library, synthetic inputs.
+Local staging path work/ch078-run/lab.py corresponds to labs/chapter-078/lab.py.
+
+V01: Checked section headings and manuscript paths. No automated link crawl.
+V02: Compared replication, quorum, WAIT and eviction assumptions with Redis documentation linked in the chapter. No independent architecture review.
+V03: python -m py_compile work/ch078-run/lab.py passed.
+V04: python work/ch078-run/lab.py passed.
+Baseline {'node_margin_mib': 512, 'fleet_dataset_mib': 30720, 'gap_mib': 1080, 'backlog_margin_mib': -56, 'partial_catchup_seconds': None, 'enough_voters': True}
+Larger backlog {'node_margin_mib': 0, 'fleet_dataset_mib': 30720, 'gap_mib': 1080, 'backlog_margin_mib': 456, 'partial_catchup_seconds': 60, 'enough_voters': True}
+test_baseline (__main__.CapacityTests.test_baseline) ... ok
+test_expanded_backlog (__main__.CapacityTests.test_expanded_backlog) ... ok
+test_invalid_inputs (__main__.CapacityTests.test_invalid_inputs) ... ok
+test_no_surplus (__main__.CapacityTests.test_no_surplus) ... ok
+test_preexisting_lag (__main__.CapacityTests.test_preexisting_lag) ... ok
+test_quorum_and_majority (__main__.CapacityTests.test_quorum_and_majority) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+
+V05: Model only. Tested prior lag, insufficient history, no surplus throughput, voter thresholds and invalid inputs. No persistent service or data to clean up. Redis server and CLI unavailable on PATH. Live failover, recovery, security controls and memory measurements remain untested.
+V06: Independent review and publication approval pending.

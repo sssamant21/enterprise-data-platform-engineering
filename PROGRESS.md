@@ -5,8 +5,8 @@ Updated 2026-12-23 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 77 / 180 |
-| Local runtime labs | 74 executed; 416 unit tests passed across the seventy-four labs. Chapters 050 and 060 each passed four additional offline checks, and 070 passed five. Live MongoDB, PostgreSQL and Elasticsearch integration pending |
+| Draft manuscripts | 78 / 180 |
+| Local runtime labs | 75 executed; 422 unit tests passed across the seventy-five labs. Chapters 050 and 060 each passed four additional offline checks, and 070 passed five. Live MongoDB, PostgreSQL, Elasticsearch and Redis integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -164,4 +164,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 077](chapters/077-tenant-isolation-and-phi-aware-caching.md) is drafted. Its [lab evidence](labs/chapter-077/VALIDATION.txt) records six passing synthetic tenant isolation and policy tests. Independent review and publication approval are pending.
 
-Next: Chapter 078 — Redis capacity, replication and availability.
+[Chapter 078](chapters/078-redis-capacity-replication-and-availability.md) is drafted. Its [lab evidence](labs/chapter-078/VALIDATION.txt) records six passing Redis capacity and replication model tests. Independent review and publication approval are pending.
+
+Next: Chapter 079 — Cache observability and benchmarking.
