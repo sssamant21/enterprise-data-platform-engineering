@@ -1,0 +1,25 @@
+Chapter 079 | Draft | 2026-12-23
+Windows, Python 3.13.15, standard library. Run in work/ch079-run corresponding to labs/chapter-079.
+V01: Checked headings, preceding chapter and lab paths against the outline and file list.
+V02: Checked Redis INFO counters, benchmark pipeline options and Prometheus aggregation guidance against linked sources.
+V03: python -m py_compile lab.py passed.
+V04: python -B lab.py followed by
+python -B -c "import lab; print(lab.report(lab.CANDIDATE[:-10]+[('miss',40)]*10))"
+control {'hit_pct': 95.0, 'p99_ms': 40, 'good_pct': 100.0, 'origin_rps': 5.0, 'timeouts': 0, 'accept': True}
+candidate {'hit_pct': 98.9795918367347, 'p99_ms': 120, 'good_pct': 98.0, 'origin_rps': 3.0, 'timeouts': 20, 'accept': False}
+test_boundary (__main__.Experiment.test_boundary) ... ok
+test_control (__main__.Experiment.test_control) ... ok
+test_incomplete (__main__.Experiment.test_incomplete) ... ok
+test_invalid (__main__.Experiment.test_invalid) ... ok
+test_no_answers (__main__.Experiment.test_no_answers) ... ok
+test_origin_limit (__main__.Experiment.test_origin_limit) ... ok
+test_regression (__main__.Experiment.test_regression) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+OK
+{'hit_pct': 97.97979797979798, 'p99_ms': 40, 'good_pct': 99.0, 'origin_rps': 3.0, 'timeouts': 10, 'accept': True}
+
+V05: Timeout regression rejected. Replacing ten timeouts with misses restored acceptance in memory. Missing rows and malformed observations tested. No external data, services or keys. No live load, failover, security or production cleanup tested. Synthetic elapsed times are inputs, not measurements of Redis.
+V06: Independent review and publication approval pending.
