@@ -5,8 +5,8 @@ Updated 2026-12-23 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 73 / 180 |
-| Local runtime labs | 70 executed; 393 unit tests passed across the seventy labs. Chapters 050 and 060 each passed four additional offline checks, and 070 passed five. Live MongoDB, PostgreSQL and Elasticsearch integration pending |
+| Draft manuscripts | 74 / 180 |
+| Local runtime labs | 71 executed; 399 unit tests passed across the seventy-one labs. Chapters 050 and 060 each passed four additional offline checks, and 070 passed five. Live MongoDB, PostgreSQL and Elasticsearch integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -156,4 +156,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 073](chapters/073-cache-keys-ttl-and-eviction.md) is drafted. Its [lab evidence](labs/chapter-073/VALIDATION.txt) records six passing cache key, deadline and eviction tests. Independent review and publication approval are pending.
 
-Next: Chapter 074 — Hot data identification and prewarming.
+[Chapter 074](chapters/074-hot-data-identification-and-prewarming.md) is drafted. Its [lab evidence](labs/chapter-074/VALIDATION.txt) records six passing prewarming model tests and a two-read comparison. Independent review and publication approval are pending.
+
+Next: Chapter 075 — Event-driven invalidation and versioning.

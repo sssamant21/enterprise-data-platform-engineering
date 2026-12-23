@@ -1,0 +1,25 @@
+Chapter 074 | 2026-12-23 UTC | Windows | Python 3.13.15
+python -m py_compile work/ch074-run/lab.py (exit 0)
+python work/ch074-run/lab.py (exit 0)
+Plan: ['B', 'C', 'E'] Replay: (2, 92, 5)
+test_bad_inputs (__main__.PrewarmTests.test_bad_inputs) ... ok
+test_budget (__main__.PrewarmTests.test_budget) ... ok
+test_deadline (__main__.PrewarmTests.test_deadline) ... ok
+test_holdout (__main__.PrewarmTests.test_holdout) ... ok
+test_partial_failure (__main__.PrewarmTests.test_partial_failure) ... ok
+test_repeat_burst (__main__.PrewarmTests.test_repeat_burst) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+
+Repository replay: python labs/chapter-074/lab.py
+Additional two-read experiment from chapter (exit 0): ['B', 'C'] (2, 92, 4)
+V01-V02: Author checked structure and Redis and Python documentation.
+V03-V04: Python compiled. Six in-memory tests passed.
+V05: Budget limits, repeated demand, deadline, held-out replay, failed load,
+recovery and invalid inputs modeled. No persistent resources.
+Miss costs are synthetic inputs. No live Redis, production authorization,
+concurrency, trace collection or latency measurements.
+V06: Independent review and publication approval pending.
