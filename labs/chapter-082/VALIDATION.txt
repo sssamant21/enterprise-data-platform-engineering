@@ -1,0 +1,27 @@
+Chapter 082 | Draft | 2026-12-24
+Windows, Python 3.13.15, standard library. Local work/ch082-run corresponds to labs/chapter-082.
+V01: Checked title against outline, preceding chapter and lab paths.
+V02: Reviewed Snowflake architecture, minimum billing, cache, concurrency and history documentation linked in chapter. Single-lane scheduling and fixed startup are illustrative assumptions.
+V03: python -m py_compile lab.py passed.
+V04: python -B lab.py followed by
+python -B -c "from lab import replay,TRACE; print(replay(TRACE,True,boot=12)); print(replay(TRACE[1:]+[(30,'load',120)]))"
+shared [125, 120, 115] {'shared': 170} total 170
+split [10, 5, 5] {'load': 155, 'bi': 60} total 215
+split-long [10, 5, 5] {'load': 245, 'bi': 145} total 390
+test_bad_input (__main__.TestReplay.test_bad_input) ... ok
+test_empty (__main__.TestReplay.test_empty) ... ok
+test_exact_suspend_boundary (__main__.TestReplay.test_exact_suspend_boundary) ... ok
+test_restart_floor (__main__.TestReplay.test_restart_floor) ... ok
+test_shared (__main__.TestReplay.test_shared) ... ok
+test_split (__main__.TestReplay.test_split) ... ok
+test_warm (__main__.TestReplay.test_warm) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+([17, 12, 7], {'load': 162, 'bi': 60})
+([10, 5, 5], {'shared': 175})
+
+V05: Checked malformed input rejection, exact suspension boundary, warm reuse and restart minimum. Longer startup caused deadline misses and deferred loading missed publication. No external services or persistent data. Live failover, permissions, billing and Snowflake performance not tested.
+V06: Independent review and publication approval pending.

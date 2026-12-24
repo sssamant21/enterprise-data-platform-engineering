@@ -5,8 +5,8 @@ Updated 2026-12-24 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 81 / 180 |
-| Local runtime labs | 77 executed; 435 unit tests passed across the seventy-seven labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five and 080 passed seven. Live MongoDB, PostgreSQL, Elasticsearch and Redis integration pending |
+| Draft manuscripts | 82 / 180 |
+| Local runtime labs | 78 executed; 442 unit tests passed across the seventy-eight labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five and 080 passed seven. Live MongoDB, PostgreSQL, Elasticsearch and Redis integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -172,4 +172,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 081](chapters/081-warehouse-architecture-and-olap.md) is drafted. Its [lab evidence](labs/chapter-081/VALIDATION.txt) records six passing SQLite tests of snapshot publication, aggregation and recovery. Independent review and publication approval are pending.
 
-Next: Chapter 082 — Storage, compute and virtual warehouses.
+[Chapter 082](chapters/082-storage-compute-and-virtual-warehouses.md) is drafted. Its [lab evidence](labs/chapter-082/VALIDATION.txt) records seven passing scheduling model tests. Live Snowflake validation, independent review and publication approval are pending.
+
+Next: Chapter 083 — Data loading and staging.
