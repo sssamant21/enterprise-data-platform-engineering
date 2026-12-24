@@ -1,0 +1,22 @@
+Chapter 080 | Draft | 2026-12-23
+Windows, Python 3.13.15. Local work/ch080-run corresponds to labs/chapter-080.
+V01: Checked chapter title, previous chapter, lab and evidence paths.
+V02: Reviewed GET, SET PX, PTTL, redis-cli and Docker network documentation linked in chapter. Target Redis 7.4.7, not executed.
+V03: python -m py_compile lab.py passed.
+V04: python -B lab.py passed offline.
+test_bypass (__main__.Contract.test_bypass) ... ok
+test_expiry (__main__.Contract.test_expiry) ... ok
+test_invalid_scope (__main__.Contract.test_invalid_scope) ... ok
+test_lost_reply (__main__.Contract.test_lost_reply) ... ok
+test_missing_origin (__main__.Contract.test_missing_origin) ... ok
+test_repair (__main__.Contract.test_repair) ... ok
+test_routing (__main__.Contract.test_routing) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK
+
+Live preflight: docker context show returned desktop-linux. docker image list redis failed because the dockerDesktopLinuxEngine pipe was unavailable. docker desktop status could not retrieve status. Live mode not run. No container created or image pulled.
+V05: Synthetic memory tests cover read timeout, lost fill acknowledgement, expiry and refill, malformed value repair, tenant/revision routing, invalid scope and missing origin. No live expiry, concurrency, authorization, container cleanup or failover verification.
+V06: Independent review and publication approval pending.
