@@ -1,0 +1,25 @@
+Chapter 084 | Draft | 2026-12-24
+Windows, CPython 3.13.15, SQLite 3.50.4. Local work/ch084-run corresponds to labs/chapter-084.
+V01: Checked outline title, preceding chapter, lab and evidence paths.
+V02: Reviewed dimensional grain, Type 2 history, additive measures, Snowflake standard table constraints and SQLite join behavior using the cited sources.
+V03: python -m py_compile lab.py passed. SQLite schema and joins exercised at runtime.
+V04: python -B lab.py followed by
+python -B -c "import lab as m; d=m.setup(); m.build(d, [(11,'P','West',0,1), *m.VERSIONS[1:]]); print(d.execute(m.REPORT).fetchall()); d.close()"
+Code-only join (7, 6000)
+Posting region [('East', 2, 2000), ('North', 1, 3000), ('West', 1, -500)]
+test_boundary (__main__.Model.test_boundary) ... ok
+test_controls (__main__.Model.test_controls) ... ok
+test_duplicate (__main__.Model.test_duplicate) ... ok
+test_fanout (__main__.Model.test_fanout) ... ok
+test_gap_then_recovery (__main__.Model.test_gap_then_recovery) ... ok
+test_report (__main__.Model.test_report) ... ok
+test_unused_overlap (__main__.Model.test_unused_overlap) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.007s
+
+OK
+[('North', 1, 3000), ('West', 3, 1500)]
+
+V05: Reproduced seven joined rows and 6000 cents with the incorrect join. Verified four resolved lines, exclusive boundary, unused overlap rejection, duplicate rejection, rollback and retry after missing history, and rollback on failed totals. Label substitution passed global controls despite changing regional totals. In-memory connections closed. No cloud execution, live permissions, concurrency, durable recovery or scale tests.
+V06: Independent review and publication approval pending.
