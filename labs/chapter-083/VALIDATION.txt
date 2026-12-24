@@ -1,0 +1,28 @@
+Chapter 083 | Draft | 2026-12-24
+Windows, CPython 3.13.15, SQLite 3.50.4. Local work/ch083-run corresponds to labs/chapter-083.
+V01: Checked title against outline and navigation to Chapters 081 and 082, lab and evidence.
+V02: Reviewed stage types, COPY validation mode, load metadata and Python CSV and transaction documentation. Synthetic producer and consumer share a process.
+V03: python -m py_compile lab.py passed. SQLite statements exercised locally. Snowflake COPY example reviewed against documentation only.
+V04: python -B lab.py followed by
+python -B -c "from lab import *; d=database(); print([load(d,b,EXPECTED,FILES) for b in ('42','43')]); print(d.execute('SELECT COUNT(*), SUM(cents) FROM staged').fetchone()); d.close()"
+accepted
+already accepted
+[('a.csv', 2, 2000), ('b.csv', 2, 2500)]
+test_changed_bytes (__main__.Loader.test_changed_bytes) ... ok
+test_conflict (__main__.Loader.test_conflict) ... ok
+test_controls (__main__.Loader.test_controls) ... ok
+test_duplicate (__main__.Loader.test_duplicate) ... ok
+test_header (__main__.Loader.test_header) ... ok
+test_inventory (__main__.Loader.test_inventory) ... ok
+test_malformed_and_retry (__main__.Loader.test_malformed_and_retry) ... ok
+test_replay (__main__.Loader.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.009s
+
+OK
+['accepted', 'accepted']
+(8, 9000)
+
+V05: Inventory and byte mismatches, header drift, cross-file duplication, count and amount errors, conflicting identity, replay and malformed input tested. Failed parse left no rows or receipt and corrected retry succeeded. Distinct batch IDs accepted the same content. In-memory connections closed. No durable restart, concurrent workers, cloud permissions or live Snowflake tested.
+V06: Independent review and publication approval pending.
