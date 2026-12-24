@@ -1,0 +1,29 @@
+Chapter 081 | Draft | 2026-12-24
+Windows, CPython 3.13.15, SQLite 3.50.4. Local work/ch081-run corresponds to labs/chapter-081.
+V01: Checked outline title, preceding chapter, lab and evidence paths.
+V02: Reviewed grain, physical storage and transaction semantics against chapter sources. Controls are synthetic constants. No independent reconciliation performed.
+V03: python -m py_compile lab.py passed. Schema and rollup SQL exercised in SQLite.
+V04: python -B lab.py passed.
+1 [('2026-12-01', 'East', 2, 1, 2000), ('2026-12-01', 'West', 1, 1, 3000), ('2026-12-02', 'East', 1, 1, -500)]
+2 [('2026-12-01', 'East', 2, 1, 2000), ('2026-12-01', 'West', 2, 2, 3700), ('2026-12-02', 'East', 1, 1, -500)]
+test_duplicate (__main__.Tests.test_duplicate) ... ok
+test_failed_control_then_recovery (__main__.Tests.test_failed_control_then_recovery) ... ok
+test_history (__main__.Tests.test_history) ... ok
+test_no_empty_publication (__main__.Tests.test_no_empty_publication) ... ok
+test_replay (__main__.Tests.test_replay) ... ok
+test_rollup (__main__.Tests.test_rollup) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.009s
+
+OK
+
+Extra checks using the chapter's lab steps 3 and 4:
+West drill-down after publishing BASE and REVISED:
+[(1, 'B', 3000), (2, 'B', 3000), (2, 'D', 700)]
+Unrestricted cents across snapshots, followed by the first snapshot in a fresh database with line offsets (+100, 0, -100, 0) and unchanged controls:
+(9700,)
+[('2026-12-01', 'East', 2, 1, 2100), ('2026-12-01', 'West', 1, 1, 2900), ('2026-12-02', 'East', 1, 1, -500)]
+
+V05: Duplicate insertion rolled back, repeated and empty deliveries rejected, prior total preserved on failed control and corrected retry succeeded. Equal and opposite errors passed the aggregate checks as expected. In-memory databases closed. No distributed concurrency, access controls, durable recovery or Snowflake execution tested.
+V06: Independent review and publication approval pending.
