@@ -5,8 +5,8 @@ Updated 2026-12-24 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 84 / 180 |
-| Local runtime labs | 80 executed; 457 unit tests passed across the eighty labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five and 080 passed seven. Live MongoDB, PostgreSQL, Elasticsearch and Redis integration pending |
+| Draft manuscripts | 85 / 180 |
+| Local runtime labs | 81 executed; 464 unit tests passed across the eighty-one labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five and 080 passed seven. Live MongoDB, PostgreSQL, Elasticsearch and Redis integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -178,4 +178,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 084](chapters/084-data-modeling-for-analytics.md) is drafted. Its [lab evidence](labs/chapter-084/VALIDATION.txt) records seven passing SQLite tests of historical key resolution, aggregation and recovery. Live Snowflake validation, independent review and publication approval are pending.
 
-Next: Chapter 085 — Streams, tasks and change propagation.
+[Chapter 085](chapters/085-streams-tasks-and-change-propagation.md) is drafted. Its [lab evidence](labs/chapter-085/VALIDATION.txt) records seven passing SQLite tests of change propagation, rollback and replay. Live Snowflake validation, independent review and publication approval are pending.
+
+Next: Chapter 086 — Query performance and optimization.
