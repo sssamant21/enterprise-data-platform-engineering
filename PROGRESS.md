@@ -5,8 +5,8 @@ Updated 2026-12-25 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 86 / 180 |
-| Local runtime labs | 82 executed; 471 unit tests passed across the eighty-two labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five and 080 passed seven. Live MongoDB, PostgreSQL, Elasticsearch and Redis integration pending |
+| Draft manuscripts | 87 / 180 |
+| Local runtime labs | 83 executed; 480 unit tests passed across the eighty-three labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five and 080 passed seven. Live MongoDB, PostgreSQL, Elasticsearch and Redis integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -182,4 +182,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 086](chapters/086-query-performance-and-optimization.md) is drafted. Its [lab evidence](labs/chapter-086/VALIDATION.txt) records seven passing SQLite tests and paired query timings with and without an index. Live Snowflake validation, independent review and publication approval are pending.
 
-Next: Chapter 087 — Authoritative client data and reconciliation.
+[Chapter 087](chapters/087-authoritative-client-data-and-reconciliation.md) is drafted. Its [lab evidence](labs/chapter-087/VALIDATION.txt) records nine passing SQLite reconciliation tests and a tenant plan-swap experiment. Live Snowflake validation, independent review and publication approval are pending.
+
+Next: Chapter 088 — Security, governance and sharing.

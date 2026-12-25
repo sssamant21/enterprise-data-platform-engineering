@@ -1,0 +1,27 @@
+Chapter 087 | Draft | 2026-12-25
+Windows, CPython 3.13.15, SQLite 3.50.4. Local work/ch087-run corresponds to labs/chapter-087.
+V01: Checked title against outline and navigation to preceding chapter, lab and evidence.
+V02: Reviewed cited Snowflake and SQLite references for null handling, join semantics, standard table constraints and historical reads. Field ownership and release rules are illustrative.
+V03: python -m py_compile lab.py passed. SQLite schema and detailed reconciliation query exercised at runtime.
+V04: python -B lab.py followed by a separate plan-swap experiment
+python -B -c "import lab as m; print(m.reconcile(m.GOOD,billing=[('A','01','basic'),m.BILLING[1],('B','01','plus'),m.BILLING[3]]))"
+initial [('A', '01', 'status'), ('A', '02', 'plan'), ('B', '01', 'match'), ('B', '03', 'missing'), ('B', '04', 'extra')] hold
+rebuilt [('A', '01', 'match'), ('A', '02', 'match'), ('B', '01', 'match'), ('B', '03', 'match')] eligible
+test_both_fields (__main__.Checks.test_both_fields) ... ok
+test_cut (__main__.Checks.test_cut) ... ok
+test_duplicate (__main__.Checks.test_duplicate) ... ok
+test_empty (__main__.Checks.test_empty) ... ok
+test_equal_counts (__main__.Checks.test_equal_counts) ... ok
+test_missing_authority (__main__.Checks.test_missing_authority) ... ok
+test_null_vs_blank (__main__.Checks.test_null_vs_blank) ... ok
+test_rebuild (__main__.Checks.test_rebuild) ... ok
+test_scope (__main__.Checks.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.013s
+
+OK
+[('A', '01', 'plan'), ('A', '02', 'match'), ('B', '01', 'plan'), ('B', '03', 'match')]
+
+V05: Held the defective candidate and verified eligibility of the corrected fixture. Tested duplicate keys, invalid scope, missing authority coverage, release mismatch, null versus blank, simultaneous differences and empty inputs. Swapped plans caused two differences despite unchanged global counts. Connections closed. No actual source rebuild, cloud permissions, export attestation, release switching or production data tested.
+V06: Independent review and publication approval pending.
