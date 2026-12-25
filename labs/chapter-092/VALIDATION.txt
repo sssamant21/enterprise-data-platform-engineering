@@ -1,0 +1,26 @@
+Chapter 092 | Draft | 2026-12-25
+Windows, Python 3.13.15, standard library. Local work/ch092-run corresponds to labs/chapter-092.
+V01: Checked title against outline, previous chapter and lab paths.
+V02: Reviewed RFC 8259, BSON layout, MongoDB Extended JSON, Parquet layout, Iceberg snapshot commits and PyArrow 20.0 documentation.
+V03: python -m py_compile lab.py passed.
+V04: python -B lab.py followed by python -B -c "print(int(float(9007199254740993)))"
+3 rows 2100 cents
+BSON 140000001263656e74730038ffffffffffffff00
+test_amount_bounds (__main__.Contract.test_amount_bounds) ... ok
+test_bson_fixture (__main__.Contract.test_bson_fixture) ... ok
+test_duplicate_field (__main__.Contract.test_duplicate_field) ... ok
+test_identifiers (__main__.Contract.test_identifiers) ... ok
+test_presence (__main__.Contract.test_presence) ... ok
+test_retry (__main__.Contract.test_retry) ... ok
+test_schema (__main__.Contract.test_schema) ... ok
+test_stale_writer (__main__.Contract.test_stale_writer) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
+9007199254740992
+
+V05: Verified duplicate rejection and clean retry, identifier spelling, null presence, range checks, schema rejection, one BSON byte fixture and stale-base rejection. In-memory state only. No real driver, concurrent catalog, authorization or remote storage exercised.
+Optional PyArrow check not run. pip found no matching distribution for pyarrow==20.0.0 or unpinned pyarrow in this environment. No Parquet read/write result claimed.
+V06: Independent review and publication approval pending.
