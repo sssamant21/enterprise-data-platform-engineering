@@ -1,0 +1,26 @@
+Chapter 091 | Draft | 2026-12-25
+Windows, Python 3.13.15, standard library. Local work/ch091-run corresponds to labs/chapter-091.
+V01: Checked outline title, previous chapter, lab and evidence paths.
+V02: Reviewed AWS documentation for general purpose S3 bucket consistency, keys, conditional writes, integrity, versioning and least privilege. The manifest is an application convention.
+V03: python -m py_compile lab.py passed.
+V04: python -B lab.py followed by the missing-line experiment
+python -B -c "import lab as m; s=m.Store(); m.publish(s,'r2',m.PARTS | {'east':b'A,2000\n'}); print(m.totals(m.read(s,'r2')))"
+['r1/east.csv', 'r1/manifest.json', 'r1/west.csv']
+{'east': 2300, 'west': 2300}
+test_conflict (__main__.ReleaseTests.test_conflict) ... ok
+test_equal_length_change (__main__.ReleaseTests.test_equal_length_change) ... ok
+test_incomplete (__main__.ReleaseTests.test_incomplete) ... ok
+test_interruption_and_retry (__main__.ReleaseTests.test_interruption_and_retry) ... ok
+test_missing_part (__main__.ReleaseTests.test_missing_part) ... ok
+test_reordered_retry (__main__.ReleaseTests.test_reordered_retry) ... ok
+test_totals (__main__.ReleaseTests.test_totals) ... ok
+test_unlisted (__main__.ReleaseTests.test_unlisted) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.010s
+
+OK
+{'east': 2000, 'west': 2300}
+
+V05: Verified interruption and retry, previous release availability, conflicting writes, missing and altered parts, inventory checks and unrelated keys. A source omission passed byte verification while East fell 300 cents short. In-memory state only. No live S3, concurrent writers, network retries, authorization or billing tested.
+V06: Independent review and publication approval pending.
