@@ -1,0 +1,27 @@
+Chapter 093 | Draft | 2026-12-25
+Windows, Python 3.13.15, standard library, UTF-8 output. Local work/ch093-run corresponds to labs/chapter-093.
+V01: Checked title against outline, previous chapter, lab and evidence paths.
+V02: Reviewed S3 GetObject and ListObjectsV2, RFC 9110 byte ranges, Parquet layout and S3 access guidance. Cost example uses synthetic sizes.
+V03: python -m py_compile lab.py passed.
+V04: python -B lab.py followed by the repacking experiment
+python -B -c "import lab as m; o,i=m.pack('r2',m.ROWS+[('A','00','new')]); print(i['r2','A','02'].start)"
+('r1', 'A', '01') r1/A/part-000.jsonl bytes=0-18 ['A', '01', 'café']
+('r1', 'A', '02') r1/A/part-000.jsonl bytes=19-36 ['A', '02', 'blue']
+('r1', 'B', '02') r1/B/part-000.jsonl bytes=0-17 ['B', '02', 'gold']
+test_bytes (__main__.Retrieval.test_bytes) ... ok
+test_damage_and_rebuild (__main__.Retrieval.test_damage_and_rebuild) ... ok
+test_duplicate (__main__.Retrieval.test_duplicate) ... ok
+test_missing (__main__.Retrieval.test_missing) ... ok
+test_stale_release (__main__.Retrieval.test_stale_release) ... ok
+test_tenants (__main__.Retrieval.test_tenants) ... ok
+test_truncated (__main__.Retrieval.test_truncated) ... ok
+test_wrong_record (__main__.Retrieval.test_wrong_record) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+OK
+36
+
+V05: Verified multibyte offsets, tenant-scoped identifiers, wrong-record detection, stale release, truncated bytes, corruption and rebuild, duplicate rejection and missing entry. Repacking moved the start of A 02 from 19 to 36. In-memory state only. No live S3 calls, permission tests, compressed reads, concurrency or throughput measurements.
+V06: Independent review and publication approval pending.

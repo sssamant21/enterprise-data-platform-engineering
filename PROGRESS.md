@@ -5,8 +5,8 @@ Updated 2026-12-25 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 92 / 180 |
-| Local runtime labs | 87 executed; 514 unit tests passed across the eighty-seven labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis and Snowflake integration pending |
+| Draft manuscripts | 93 / 180 |
+| Local runtime labs | 88 executed; 522 unit tests passed across the eighty-eight labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis and Snowflake integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -194,4 +194,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 092](chapters/092-json-bson-parquet-and-table-formats.md) is drafted. Its [lab evidence](labs/chapter-092/VALIDATION.txt) records eight passing local format contract tests. PyArrow was unavailable. Parquet and live catalog validation, independent review and publication approval are pending.
 
-Next: Chapter 093 — Object layout and retrieval indexes.
+[Chapter 093](chapters/093-object-layout-and-retrieval-indexes.md) is drafted. Its [lab evidence](labs/chapter-093/VALIDATION.txt) records eight passing offline retrieval index tests and a repacking experiment. Live S3 validation, independent review and publication approval are pending.
+
+Next: Chapter 094 — Storage tiers and lifecycle policies.
