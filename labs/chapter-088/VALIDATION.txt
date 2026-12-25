@@ -1,0 +1,36 @@
+Chapter 088 | Draft | 2026-12-25
+Windows, CPython 3.13.15, standard library. Local work/ch088-run corresponds to labs/chapter-088.
+V01: Checked title against outline, preceding chapter and lab paths.
+V02: Reviewed Snowflake role inheritance, row access, masking, sharing, secure views and Access History using chapter references. Threshold and approval rules are illustrative.
+V03: python -m py_compile lab.py passed.
+V04: python -B lab.py
+partner-a 8 ('allowed', {'release': 'R7', 'accounts': 3})
+partner-b 8 ('suppressed', None)
+partner-a 16 ('denied', None)
+test_ambiguous (__main__.Sharing.test_ambiguous) ... ok
+test_duplicate (__main__.Sharing.test_duplicate) ... ok
+test_expiry (__main__.Sharing.test_expiry) ... ok
+test_projection_and_scope (__main__.Sharing.test_projection_and_scope) ... ok
+test_revoke_and_reapprove (__main__.Sharing.test_revoke_and_reapprove) ... ok
+test_small_group (__main__.Sharing.test_small_group) ... ok
+test_unavailable (__main__.Sharing.test_unavailable) ... ok
+test_unknown (__main__.Sharing.test_unknown) ... ok
+test_version (__main__.Sharing.test_version) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.056s
+
+OK
+
+Additional fixture check using a third distinct B account under the same R7 label:
+python -B -c "import lab as m; print(m.report('partner-b',9,snapshot=('R7',m.ROWS+(('B','03','open',None),))))"
+('allowed', {'release': 'R7', 'accounts': 3})
+This demonstrates the model trusts labels. Production release contents must be immutable.
+
+New release and reapproval:
+python -B -c "import lab as m; s=('R8',m.ROWS+(('B','03','open',None),)); print(m.report('partner-b',9,snapshot=s)); print(m.report('partner-b',9,[m.replace(m.OTHER,release='R8')],s))"
+('denied', None)
+('allowed', {'release': 'R8', 'accounts': 3})
+
+V05: Confirmed scope and output fields, duplicate handling, suppression, expiry, unknown and ambiguous mappings, revocation and reapproval, version mismatch and unavailable inputs. No persistent resources created. No live privileges, secure views, identity checks, audit coverage or revocation latency tested.
+V06: Independent review and publication approval pending.
