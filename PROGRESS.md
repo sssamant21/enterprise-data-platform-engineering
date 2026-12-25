@@ -1,12 +1,12 @@
 # Manuscript progress
 
-Updated 2026-12-24 | Version 0.1
+Updated 2026-12-25 | Version 0.1
 
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 85 / 180 |
-| Local runtime labs | 81 executed; 464 unit tests passed across the eighty-one labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five and 080 passed seven. Live MongoDB, PostgreSQL, Elasticsearch and Redis integration pending |
+| Draft manuscripts | 86 / 180 |
+| Local runtime labs | 82 executed; 471 unit tests passed across the eighty-two labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five and 080 passed seven. Live MongoDB, PostgreSQL, Elasticsearch and Redis integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -180,4 +180,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 085](chapters/085-streams-tasks-and-change-propagation.md) is drafted. Its [lab evidence](labs/chapter-085/VALIDATION.txt) records seven passing SQLite tests of change propagation, rollback and replay. Live Snowflake validation, independent review and publication approval are pending.
 
-Next: Chapter 086 — Query performance and optimization.
+[Chapter 086](chapters/086-query-performance-and-optimization.md) is drafted. Its [lab evidence](labs/chapter-086/VALIDATION.txt) records seven passing SQLite tests and paired query timings with and without an index. Live Snowflake validation, independent review and publication approval are pending.
+
+Next: Chapter 087 — Authoritative client data and reconciliation.

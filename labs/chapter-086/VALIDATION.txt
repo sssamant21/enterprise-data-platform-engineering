@@ -1,0 +1,28 @@
+Chapter 086 | Draft | 2026-12-25
+Windows, CPython 3.13.15, SQLite 3.50.4. Local work/ch086-run corresponds to labs/chapter-086.
+V01: Checked outline title, preceding chapter, lab and evidence paths.
+V02: Reviewed pruning, query history, result reuse, operator statistics, SQLite plans and progress callbacks against cited references.
+V03: python -m py_compile lab.py passed. SQLite statements exercised at runtime.
+V04: python -B lab.py followed by a separate in-memory control
+python -B -c "import lab as m; d=m.setup(); d.execute('DROP INDEX by_time'); m.compare(d); d.close()"
+rows and cents 1440 0
+date prefix [(2, 0, 216, 'SCAN posting')] ticks 1771 median ms 4.734
+range [(3, 0, 166, 'SEARCH posting USING INDEX by_time (ts>? AND ts<?)')] ticks 86 median ms 0.971
+test_cancel_then_recover (__main__.QueryTests.test_cancel_then_recover) ... ok
+test_empty (__main__.QueryTests.test_empty) ... ok
+test_exact_day (__main__.QueryTests.test_exact_day) ... ok
+test_inclusive_error (__main__.QueryTests.test_inclusive_error) ... ok
+test_multiset (__main__.QueryTests.test_multiset) ... ok
+test_net (__main__.QueryTests.test_net) ... ok
+test_null (__main__.QueryTests.test_null) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.473s
+
+OK
+rows and cents 1440 0
+date prefix [(2, 0, 216, 'SCAN posting')] ticks 1771 median ms 4.443
+range [(2, 0, 216, 'SCAN posting')] ticks 1800 median ms 3.782
+
+V05: Verified multiset equivalence and independent identifier range, inclusive-boundary error, null exclusion, net total, empty interval and connection recovery after cancellation. Connections closed. Only the disposable control fixture lost its index. Ten alternating pairs per fixture, single connection, warmed in-memory SQLite, timed fetches without callbacks. Machine-specific medians are descriptive only. No live Snowflake, permission, concurrent-load or billing tests.
+V06: Independent review and publication approval pending.
