@@ -1,0 +1,30 @@
+Chapter 089 | Draft | 2026-12-25
+Windows, CPython 3.13.15, standard library. Local work/ch089-run corresponds to labs/chapter-089.
+V01: Checked chapter title, prior chapter, lab and evidence paths against outline and file list.
+V02: Reviewed Snowflake Time Travel, Fail-safe, table types, statement boundaries and storage metrics against cited sources. The cost and timing assumptions are illustrative.
+V03: python -m py_compile lab.py passed.
+V04: python -B lab.py followed by
+python -B -c "from lab import Plan, assess; print(assess(Plan(days=7,replay=50))); print(assess(Plan(churn_gib=24)))"
+1 (-140, 80, False, 596)
+2 (1300, 80, True, 608)
+7 (8500, 80, True, 668)
+candidate {'East': 2300, 'West': 2300}
+test_conflict (__main__.Drill.test_conflict) ... ok
+test_future (__main__.Drill.test_future) ... ok
+test_gap_then_recovery (__main__.Drill.test_gap_then_recovery) ... ok
+test_invalid (__main__.Drill.test_invalid) ... ok
+test_reserve (__main__.Drill.test_reserve) ... ok
+test_retry (__main__.Drill.test_retry) ... ok
+test_slow_replay (__main__.Drill.test_slow_replay) ... ok
+test_window (__main__.Drill.test_window) ... ok
+test_wrong_allocation (__main__.Drill.test_wrong_allocation) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK
+(8500, 95, False, 668)
+(1300, 80, True, 716)
+
+V05: Verified reserve boundary, insufficient history, slow replay, invalid retention, duplicate adjustments, gap and retry, conflicting events, mismatched regional allocation and out-of-range changes. No persistent state or external resources. Times and GiB are calculations. No live restore, permissions, actual billing, durable recovery or service cutover tested.
+V06: Independent review and publication approval pending.
