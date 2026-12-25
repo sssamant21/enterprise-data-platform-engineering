@@ -1,0 +1,30 @@
+Chapter 090 | Draft | 2026-12-25
+Windows, Python 3.13.15, SQLite 3.50.4. Local work/ch090-run corresponds to labs/chapter-090.
+V01: Checked outline, prior chapter, companion SQL, Python and evidence paths.
+V02: Reviewed Snowflake documentation for temporary objects, transactions, null-safe comparison and constraints. Synthetic independent controls are constants.
+V03: python -m py_compile lab.py passed. Local execution checked SQL using SQLite. Snowflake compilation pending.
+V04: Initial test setup treated a trailing SQL comment as an incomplete statement. Updated the reader to skip comment-only lines and reran python -B lab.py.
+SQLite 3.50.4
+[(1, 'East', 1, 2000), (1, 'West', 1, 2500)]
+[(2, 'East', 'control'), (2, 'West', 'control')]
+[(1, 'East', 1, 2000), (1, 'West', 1, 2500)]
+[(3, 'East', 2, 2300), (3, 'West', 2, 2300)]
+[(1, 'East', 1, 2000), (1, 'West', 1, 2500)]
+[(3, 'East', 2, 2300), (3, 'West', 2, 2300)]
+[(1,), (3,)]
+test_duplicate_control (__main__.Integration.test_duplicate_control) ... ok
+test_duplicate_line (__main__.Integration.test_duplicate_line) ... ok
+test_equal_grand_total (__main__.Integration.test_equal_grand_total) ... ok
+test_missing_region (__main__.Integration.test_missing_region) ... ok
+test_release_sequence (__main__.Integration.test_release_sequence) ... ok
+test_retry (__main__.Integration.test_retry) ... ok
+test_unexpected_region (__main__.Integration.test_unexpected_region) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.038s
+
+OK
+
+V05: Observed rollback to batch 1, corrected publication, retry without duplication, unexpected and missing regions, duplicate lines and controls. In-memory connections closed. Single writer only.
+Live preflight: installed snow CLI failed with ModuleNotFoundError for snowflake.cli._app.commands_registration.commands_registration_with_callbacks. No Snowflake session or live SQL execution. Permissions, concurrent visibility, cleanup and charges unverified.
+V06: Independent review and publication approval pending.

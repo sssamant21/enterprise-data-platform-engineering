@@ -5,8 +5,8 @@ Updated 2026-12-25 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 89 / 180 |
-| Local runtime labs | 85 executed; 498 unit tests passed across the eighty-five labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five and 080 passed seven. Live MongoDB, PostgreSQL, Elasticsearch and Redis integration pending |
+| Draft manuscripts | 90 / 180 |
+| Local runtime labs | 85 executed; 498 unit tests passed across the eighty-five labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis and Snowflake integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -188,4 +188,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 089](chapters/089-retention-recovery-and-cost.md) is drafted. Its [lab evidence](labs/chapter-089/VALIDATION.txt) records nine passing offline retention, recovery and replay tests. Live Snowflake validation, independent review and publication approval are pending.
 
-Next: Chapter 090 — Snowflake analytical integration lab.
+[Chapter 090](chapters/090-snowflake-analytical-integration-lab.md) is drafted. Its [lab evidence](labs/chapter-090/VALIDATION.txt) records seven passing offline SQLite checks of the companion SQL. Snowflake CLI startup failed. Live execution, independent review and publication approval are pending.
+
+Next: Chapter 091 — Object storage fundamentals.
