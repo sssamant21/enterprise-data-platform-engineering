@@ -1,0 +1,39 @@
+Chapter 100 | Draft | 2026-12-26
+Windows, CPython 3.13.15, SQLite 3.50.4. Local work/ch100-run corresponds to labs/chapter-100.
+V01: Checked title, previous chapter and lab paths. Verified Chapter 098 reference against prior chapter listing.
+V02: Reviewed Python and SQLite transaction and cleanup semantics and S3 conditional writes and Object Lock documentation.
+V03: python -m py_compile lab.py passed. SQLite statements exercised locally.
+V04: python -B lab.py
+published (1, 4500)
+published (2, 4800)
+original (1, 4500) current line (2, 2300)
+held preserve
+workspace removed True
+test_conflict (__main__.Lifecycle.test_conflict) ... ok
+test_corruption (__main__.Lifecycle.test_corruption) ... ok
+test_disposition (__main__.Lifecycle.test_disposition) ... ok
+test_duplicate (__main__.Lifecycle.test_duplicate) ... ok
+test_equal_total (__main__.Lifecycle.test_equal_total) ... ok
+test_history (__main__.Lifecycle.test_history) ... ok
+test_interrupt (__main__.Lifecycle.test_interrupt) ... ok
+test_locator (__main__.Lifecycle.test_locator) ... ok
+test_replay (__main__.Lifecycle.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.713s
+
+OK
+
+Focused rerun of three of the nine tests (not counted twice):
+python -B -m unittest -v lab.Lifecycle.test_interrupt lab.Lifecycle.test_equal_total lab.Lifecycle.test_disposition
+test_interrupt (lab.Lifecycle.test_interrupt) ... ok
+test_equal_total (lab.Lifecycle.test_equal_total) ... ok
+test_disposition (lab.Lifecycle.test_disposition) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.278s
+
+OK
+
+V05: Verified catalog rollback and retry with a staged file, historical and current reads, duplicate rejection, conflicting retry, balanced substitution, damaged payload, wrong locator and dry-run preservation decisions. Demonstration workspace removed. No real source, cloud storage, concurrent writers, live hold enforcement, permission tests or archive retirement.
+V06: Independent review and publication approval pending.
