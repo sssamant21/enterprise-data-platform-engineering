@@ -5,8 +5,8 @@ Updated 2026-12-26 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 102 / 180 |
-| Local runtime labs | 97 executed; 598 unit tests passed across the ninety-seven labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 103 / 180 |
+| Local runtime labs | 98 executed; 606 unit tests passed across the ninety-eight labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -214,4 +214,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 102](chapters/102-query-routing-and-storage-abstraction.md) is drafted. Its [lab evidence](labs/chapter-102/VALIDATION.txt) records nine passing local routing tests and a modeled deadline comparison. Live integration, independent review and publication approval are pending.
 
-Next: Chapter 103 — Federated queries versus materialized views.
+[Chapter 103](chapters/103-federated-queries-versus-materialized-views.md) is drafted. Its [lab evidence](labs/chapter-103/VALIDATION.txt) records eight passing SQLite tests of cross-database queries and materialized releases. Live integration, independent review and publication approval are pending.
+
+Next: Chapter 104 — Recent and historical data retrieval.

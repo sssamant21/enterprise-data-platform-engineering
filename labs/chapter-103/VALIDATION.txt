@@ -1,0 +1,24 @@
+Chapter 103 | Draft | 2026-12-26
+Windows, CPython 3.13.15, SQLite 3.50.4. Local work/ch103-run corresponds to labs/chapter-103.
+V01: Checked outline title, preceding chapter and lab paths.
+V02: Reviewed PostgreSQL 17 postgres_fdw, materialized views and refresh requirements plus SQLite ATTACH and Python transaction semantics.
+V03: python -m py_compile lab.py passed. SQLite schema and queries exercised locally.
+V04: python -B lab.py
+live [('01', 2600), ('02', 800)] published (1, [('01', 3000), ('02', 800)])
+refreshed (2, [('01', 2600), ('02', 800)])
+test_control (__main__.Tests.test_control) ... ok
+test_equivalence (__main__.Tests.test_equivalence) ... ok
+test_expiry (__main__.Tests.test_expiry) ... ok
+test_fanout (__main__.Tests.test_fanout) ... ok
+test_other_tenant (__main__.Tests.test_other_tenant) ... ok
+test_refresh_retry (__main__.Tests.test_refresh_retry) ... ok
+test_skew (__main__.Tests.test_skew) ... ok
+test_source_outage (__main__.Tests.test_source_outage) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.011s
+
+OK
+
+V05: Verified initial equivalence, tenant scope, fanout error, interrupted refresh rollback and retry, skew and control rejection, expiry and continued access to a fresh summary after detaching the cash source. In-memory connections closed. No live federation, network latency, native PostgreSQL refresh, distributed snapshot, permissions or performance testing.
+V06: Independent review and publication approval pending.
