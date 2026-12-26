@@ -5,8 +5,8 @@ Updated 2026-12-26 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 104 / 180 |
-| Local runtime labs | 99 executed; 614 unit tests passed across the ninety-nine labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 105 / 180 |
+| Local runtime labs | 100 executed; 622 unit tests passed across the one hundred labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -218,4 +218,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 104](chapters/104-recent-and-historical-data-retrieval.md) is drafted. Its [lab evidence](labs/chapter-104/VALIDATION.txt) records eight passing local retrieval tests including 360 interval comparisons. Live integration, independent review and publication approval are pending.
 
-Next: Chapter 105 — Pagination, sorting and deduplication.
+[Chapter 105](chapters/105-pagination-sorting-and-deduplication.md) is drafted. Its [lab evidence](labs/chapter-105/VALIDATION.txt) records eight passing SQLite pagination tests covering all 100 permitted page sizes. Live integration, independent review and publication approval are pending.
+
+Next: Chapter 106 — Cross-store joins and aggregation.

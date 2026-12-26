@@ -1,0 +1,34 @@
+Chapter 105 | 2026-12-26 | Draft
+Windows, CPython 3.13.15, SQLite 3.50.4. Synthetic in-memory database.
+V01: Checked navigation and chapter sections against the outline and standard.
+V02: Compared boundary semantics with SQLite documentation. PostgreSQL 17,
+Elasticsearch 8.19 and AIP-158 references are contextual only.
+V03: python -m py_compile lab.py completed locally. SQL exercised at runtime.
+V04: From a local directory containing lab.py, ran in sequence
+python -B lab.py
+python -B -c "import lab as m; d=m.setup(); m.publish(d,7,m.WEST+m.EAST); q=m.Query('A',7); a,t=m.page(d,q,1); b,t=m.page(d,q,3,t); print(a+b,t); d.close()"
+
+Combined output (last line from reversed feed experiment)
+[(28, 'p1', 2000), (29, 'p2', -200)] (29, 'p2')
+[(29, 'p3', 300), (31, 'p4', 400)] None
+test_all_sizes (__main__.Paging.test_all_sizes) ... ok
+test_changed_scope (__main__.Paging.test_changed_scope) ... ok
+test_conflict_rolls_back (__main__.Paging.test_conflict_rolls_back) ... ok
+test_empty (__main__.Paging.test_empty) ... ok
+test_limit (__main__.Paging.test_limit) ... ok
+test_new_release (__main__.Paging.test_new_release) ... ok
+test_tenant (__main__.Paging.test_tenant) ... ok
+test_tie_and_retry (__main__.Paging.test_tie_and_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.013s
+
+OK
+[(28, 'p1', 2000), (29, 'p2', -200), (29, 'p3', 300), (31, 'p4', 400)] None
+
+
+V05: Partial. Local rollback, reuse of failed revision, retry, tenant scope,
+invalid sizes, revision change and empty interval covered. Connections closed
+by the script. No live authorization, persistent cleanup, concurrent write,
+failover, throughput or external integration tests.
+V06: Independent technical review and publication approval pending.
