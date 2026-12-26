@@ -5,8 +5,8 @@ Updated 2026-12-26 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 97 / 180 |
-| Local runtime labs | 92 executed; 553 unit tests passed across the ninety-two labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 98 / 180 |
+| Local runtime labs | 93 executed; 562 unit tests passed across the ninety-three labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -204,4 +204,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 097](chapters/097-elasticsearch-historical-search-lifecycle.md) is drafted. Its [lab evidence](labs/chapter-097/VALIDATION.txt) records eight passing offline historical search tests. Live Elasticsearch validation, independent review and publication approval are pending.
 
-Next: Chapter 098 — Historical corrections and object versions.
+[Chapter 098](chapters/098-historical-corrections-and-object-versions.md) is drafted. Its [lab evidence](labs/chapter-098/VALIDATION.txt) records nine passing offline correction and version tests and a reversal experiment. Live S3 validation, independent review and publication approval are pending.
+
+Next: Chapter 099 — Archive verification, legal holds and deletion.
