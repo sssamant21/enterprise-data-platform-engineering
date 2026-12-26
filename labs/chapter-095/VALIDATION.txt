@@ -1,0 +1,25 @@
+Chapter 095 | Draft | 2026-12-26
+Windows, CPython 3.13.15, standard library. Local work/ch095-run corresponds to labs/chapter-095.
+V01: Checked title against outline, previous chapter, lab and evidence paths.
+V02: Reviewed MongoDB snapshot reads, Extended JSON and range pagination, plus AWS conditional writes, integrity and access guidance. MongoDB filter is illustrative only.
+V03: python -m py_compile lab.py passed.
+V04: python -B lab.py
+['manifest.json', 'part-0.jsonl', 'part-1.jsonl']
+[('01', 28, 2000), ('02', 29, -200), ('03', 29, 300)] 2100
+temporary workspace removed True
+test_bad_source (__main__.Archive.test_bad_source) ... ok
+test_conflict (__main__.Archive.test_conflict) ... ok
+test_corruption (__main__.Archive.test_corruption) ... ok
+test_cutoff_and_ties (__main__.Archive.test_cutoff_and_ties) ... ok
+test_duplicate (__main__.Archive.test_duplicate) ... ok
+test_interruption (__main__.Archive.test_interruption) ... ok
+test_retry (__main__.Archive.test_retry) ... ok
+test_scope (__main__.Archive.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.099s
+
+OK
+
+V05: Verified cutoff and tenant scope, same-day records, interruption before manifest, retry, conflicting bytes, failed reconciliation, duplicate ID, post-publication damage and snapshot mismatch. Temporary workspace removal confirmed. No live MongoDB, driver, S3, access controls, durable checkpoint or concurrent writer testing. No source retirement.
+V06: Independent review and publication approval pending.
