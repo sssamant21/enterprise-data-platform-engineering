@@ -1,0 +1,29 @@
+Chapter 102 | Draft | 2026-12-26
+Windows, CPython 3.13.15, SQLite 3.50.4. Local work/ch102-run corresponds to labs/chapter-102.
+V01: Checked outline title, previous chapter and lab paths.
+V02: Reviewed SQLite binding, PostgreSQL standby visibility, deadline propagation, HTTP semantics and object authorization references. Route charges are hypothetical.
+V03: python -m py_compile lab.py passed. Parameterized SQL exercised locally.
+V04: python -B lab.py followed by the 29 ms policy comparison
+python -B -c "import lab; db,r=lab.fixture(); print(lab.route('finance',2,'02',r,29)); print(lab.route('finance',2,'02',r[1:],29)); db.close()"
+('found', 2300, ['cache'])
+('found', 2500, ['cache', 'sql'])
+('found', 2000, ['archive'])
+test_budget (__main__.Routing.test_budget) ... ok
+test_denial (__main__.Routing.test_denial) ... ok
+test_history (__main__.Routing.test_history) ... ok
+test_hit (__main__.Routing.test_hit) ... ok
+test_known_absence (__main__.Routing.test_known_absence) ... ok
+test_partial_miss (__main__.Routing.test_partial_miss) ... ok
+test_tenant (__main__.Routing.test_tenant) ... ok
+test_timeout_then_recovery (__main__.Routing.test_timeout_then_recovery) ... ok
+test_wrong_revision (__main__.Routing.test_wrong_revision) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.004s
+
+OK
+('unavailable', None, ['cache'])
+('found', 2500, ['sql'])
+
+V05: Verified partial miss, complete absence, pinned history, tenant separation, denied request with no backend attempts, modeled budget boundary, timeout fallback and wrong-revision rejection. SQLite connections closed. No live cache, replication, identity provider, network timing, cancellation or load tests.
+V06: Independent review and publication approval pending.
