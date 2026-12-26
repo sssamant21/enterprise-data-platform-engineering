@@ -1,0 +1,29 @@
+Chapter 094 | Draft | 2026-12-26
+Windows, Python 3.13.15, standard library. Local work/ch094-run corresponds to labs/chapter-094.
+V01: Checked title against outline, preceding chapter and lab paths.
+V02: Reviewed AWS storage classes, transitions, restoration, lifecycle timing and versioning documentation. All rates and recovery times in the planner are illustrative.
+V03: python -m py_compile lab.py passed.
+V04: python -B lab.py followed by the higher retrieval scenario
+python -B -c "from lab import BASE, replace, plan; print(*plan(replace(BASE,restore_gib=1600)))"
+baseline candidate 12000 4510
+urgent deadline 12000 4510
+short cost 3000 3510
+many cost 12000 14500
+index protected 12000 4510
+test_baseline (__main__.Policy.test_baseline) ... ok
+test_deadline (__main__.Policy.test_deadline) ... ok
+test_invalid (__main__.Policy.test_invalid) ... ok
+test_minimum (__main__.Policy.test_minimum) ... ok
+test_protected (__main__.Policy.test_protected) ... ok
+test_reassess (__main__.Policy.test_reassess) ... ok
+test_requests (__main__.Policy.test_requests) ... ok
+test_tie (__main__.Policy.test_tie) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+cost 12000 12010
+
+V05: Verified protected dependencies and missing approval, deadline boundary, minimum residence charge, object count, cost tie, invalid inputs and reassessment after delay. No persistent state created. No cloud requests, live transition, restore, policy deployment, permission or billing checks performed.
+V06: Independent review and publication approval pending.

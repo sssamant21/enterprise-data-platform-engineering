@@ -1,12 +1,12 @@
 # Manuscript progress
 
-Updated 2026-12-25 | Version 0.1
+Updated 2026-12-26 | Version 0.1
 
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 93 / 180 |
-| Local runtime labs | 88 executed; 522 unit tests passed across the eighty-eight labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis and Snowflake integration pending |
+| Draft manuscripts | 94 / 180 |
+| Local runtime labs | 89 executed; 530 unit tests passed across the eighty-nine labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis and Snowflake integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -196,4 +196,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 093](chapters/093-object-layout-and-retrieval-indexes.md) is drafted. Its [lab evidence](labs/chapter-093/VALIDATION.txt) records eight passing offline retrieval index tests and a repacking experiment. Live S3 validation, independent review and publication approval are pending.
 
-Next: Chapter 094 — Storage tiers and lifecycle policies.
+[Chapter 094](chapters/094-storage-tiers-and-lifecycle-policies.md) is drafted. Its [lab evidence](labs/chapter-094/VALIDATION.txt) records eight passing offline lifecycle planning tests. Live S3 validation, independent review and publication approval are pending.
+
+Next: Chapter 095 — MongoDB to S3 archival.
