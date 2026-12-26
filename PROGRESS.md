@@ -5,8 +5,8 @@ Updated 2026-12-26 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 100 / 180 |
-| Local runtime labs | 95 executed; 580 unit tests passed across the ninety-five labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 101 / 180 |
+| Local runtime labs | 96 executed; 589 unit tests passed across the ninety-six labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -210,4 +210,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 100](chapters/100-end-to-end-lifecycle-lab.md) is drafted. Its [lab evidence](labs/chapter-100/VALIDATION.txt) records nine passing local file and SQLite lifecycle tests. Live integration, independent review and publication approval are pending.
 
-Next: Chapter 101 — API and data access service design.
+[Chapter 101](chapters/101-api-and-data-access-service-design.md) is drafted. Its [lab evidence](labs/chapter-101/VALIDATION.txt) records nine passing in-process API tests and a release-switch experiment. Live integration, independent review and publication approval are pending.
+
+Next: Chapter 102 — Query routing and storage abstraction.

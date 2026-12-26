@@ -1,0 +1,29 @@
+Chapter 101 | Draft | 2026-12-26
+Windows, CPython 3.13.15, standard library. Local work/ch101-run corresponds to labs/chapter-101.
+V01: Checked outline title, preceding chapter, lab and evidence paths.
+V02: Reviewed HTTP semantics, caching, problem details, Python WSGI test utilities and OWASP object-level authorization guidance. Route and disclosure rules are illustrative.
+V03: python -m py_compile lab.py passed.
+V04: python -B lab.py followed by the release-switch experiment
+python -B -c "import lab; a=lab.request()[2]; lab.HEAD['A']=1; print(a['release'],lab.request()[2]['release'],lab.request(selector=str(a['release']))[2]['cents'])"
+200 {'release': 2, 'line': '01', 'cents': 2300, 'currency': 'USD'}
+200 {'release': 1, 'line': '01', 'cents': 2000, 'currency': 'USD'}
+404 {'type': 'about:blank', 'status': 404, 'title': 'Not Found'}
+503 {'type': 'about:blank', 'status': 503, 'title': 'Service Unavailable'}
+test_bad_query (__main__.Contract.test_bad_query) ... ok
+test_current (__main__.Contract.test_current) ... ok
+test_history_policy (__main__.Contract.test_history_policy) ... ok
+test_identifier_width (__main__.Contract.test_identifier_width) ... ok
+test_method (__main__.Contract.test_method) ... ok
+test_original (__main__.Contract.test_original) ... ok
+test_scope (__main__.Contract.test_scope) ... ok
+test_unavailable_then_recover (__main__.Contract.test_unavailable_then_recover) ... ok
+test_unknown_principal (__main__.Contract.test_unknown_principal) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK
+2 1 2300
+
+V05: Checked current and pinned reads, tenant separation, policy denial, unknown grant, unsupported query and method, identifier width, temporary failure and retry. Switching the fixture pointer preserved the earlier pinned result. In-process calls only. No persistent state, server socket, identity provider, storage integration, load test or transport validation.
+V06: Independent review and publication approval pending.
