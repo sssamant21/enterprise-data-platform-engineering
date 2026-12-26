@@ -1,0 +1,30 @@
+Chapter 099 | Draft | 2026-12-26
+Windows, Python 3.13.15, standard library. Local work/ch099-run corresponds to labs/chapter-099.
+V01: Checked outline title, preceding chapter and lab paths.
+V02: Reviewed AWS Object Lock, version listing, integrity and per-object batch semantics. Synthetic policy decisions only.
+V03: python -m py_compile lab.py passed.
+V04: python -B lab.py followed by the hypothetical post-state comparison
+python -B -c "import lab as m; a=frozenset({('A/report','v1')}); r=m.rehearse(m.ROWS,a); print(len(m.ROWS),len(r),m.reconcile(m.ROWS,r,a))"
+A/case v3 hold
+A/new v5 retention
+A/other v4 unknown
+A/report v1 candidate
+A/report v2 referenced
+test_boundary_and_cap (__main__.Tests.test_boundary_and_cap) ... ok
+test_default (__main__.Tests.test_default) ... ok
+test_exact_version (__main__.Tests.test_exact_version) ... ok
+test_incomplete_or_excess (__main__.Tests.test_incomplete_or_excess) ... ok
+test_integrity (__main__.Tests.test_integrity) ... ok
+test_inventory (__main__.Tests.test_inventory) ... ok
+test_late_hold (__main__.Tests.test_late_hold) ... ok
+test_restore_gate (__main__.Tests.test_restore_gate) ... ok
+test_wrong_scope (__main__.Tests.test_wrong_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK
+6 5 True
+
+V05: Checked dry-run default, explicit version scope, late hold, unknown status, retention boundary, batch cap, missing restore evidence, inventory drift, duplicate identity, altered bytes and incomplete or excessive changes. Six original records preserved in memory. No live APIs, authorizations, holds, restores, deletion or persistent data changes.
+V06: Independent review and publication approval pending.
