@@ -1,0 +1,27 @@
+Chapter 096 | Draft | 2026-12-26
+Windows, CPython 3.13.15, SQLite 3.50.4. Local work/ch096-run corresponds to labs/chapter-096.
+V01: Checked outline title, preceding chapter, lab and evidence paths.
+V02: Reviewed PostgreSQL 17 isolation, snapshot import/export, COPY, vacuum and continuous archiving references and SQLite WAL visibility.
+V03: python -m py_compile lab.py passed. SQLite statements executed. PostgreSQL examples reviewed against documentation only.
+V04: python -B lab.py
+SQLite 3.50.4
+pinned False header 1800 lines 1900
+pinned True header 1800 lines 1800
+restored cents 1800
+workspace removed True
+test_balanced_substitution (__main__.Archive.test_balanced_substitution) ... ok
+test_duplicate (__main__.Archive.test_duplicate) ... ok
+test_empty (__main__.Archive.test_empty) ... ok
+test_mixed_then_retry (__main__.Archive.test_mixed_then_retry) ... ok
+test_no_lines (__main__.Archive.test_no_lines) ... ok
+test_orphan (__main__.Archive.test_orphan) ... ok
+test_snapshot (__main__.Archive.test_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.114s
+
+OK
+
+V05: Two local connections produced mixed totals of 1800 and 1900 with separate reads and consistent 1800 totals in a single read transaction. Verified rejection of mixed, empty, orphaned, duplicate, childless and balanced-but-altered inputs. Fresh fixture restore succeeded. Temporary workspace removal confirmed.
+No postgres, initdb or psql executable found on PATH. No live PostgreSQL isolation, COPY, parallel workers, permissions, remote storage or source retirement tested.
+V06: Independent review and publication approval pending.

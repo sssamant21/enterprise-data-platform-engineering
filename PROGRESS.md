@@ -5,8 +5,8 @@ Updated 2026-12-26 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 95 / 180 |
-| Local runtime labs | 90 executed; 538 unit tests passed across the ninety labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 96 / 180 |
+| Local runtime labs | 91 executed; 545 unit tests passed across the ninety-one labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -200,4 +200,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 095](chapters/095-mongodb-to-s3-archival.md) is drafted. Its [lab evidence](labs/chapter-095/VALIDATION.txt) records eight passing local archival and restore tests. Live MongoDB and S3 validation, independent review and publication approval are pending.
 
-Next: Chapter 096 — PostgreSQL transactional archival.
+[Chapter 096](chapters/096-postgresql-transactional-archival.md) is drafted. Its [lab evidence](labs/chapter-096/VALIDATION.txt) records seven passing SQLite snapshot and restore tests. Live PostgreSQL validation, independent review and publication approval are pending.
+
+Next: Chapter 097 — Elasticsearch historical search lifecycle.
