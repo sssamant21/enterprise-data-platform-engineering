@@ -1,0 +1,27 @@
+Chapter 097 | Draft | 2026-12-26
+Windows, Python 3.13.15, standard library. Local work/ch097-run corresponds to labs/chapter-097.
+V01: Checked outline title, preceding chapter, lab and evidence paths.
+V02: Reviewed Elasticsearch 8.19 data streams, ILM timing, tiers, searchable snapshots, snapshot consistency and search options. Ages and watermark are illustrative.
+V03: python -m py_compile lab.py passed. Parsed the example HTTP request body as JSON. No Elasticsearch API execution.
+V04: python -B lab.py followed by two tenant and interval variations
+python -B -c "import lab as m; print(m.search(m.CATALOG,'B',4,6)); print(m.search(m.CATALOG,'A',10,16))"
+[('g1', 'cold'), ('g2', 'warm'), ('g3', 'hot')]
+(['g1', 'g3'], ['e1', 'e4'])
+test_ages (__main__.Lifecycle.test_ages) ... ok
+test_boundary (__main__.Lifecycle.test_boundary) ... ok
+test_bounds (__main__.Lifecycle.test_bounds) ... ok
+test_duplicate (__main__.Lifecycle.test_duplicate) ... ok
+test_late_arrival (__main__.Lifecycle.test_late_arrival) ... ok
+test_missing (__main__.Lifecycle.test_missing) ... ok
+test_partial_and_retry (__main__.Lifecycle.test_partial_and_retry) ... ok
+test_watermark (__main__.Lifecycle.test_watermark) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+(['g1', 'g3'], ['e2'])
+(['g2', 'g3'], ['e3'])
+
+V05: Checked late arrival, tenant filters, exclusive boundaries, age targeting, missing inventory, invalid bounds, duplicate events, partial search refusal and retry, and source watermark. In-memory only. No actual Elasticsearch scheduler, access policies, repository, restore or cost measurements.
+V06: Independent review and publication approval pending.
