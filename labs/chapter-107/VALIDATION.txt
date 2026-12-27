@@ -1,0 +1,29 @@
+Chapter 107 | 2026-12-27 | Draft
+Windows, Python 3.13.15. Synthetic in-memory records only.
+V01: Checked chapter sections, navigation targets and outline title.
+V02: Reviewed policy model against linked NIST and OWASP guidance.
+PostgreSQL 17 documentation consulted for row security behavior only.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+[{'order': 'x', 'state': 'open'}, {'order': 'y', 'state': 'open'}]
+600
+test_expiry (__main__.Access.test_expiry) ... ok
+test_finance_projection (__main__.Access.test_finance_projection) ... ok
+test_matrix (__main__.Access.test_matrix) ... ok
+test_revocation (__main__.Access.test_revocation) ... ok
+test_shared_order_id (__main__.Access.test_shared_order_id) ... ok
+test_support_projection (__main__.Access.test_support_projection) ... ok
+test_timeout_recovery (__main__.Access.test_timeout_recovery) ... ok
+test_totals (__main__.Access.test_totals) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+
+V05: Partial. Matrix of 36 combinations (5 permits, 31 denials),
+tenant-specific totals, exact projections, expiration, revocation,
+timeout and recovery covered. In-memory fixtures ended with the process.
+No real authentication, database policies, cache propagation, concurrent
+requests, audit persistence or performance tests.
+V06: Independent technical review and publication approval pending.
