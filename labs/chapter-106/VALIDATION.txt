@@ -1,0 +1,28 @@
+Chapter 106 | 2026-12-27 | Draft
+Windows, CPython 3.13.15, SQLite 3.50.4. Two in-memory synthetic databases.
+V01: Checked chapter sections, navigation targets and outline title.
+V02: Compared join, aggregation and attachment behavior with linked primary
+documentation. Hand calculation for A gives 1500 billed and 900 received.
+V03: python -m py_compile lab.py passed. SQL exercised at runtime.
+V04: python -B lab.py in isolated lab directory, exit 0
+raw (5, 2500, 1800)
+orders [('x', 1000, 900, 100), ('y', 500, 0, 500)]
+test_equal_payments_and_unpaid_order (__main__.Settlement.test_equal_payments_and_unpaid_order) ... ok
+test_fanout (__main__.Settlement.test_fanout) ... ok
+test_orphan (__main__.Settlement.test_orphan) ... ok
+test_refund (__main__.Settlement.test_refund) ... ok
+test_release_recovery (__main__.Settlement.test_release_recovery) ... ok
+test_replay (__main__.Settlement.test_replay) ... ok
+test_scope (__main__.Settlement.test_scope) ... ok
+test_unavailable (__main__.Settlement.test_unavailable) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.010s
+
+OK
+
+V05: Partial. Duplicate key rejection, tenant separation, refunds, orphans,
+release mismatch and rollback, detached source covered. Connections closed
+by context manager and unittest cleanup. No remote systems, live access
+policy, concurrent snapshots, scale or distributed recovery tested.
+V06: Independent review and publication approval pending.
