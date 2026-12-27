@@ -5,8 +5,8 @@ Updated 2026-12-27 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 107 / 180 |
-| Local runtime labs | 102 executed; 638 unit tests passed across the 102 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 108 / 180 |
+| Local runtime labs | 103 executed; 647 unit tests passed across the 103 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -224,4 +224,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 107](chapters/107-authorization-and-access-policy-enforcement.md) is drafted. Its [lab evidence](labs/chapter-107/VALIDATION.txt) records eight passing Python tests including 36 access decisions, revocation and timeout recovery. Live integration, independent review and publication approval are pending.
 
-Next: Chapter 108 — Freshness and partial failures.
+[Chapter 108](chapters/108-freshness-and-partial-failures.md) is drafted. Its [lab evidence](labs/chapter-108/VALIDATION.txt) records nine passing Python tests including 606 freshness comparisons, fallback expiry and recovery. Live integration, independent review and publication approval are pending.
+
+Next: Chapter 109 — Semantic layers and data products.

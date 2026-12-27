@@ -1,0 +1,30 @@
+Chapter 108 | 2026-12-27 | Draft
+Windows, Python 3.13.15. Synthetic records and integer clock in memory.
+V01: Checked outline, previous chapter, lab and evidence paths and sections.
+V02: Reviewed freshness, deadlines and retry guidance against linked sources.
+The 60 and 300 second thresholds are exercise assumptions.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+Result(status='fresh', release='r8', age=30, balance=600)
+Result(status='stale', release='r7', age=180, balance=400)
+Result(status='unavailable', release=None, age=None, balance=None)
+test_all_ages (__main__.Reliability.test_all_ages) ... ok
+test_delayed_primary (__main__.Reliability.test_delayed_primary) ... ok
+test_fresh (__main__.Reliability.test_fresh) ... ok
+test_incompatible (__main__.Reliability.test_incompatible) ... ok
+test_missing_payment (__main__.Reliability.test_missing_payment) ... ok
+test_permit_required (__main__.Reliability.test_permit_required) ... ok
+test_recovery (__main__.Reliability.test_recovery) ... ok
+test_wrong_tenant_fallback (__main__.Reliability.test_wrong_tenant_fallback) ... ok
+test_zero_is_data (__main__.Reliability.test_zero_is_data) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.004s
+
+OK
+
+V05: Partial. Checked 606 age/policy combinations, incomplete and incompatible
+pairs, explicit zero, tenant and permission guards, fallback expiry and
+recovery. Fixtures ended with process exit. No live services, actual network
+timeouts, manifest production, distributed clocks or load testing.
+V06: Independent technical review and publication approval pending.
