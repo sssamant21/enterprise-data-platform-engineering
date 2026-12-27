@@ -5,8 +5,8 @@ Updated 2026-12-27 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 108 / 180 |
-| Local runtime labs | 103 executed; 647 unit tests passed across the 103 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 109 / 180 |
+| Local runtime labs | 104 executed; 655 unit tests passed across the 104 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -226,4 +226,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 108](chapters/108-freshness-and-partial-failures.md) is drafted. Its [lab evidence](labs/chapter-108/VALIDATION.txt) records nine passing Python tests including 606 freshness comparisons, fallback expiry and recovery. Live integration, independent review and publication approval are pending.
 
-Next: Chapter 109 — Semantic layers and data products.
+[Chapter 109](chapters/109-semantic-layers-and-data-products.md) is drafted. Its [lab evidence](labs/chapter-109/VALIDATION.txt) records eight passing Python tests including 201 comparisons of versioned settlement metrics. Live integration, independent review and publication approval are pending.
+
+Next: Chapter 110 — Unified patient history retrieval lab.

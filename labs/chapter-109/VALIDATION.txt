@@ -1,0 +1,33 @@
+Chapter 109 | 2026-12-27 | Draft
+Windows, Python 3.13.15. Synthetic orders in memory.
+V01: Checked outline, navigation targets, lab and evidence paths and sections.
+V02: Reviewed grain, additive components, catalog and versioning guidance.
+Manual totals for tenant A are 2/4 and 3/4 on the same four orders.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+1.0.0 store Measure(hits=1, orders=1) 1
+1.0.0 web Measure(hits=1, orders=3) 1/3
+1.0.0 all Measure(hits=2, orders=4) 1/2
+2.0.0 store Measure(hits=1, orders=1) 1
+2.0.0 web Measure(hits=2, orders=3) 2/3
+2.0.0 all Measure(hits=3, orders=4) 3/4
+test_change_equals_credit_share (__main__.Contract.test_change_equals_credit_share) ... ok
+test_duplicate_across_channels (__main__.Contract.test_duplicate_across_channels) ... ok
+test_empty_vs_zero (__main__.Contract.test_empty_vs_zero) ... ok
+test_pinned_definitions (__main__.Contract.test_pinned_definitions) ... ok
+test_reject_and_recover (__main__.Contract.test_reject_and_recover) ... ok
+test_rollup (__main__.Contract.test_rollup) ... ok
+test_scope (__main__.Contract.test_scope) ... ok
+test_unknown_request (__main__.Contract.test_unknown_request) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+OK
+
+V05: Partial. Verified both definitions, channel rollups, 201 credit-share
+comparisons, empty vs zero, tenant scope, missing scope, invalid requests,
+duplicate orders, invalid snapshots and recovery on clean input.
+Fixtures ended with process exit. No live authorization, warehouse, BI,
+catalog, network, performance or production deployment tests.
+V06: Independent technical review and publication approval pending.
