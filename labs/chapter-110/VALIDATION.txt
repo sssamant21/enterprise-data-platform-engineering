@@ -1,0 +1,32 @@
+Chapter 110 | 2026-12-28 UTC | Draft
+Windows, Python 3.13.15. Synthetic administrative events only.
+V01: Checked outline, navigation targets, lab and evidence paths and sections.
+V02: Consulted linked HL7 FHIR R4 4.0.1 and OWASP references. Expected
+sequence from manual fixture reconciliation is e1 revision 2, e2, e3.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+[(10, 'e1', 2, 'registration', ('recent',))]
+[(10, 'e2', 1, 'document', ('archive',)), (19, 'e3', 1, 'appointment', ('recent',))] None
+test_authorization (__main__.History.test_authorization) ... ok
+test_bounds (__main__.History.test_bounds) ... ok
+test_conflict (__main__.History.test_conflict) ... ok
+test_cursor (__main__.History.test_cursor) ... ok
+test_empty (__main__.History.test_empty) ... ok
+test_empty_source (__main__.History.test_empty_source) ... ok
+test_moved_out (__main__.History.test_moved_out) ... ok
+test_order_independence (__main__.History.test_order_independence) ... ok
+test_outage_recovery (__main__.History.test_outage_recovery) ... ok
+test_pages (__main__.History.test_pages) ... ok
+test_replica_origins (__main__.History.test_replica_origins) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.006s
+
+OK
+
+V05: Partial. Checked 50 page sizes, 120 recent input permutations, scope
+changes, release and query mismatch, corrections, replica conflict, empty
+reads, simulated outage and recovery. In-memory fixtures ended on exit.
+No real data, identity service, FHIR server, production authorization,
+persistent audit, concurrent changes, clinical or performance validation.
+V06: Independent technical review and publication approval pending.

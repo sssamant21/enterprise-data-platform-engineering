@@ -1,12 +1,12 @@
 # Manuscript progress
 
-Updated 2026-12-27 | Version 0.1
+Updated 2026-12-28 | Version 0.1
 
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 109 / 180 |
-| Local runtime labs | 104 executed; 655 unit tests passed across the 104 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 110 / 180 |
+| Local runtime labs | 105 executed; 666 unit tests passed across the 105 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -228,4 +228,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 109](chapters/109-semantic-layers-and-data-products.md) is drafted. Its [lab evidence](labs/chapter-109/VALIDATION.txt) records eight passing Python tests including 201 comparisons of versioned settlement metrics. Live integration, independent review and publication approval are pending.
 
-Next: Chapter 110 — Unified patient history retrieval lab.
+[Chapter 110](chapters/110-unified-patient-history-retrieval-lab.md) is drafted. Its [lab evidence](labs/chapter-110/VALIDATION.txt) records eleven passing synthetic timeline tests covering 50 page sizes and 120 input permutations. Live integration, independent review and publication approval are pending.
+
+Next: Chapter 111 — Tenant models and isolation requirements.
