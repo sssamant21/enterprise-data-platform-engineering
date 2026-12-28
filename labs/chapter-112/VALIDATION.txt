@@ -1,0 +1,31 @@
+Chapter 112 | 2026-12-28 UTC | Draft
+Python 3.13.15 on Windows. Synthetic demand and illustrative costs.
+V01: Checked outline, navigation, lab and evidence paths and sections.
+V02: Reviewed architecture guidance and hand-calculated worker counts
+of 3, 5 and 8 for shared, hybrid and dedicated layouts respectively.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+3.13.15
+shared {'ABC': (140, 3)} 360
+hybrid {'AB': (110, 3), 'C': (80, 2)} 600
+dedicated {'A': (90, 3), 'B': (90, 3), 'C': (80, 2)} 960
+test_aligned_bursts (__main__.Placement.test_aligned_bursts) ... ok
+test_coverage (__main__.Placement.test_coverage) ... ok
+test_exclusive (__main__.Placement.test_exclusive) ... ok
+test_hybrid (__main__.Placement.test_hybrid) ... ok
+test_minimum_size (__main__.Placement.test_minimum_size) ... ok
+test_one_failure (__main__.Placement.test_one_failure) ... ok
+test_prices (__main__.Placement.test_prices) ... ok
+test_samples (__main__.Placement.test_samples) ... ok
+test_second_loss_and_recovery (__main__.Placement.test_second_loss_and_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.005s
+
+OK
+
+V05: Partial. Tested assignment and sample rejection, exclusivity rules,
+aligned bursts, one-worker loss, modeled second loss and capacity recovery,
+and 401 demand values. Process exit releases all in-memory fixtures.
+No live isolation, performance, pricing, migration or failover tests.
+V06: Independent technical review and publication approval pending.

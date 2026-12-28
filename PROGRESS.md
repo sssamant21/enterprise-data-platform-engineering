@@ -5,8 +5,8 @@ Updated 2026-12-28 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 111 / 180 |
-| Local runtime labs | 106 executed; 672 unit tests passed across the 106 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 112 / 180 |
+| Local runtime labs | 107 executed; 681 unit tests passed across the 107 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -232,4 +232,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 111](chapters/111-tenant-models-and-isolation-requirements.md) is drafted. Its [lab evidence](labs/chapter-111/VALIDATION.txt) records six passing SQLite tests including 100 interleaved reads, grant revocation and batch rollback. Live integration, independent review and publication approval are pending.
 
-Next: Chapter 112 — Shared versus dedicated infrastructure.
+[Chapter 112](chapters/112-shared-versus-dedicated-infrastructure.md) is drafted. Its [lab evidence](labs/chapter-112/VALIDATION.txt) records nine passing Python tests of worker placement, cost and modeled capacity loss, including 401 demand values. Live integration, independent review and publication approval are pending.
+
+Next: Chapter 113 — Workload characterization and benchmarks.
