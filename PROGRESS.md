@@ -5,8 +5,8 @@ Updated 2026-12-29 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 118 / 180 |
-| Local runtime labs | 113 executed; 729 unit tests passed across the 113 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 119 / 180 |
+| Local runtime labs | 114 executed; 737 unit tests passed across the 114 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -246,4 +246,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 118](chapters/118-redis-sizing.md) is drafted. Its [lab evidence](labs/chapter-118/VALIDATION.txt) records eight passing offline Python tests including 1,717 combinations of hit rate and memory limit. Live Redis integration, independent review and publication approval are pending.
 
-Next: Chapter 119 — Snowflake, S3 and Kafka sizing.
+[Chapter 119](chapters/119-snowflake-s3-and-kafka-sizing.md) is drafted. Its [lab evidence](labs/chapter-119/VALIDATION.txt) records eight passing offline Python tests including 605 batch interval and file size combinations. Live Kafka, S3 and Snowflake integration, independent review and publication approval are pending.
+
+Next: Chapter 120 — Multi-tenant capacity calculator lab.
