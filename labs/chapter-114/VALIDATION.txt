@@ -1,0 +1,48 @@
+Chapter 114 | 2026-12-29 UTC | Draft
+Windows, Python 3.13.15. Synthetic monthly demand, no external services.
+V01: Checked outline, chapter sections, navigation, lab and evidence paths.
+V02: Reviewed planning and forecasting guidance. Manual month 2 demand
+484 exceeds 480 surviving requests/s. Launch storage crosses 450 logical
+GiB in month 4. Both checks agree with the model.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+3.13.15
+growth, MAE, worst underforecast 0 60 70
+growth, MAE, worst underforecast 10 159/80 2
+base month rate retained workers blocks
+0 400.0 270.0 5 2
+1 440.0 300.0 5 2
+2 484.0 331.0 6 3
+3 532.4 364.1 6 3
+4 585.64 400.51 6 3
+5 644.2 440.56 7 3
+6 708.62 484.62 7 4
+breach, start (2, 0) (6, 5)
+launch month rate retained workers blocks
+0 400.0 270.0 5 2
+1 440.0 300.0 5 2
+2 484.0 331.0 6 3
+3 652.4 394.1 7 3
+4 705.64 460.51 7 4
+5 764.2 530.56 8 4
+6 828.62 574.62 8 4
+breach, start (2, 0) (4, 3)
+test_backtest (__main__.Capacity.test_backtest) ... ok
+test_expiry (__main__.Capacity.test_expiry) ... ok
+test_invalid (__main__.Capacity.test_invalid) ... ok
+test_launch (__main__.Capacity.test_launch) ... ok
+test_lead (__main__.Capacity.test_lead) ... ok
+test_minimality (__main__.Capacity.test_minimality) ... ok
+test_start (__main__.Capacity.test_start) ... ok
+test_threshold (__main__.Capacity.test_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.013s
+
+OK
+
+V05: Partial. Tested invalid inputs, expiry, boundary rounding, overdue
+starts, launch effects, backtest arithmetic and 147 sizing cases. In-memory
+fixtures ended on process exit. No live workload, security controls,
+provisioning, recovery drill or production forecast validation.
+V06: Independent technical review and publication approval pending.
