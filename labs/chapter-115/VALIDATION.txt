@@ -1,0 +1,32 @@
+Chapter 115 | 2026-12-29 UTC | Draft
+Windows, Python 3.13.15. Synthetic offline sizing model.
+V01: Checked outline, navigation, chapter sections, lab and evidence paths.
+V02: Reviewed linked MongoDB 8.0 manual pages. Hand calculations for
+base and burst give 2 and 8 hours of catch-up and 1000 and 1300 GiB
+per member. Physical oplog allocation is assumed 1:1 for this exercise.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+3.13.15
+case catchup_h window_h oplog_GiB used_GiB member_GiB fleet_GiB
+base 2 8 96 720 1000 3000
+burst 8 14 336 960 1300 3900
+test_bad_inputs (__main__.Sizing.test_bad_inputs) ... ok
+test_base (__main__.Sizing.test_base) ... ok
+test_burst (__main__.Sizing.test_burst) ... ok
+test_capacity_grid (__main__.Sizing.test_capacity_grid) ... ok
+test_idle (__main__.Sizing.test_idle) ... ok
+test_indexes (__main__.Sizing.test_indexes) ... ok
+test_no_convergence_and_recovery (__main__.Sizing.test_no_convergence_and_recovery) ... ok
+test_threshold (__main__.Sizing.test_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.012s
+
+OK
+
+V05: Partial. Tested invalid inputs, non-convergent and restored apply
+capacity, index growth, rounding and 180 capacity combinations. All
+fixtures ended on process exit. Neither mongod nor mongosh was on PATH.
+No MongoDB instance, real workload, access policy, failover, physical
+disk allocation, replication recovery or restore tests were exercised.
+V06: Independent technical review and publication approval pending.

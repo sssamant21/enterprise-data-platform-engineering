@@ -5,8 +5,8 @@ Updated 2026-12-29 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 114 / 180 |
-| Local runtime labs | 109 executed; 697 unit tests passed across the 109 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 115 / 180 |
+| Local runtime labs | 110 executed; 705 unit tests passed across the 110 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -238,4 +238,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 114](chapters/114-growth-forecasting-and-capacity-models.md) is drafted. Its [lab evidence](labs/chapter-114/VALIDATION.txt) records eight passing Python tests including 147 sizing cases, forecast errors and provisioning triggers. Live integration, independent review and publication approval are pending.
 
-Next: Chapter 115 — MongoDB sizing.
+[Chapter 115](chapters/115-mongodb-sizing.md) is drafted. Its [lab evidence](labs/chapter-115/VALIDATION.txt) records eight passing offline Python tests including 180 sizing combinations and replica catch-up calculations. Live MongoDB integration, independent review and publication approval are pending.
+
+Next: Chapter 116 — PostgreSQL sizing.
