@@ -1,0 +1,41 @@
+Chapter 113 | 2026-12-28 UTC | Draft
+Windows, Python 3.13.15, SQLite 3.50.4. Synthetic in-memory fixtures.
+V01: Checked outline, navigation, lab and evidence paths and sections.
+V02: Reviewed model and measurement references. Hand calculation gives
+five of ten jobs on time per burst. Observed query plans and timings below.
+V03: python -m py_compile lab.py passed. SQL exercised at runtime.
+V04: python -B lab.py in isolated lab directory, exit 0
+3.13.15 3.50.4
+steady (4, 100, 994) burst (40, 50, 940)
+run case count p50_ns p95_ns
+scan SCAN parcels
+index SEARCH parcels USING INDEX route (tenant=? AND ref=?)
+1 scan 200 205400 359900
+1 index 200 3100 8000
+2 index 200 2900 4300
+2 scan 200 251900 278200
+3 scan 200 194300 310800
+3 index 200 3000 6200
+4 index 200 2500 2700
+4 scan 200 180200 270800
+test_burst (__main__.Checks.test_burst) ... ok
+test_drain (__main__.Checks.test_drain) ... ok
+test_empty (__main__.Checks.test_empty) ... ok
+test_incorrect (__main__.Checks.test_incorrect) ... ok
+test_rank (__main__.Checks.test_rank) ... ok
+test_results (__main__.Checks.test_results) ... ok
+test_steady (__main__.Checks.test_steady) ... ok
+test_trace (__main__.Checks.test_trace) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.060s
+
+OK
+
+V05: Partial. Eight tests cover ranks, empty input, queue timing and drain,
+invalid traces, expected rows and incorrect result detection. Databases
+closed by context managers. Four rounds x two cases x 200 measured calls,
+plus 200 warm-ups per case. Timings vary with host and runtime. No external
+load generator, network, concurrent writers, storage I/O benchmark, live
+failure injection or sustained service capacity test.
+V06: Independent technical review and publication approval pending.

@@ -5,8 +5,8 @@ Updated 2026-12-28 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 112 / 180 |
-| Local runtime labs | 107 executed; 681 unit tests passed across the 107 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 113 / 180 |
+| Local runtime labs | 108 executed; 689 unit tests passed across the 108 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -234,4 +234,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 112](chapters/112-shared-versus-dedicated-infrastructure.md) is drafted. Its [lab evidence](labs/chapter-112/VALIDATION.txt) records nine passing Python tests of worker placement, cost and modeled capacity loss, including 401 demand values. Live integration, independent review and publication approval are pending.
 
-Next: Chapter 113 — Workload characterization and benchmarks.
+[Chapter 113](chapters/113-workload-characterization-and-benchmarks.md) is drafted. Its [lab evidence](labs/chapter-113/VALIDATION.txt) records eight passing tests, two synthetic queue traces and 1,600 timed SQLite lookups. Live integration, independent review and publication approval are pending.
+
+Next: Chapter 114 — Growth forecasting and capacity models.
