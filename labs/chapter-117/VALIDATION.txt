@@ -1,0 +1,33 @@
+Chapter 117 | 2026-12-29 UTC | Draft
+Windows, Python 3.13.15. Synthetic three-zone placement model.
+V01: Checked outline, navigation targets, lab and evidence paths and sections.
+V02: Reviewed linked Elasticsearch 8.19 documentation. Manual check:
+21 groups, 42 copies, 14 copies lost, 560 GiB transferred at 160 MiB/s
+gives 3584 seconds. Equal shard sizes and unrestricted eligible nodes assumed.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+3.13.15
+days primaries/day GiB/shard slots normal/zone resilient/zone seconds
+7 3 40 8 2 3 3584
+8 3 40 8 2 3 4096
+9 3 40 8 3 4 4608
+test_bandwidth (__main__.Tier.test_bandwidth) ... ok
+test_base (__main__.Tier.test_base) ... ok
+test_invalid (__main__.Tier.test_invalid) ... ok
+test_layout_grid (__main__.Tier.test_layout_grid) ... ok
+test_recovery (__main__.Tier.test_recovery) ... ok
+test_retention (__main__.Tier.test_retention) ... ok
+test_rounding (__main__.Tier.test_rounding) ... ok
+test_steady_only (__main__.Tier.test_steady_only) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.043s
+
+OK
+
+V05: Partial. Checked 100 group counts under healthy placement and
+three modeled zone losses, retention thresholds, invalid inputs and
+transfer arithmetic. Fixtures released on process exit. Elasticsearch
+was not found on PATH. No live allocation, load, security, snapshot
+restore or failure drill was performed.
+V06: Independent technical review and publication approval pending.
