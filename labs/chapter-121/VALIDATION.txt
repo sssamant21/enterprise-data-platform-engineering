@@ -1,0 +1,30 @@
+Chapter 121 | 2026-12-29 UTC | Draft
+Windows, Python 3.13.15. Synthetic defensive control register.
+V01: Checked outline, navigation targets, lab and evidence paths and sections.
+V02: Reviewed OWASP threat modeling guidance, NIST SP 800-207 and CSF 2.0.
+Dependency counts and 30-day evidence window are local exercise choices.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+3.13.15
+baseline ()
+shared ('gap prevent',)
+expired ('gap detect', 'refresh receipt')
+test_age (__main__.Register.test_age) ... ok
+test_complete (__main__.Register.test_complete) ... ok
+test_grid (__main__.Register.test_grid) ... ok
+test_metadata (__main__.Register.test_metadata) ... ok
+test_missing (__main__.Register.test_missing) ... ok
+test_order (__main__.Register.test_order) ... ok
+test_recheck (__main__.Register.test_recheck) ... ok
+test_shared_dependency (__main__.Register.test_shared_dependency) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
+
+V05: Partial. Checked missing and stale records, invalid metadata, shared
+dependencies, simulated recheck and 32 combinations of flags and dependency
+assignments. Fixtures ended on exit. No live security controls, incident
+response or operational independence were evaluated.
+V06: Independent technical review and publication approval pending.
