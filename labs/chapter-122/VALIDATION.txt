@@ -1,0 +1,33 @@
+Chapter 122 | 2026-12-30 UTC | Draft
+Windows, Python 3.13.15. Synthetic delegated export decisions.
+V01: Checked outline, chapter sections, navigation, lab and evidence paths.
+V02: Reviewed NIST identity guidance, OpenID Connect Core, RFC 8693 and
+OWASP authorization guidance. Reapproval policy is an exercise assumption.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+3.13.15
+original permit
+unavailable hold
+revoked deny_grant
+old job after regrant deny_grant
+new approval permit
+test_actor (__main__.Delegation.test_actor) ... ok
+test_delivery_recheck (__main__.Delegation.test_delivery_recheck) ... ok
+test_issuer_scope (__main__.Delegation.test_issuer_scope) ... ok
+test_matrix (__main__.Delegation.test_matrix) ... ok
+test_outage (__main__.Delegation.test_outage) ... ok
+test_regrant (__main__.Delegation.test_regrant) ... ok
+test_scope (__main__.Delegation.test_scope) ... ok
+test_window (__main__.Delegation.test_window) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+
+V05: Partial. Checked issuer scope, actor, route, grant replacement,
+missing records, outage and time boundaries. The matrix covered 108
+combinations with two permits. Fixtures ended on process exit.
+No live identity services, credential processing, policy propagation,
+durable job storage or actual delivery controls were tested.
+V06: Independent technical review and publication approval pending.

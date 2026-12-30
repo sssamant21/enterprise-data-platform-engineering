@@ -1,12 +1,12 @@
 # Manuscript progress
 
-Updated 2026-12-29 | Version 0.1
+Updated 2026-12-30 | Version 0.1
 
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 121 / 180 |
-| Local runtime labs | 116 executed; 753 unit tests passed across the 116 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 122 / 180 |
+| Local runtime labs | 117 executed; 761 unit tests passed across the 117 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -252,4 +252,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 121](chapters/121-threat-modeling-and-defense-in-depth.md) is drafted. Its [lab evidence](labs/chapter-121/VALIDATION.txt) records eight passing offline Python tests including 32 control register scenarios. Live enforcement checks, independent review and publication approval are pending.
 
-Next: Chapter 122 — Identity, authentication and authorization.
+[Chapter 122](chapters/122-identity-authentication-and-authorization.md) is drafted. Its [lab evidence](labs/chapter-122/VALIDATION.txt) records eight passing offline Python tests including 108 delegated access decisions. Live identity integration, independent review and publication approval are pending.
+
+Next: Chapter 123 — Encryption and key management.
