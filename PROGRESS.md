@@ -5,8 +5,8 @@ Updated 2026-12-30 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 122 / 180 |
-| Local runtime labs | 117 executed; 761 unit tests passed across the 117 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 123 / 180 |
+| Local runtime labs | 118 executed; 769 unit tests passed across the 118 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -254,4 +254,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 122](chapters/122-identity-authentication-and-authorization.md) is drafted. Its [lab evidence](labs/chapter-122/VALIDATION.txt) records eight passing offline Python tests including 108 delegated access decisions. Live identity integration, independent review and publication approval are pending.
 
-Next: Chapter 123 — Encryption and key management.
+[Chapter 123](chapters/123-encryption-and-key-management.md) is drafted. Its [lab evidence](labs/chapter-123/VALIDATION.txt) records eight passing Node.js Web Crypto tests including historical reads, context checks and key rewrapping. Managed KMS integration, independent review and publication approval are pending.
+
+Next: Chapter 124 — Network isolation and private connectivity.

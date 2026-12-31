@@ -1,0 +1,71 @@
+Chapter 123 | 2026-12-30 UTC | Draft
+Windows, Node.js v24.24.0, OpenSSL 3.5.10. Built-in Web Crypto only.
+V01: Checked outline, navigation targets, lab and evidence paths and sections.
+V02: Reviewed linked NIST, RFC, AWS and Web Crypto references. Local
+rotation switches named wrapping keys. No managed service was invoked.
+V03: node --check lab.cjs passed.
+V04: node --test --test-reporter=tap lab.cjs in isolated directory, exit 0
+TAP version 13
+# Subtest: authorized fixture round trip
+ok 1 - authorized fixture round trip
+  ---
+  duration_ms: 32.4751
+  type: 'test'
+  ...
+# Subtest: expected context must match
+ok 2 - expected context must match
+  ---
+  duration_ms: 7.6556
+  type: 'test'
+  ...
+# Subtest: required context
+ok 3 - required context
+  ---
+  duration_ms: 2.411
+  type: 'test'
+  ...
+# Subtest: new writes use the new key and old records remain readable
+ok 4 - new writes use the new key and old records remain readable
+  ---
+  duration_ms: 3.2377
+  type: 'test'
+  ...
+# Subtest: rewrap preserves payload and leaves original intact
+ok 5 - rewrap preserves payload and leaves original intact
+  ---
+  duration_ms: 2.676
+  type: 'test'
+  ...
+# Subtest: missing key is a hard failure, original ring still works
+ok 6 - missing key is a hard failure, original ring still works
+  ---
+  duration_ms: 3.5218
+  type: 'test'
+  ...
+# Subtest: duplicate reference rejected
+ok 7 - duplicate reference rejected
+  ---
+  duration_ms: 2.0127
+  type: 'test'
+  ...
+# Subtest: no write without active key
+ok 8 - no write without active key
+  ---
+  duration_ms: 1.3796
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 431.4223
+
+V05: Partial. Checked round trip, context handling, key selection,
+rewrapping and historical reads, missing and duplicate key references.
+Generated keys and records remained process-local. No secure erasure,
+durable restore, KMS policies or concurrent rotation were tested.
+V06: Independent technical review and publication approval pending.
