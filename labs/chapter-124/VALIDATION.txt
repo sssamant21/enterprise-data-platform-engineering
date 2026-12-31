@@ -1,0 +1,30 @@
+Chapter 124 | 2026-12-31 UTC | Draft
+Windows, Python 3.13.15. Synthetic offline deployment-readiness review.
+V01: Checked outline, chapter sections, navigation, lab and evidence paths.
+V02: Reviewed NIST SP 800-207, AWS PrivateLink and Azure Private Endpoint
+guidance and RFC 9525. The two-zone and freshness rules are illustrative.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+3.13.15
+baseline ready
+shared resolver degraded
+unknown public policy hold
+test_baseline (__main__.Readiness.test_baseline) ... ok
+test_endpoint (__main__.Readiness.test_endpoint) ... ok
+test_freshness (__main__.Readiness.test_freshness) ... ok
+test_inventory (__main__.Readiness.test_inventory) ... ok
+test_matrix (__main__.Readiness.test_matrix) ... ok
+test_public_policy (__main__.Readiness.test_public_policy) ... ok
+test_recovery (__main__.Readiness.test_recovery) ... ok
+test_shared_resolver (__main__.Readiness.test_shared_resolver) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.008s
+
+OK
+
+V05: Partial. Checked stale evidence, inventory validation, shared resolver,
+public policy confirmation and simulated recovery. The 512 cases yielded
+1 ready, 30 degraded and 481 hold decisions. Fixtures ended on exit.
+No network requests, live policy checks or failover drills were performed.
+V06: Independent technical review and publication approval pending.
