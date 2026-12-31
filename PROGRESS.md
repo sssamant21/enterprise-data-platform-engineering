@@ -5,8 +5,8 @@ Updated 2026-12-31 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 124 / 180 |
-| Local runtime labs | 119 executed; 777 unit tests passed across the 119 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 125 / 180 |
+| Local runtime labs | 120 executed; 785 unit tests passed across the 120 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -258,4 +258,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 124](chapters/124-network-isolation-and-private-connectivity.md) is drafted. Its [lab evidence](labs/chapter-124/VALIDATION.txt) records eight passing offline Python tests including 512 deployment readiness scenarios. Live connectivity checks, independent review and publication approval are pending.
 
-Next: Chapter 125 — Sensitive data classification and minimization.
+[Chapter 125](chapters/125-sensitive-data-classification-and-minimization.md) is drafted. Its [lab evidence](labs/chapter-125/VALIDATION.txt) records eight passing offline Python tests including 210 nonempty staffing groups and an empty case. Live integration, independent review and publication approval are pending.
+
+Next: Chapter 126 — Auditability and lineage.
