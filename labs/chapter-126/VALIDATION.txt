@@ -1,0 +1,31 @@
+Chapter 126 | 2026-12-31 UTC | Draft
+Windows, Python 3.13.15. Synthetic offline audit and lineage reconciliation.
+V01: Checked outline, navigation targets, chapter sections, lab and evidence paths.
+V02: Reviewed W3C PROV-DM, OpenLineage, OWASP logging and NIST SP 800-92.
+Manual trace: parcels@7 reaches two derived versions and one served event.
+The shared roster reaches four derived versions and two served events.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+3.13.15
+parcels@7 ['counts@1', 'staffing@1'] {'served': ['e1'], 'denied': ['e2'], 'unknown': []}
+roster@2 ['counts@1', 'counts@2', 'staffing@1', 'staffing@2'] {'served': ['e1', 'e3'], 'denied': ['e2'], 'unknown': []}
+test_ambiguous (__main__.Evidence.test_ambiguous) ... ok
+test_cycle (__main__.Evidence.test_cycle) ... ok
+test_missing_then_recovered (__main__.Evidence.test_missing_then_recovered) ... ok
+test_order (__main__.Evidence.test_order) ... ok
+test_replay (__main__.Evidence.test_replay) ... ok
+test_scope_and_outcomes (__main__.Evidence.test_scope_and_outcomes) ... ok
+test_shared_root (__main__.Evidence.test_shared_root) ... ok
+test_unknown (__main__.Evidence.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.012s
+
+OK
+
+V05: Partial. Checked 576 arrival order combinations, tenant scope,
+duplicate and conflicting evidence, uncertain outcomes, unresolved inputs,
+cycles and recovery after restoring a missing record. Fixtures ended on exit.
+No durable ledger, live authorization, transport recovery, scale or
+cross-system completeness tests ran.
+V06: Independent technical review and publication approval pending.
