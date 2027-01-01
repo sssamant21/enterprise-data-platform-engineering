@@ -1,0 +1,31 @@
+Chapter 130 | 2027-01-01 UTC | Draft
+Windows, Python 3.13.15. Synthetic offline evidence snapshots only.
+V01: Checked outline, navigation targets, chapter sections, lab and evidence paths.
+V02: Reviewed NIST SP 800-53A Rev. 5, OSCAL assessment material and OWASP
+guidance. Nine controls, age limits and outcome rules are local assumptions.
+Manual reconciliation at minute 100: six passing, one failure, two gaps.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+3.13.15
+100 ('block', ('network',), (('identity', 'stale'), ('fields', 'missing')))
+101 ('hold', (), (('identity', 'stale'), ('fields', 'missing')))
+102 ('ready_for_review', (), ())
+test_conflict (__main__.Acceptance.test_conflict) ... ok
+test_expiry (__main__.Acceptance.test_expiry) ... ok
+test_findings (__main__.Acceptance.test_findings) ... ok
+test_invalid (__main__.Acceptance.test_invalid) ... ok
+test_reassessment (__main__.Acceptance.test_reassessment) ... ok
+test_scope (__main__.Acceptance.test_scope) ... ok
+test_sources (__main__.Acceptance.test_sources) ... ok
+test_subsets (__main__.Acceptance.test_subsets) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.009s
+
+OK
+
+V05: Partial. Tested 512 evidence subsets, scope, evidence age, source labels,
+malformed and conflicting records, replay and synthetic reassessment.
+In-memory fixtures ended at exit. No underlying chapter labs, producer
+authentication, deployment, live controls or compliance assessment ran.
+V06: Independent technical review and publication approval pending.
