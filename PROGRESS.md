@@ -5,8 +5,8 @@ Updated 2026-12-31 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 126 / 180 |
-| Local runtime labs | 121 executed; 793 unit tests passed across the 121 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 127 / 180 |
+| Local runtime labs | 122 executed; 801 unit tests passed across the 122 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -262,4 +262,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 126](chapters/126-auditability-and-lineage.md) is drafted. Its [lab evidence](labs/chapter-126/VALIDATION.txt) records eight passing offline Python tests including 576 run and event arrival orders. Live integration, independent review and publication approval are pending.
 
-Next: Chapter 127 — Data retention, erasure and legal holds.
+[Chapter 127](chapters/127-data-retention-erasure-and-legal-holds.md) is drafted. Its [lab evidence](labs/chapter-127/VALIDATION.txt) records eight passing offline Python tests including 36 read-only disposition scenarios. Live enforcement, independent review and publication approval are pending.
+
+Next: Chapter 128 — Regulatory requirements and control mapping.

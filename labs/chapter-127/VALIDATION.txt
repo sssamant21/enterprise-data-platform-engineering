@@ -1,0 +1,30 @@
+Chapter 127 | 2026-12-31 UTC | Draft
+Windows, Python 3.13.15. Synthetic disposition metadata only.
+V01: Checked outline, navigation targets, chapter sections, lab and evidence paths.
+V02: Reviewed GDPR text, US Federal Rule of Civil Procedure 37(e) and
+S3 Object Lock guidance. Local preview rules are fictional. Manual totals:
+five in scope, two candidates, one preserved, one restricted, one retained.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+3.13.15
+preview only {'backup@1': 'restricted', 'index@1': 'candidate', 'report@1': 'candidate', 'report@2': 'preserve', 'report@3': 'retain'}
+test_inventory (__main__.Planning.test_inventory) ... ok
+test_limit (__main__.Planning.test_limit) ... ok
+test_matrix (__main__.Planning.test_matrix) ... ok
+test_overlap (__main__.Planning.test_overlap) ... ok
+test_refresh (__main__.Planning.test_refresh) ... ok
+test_repeat (__main__.Planning.test_repeat) ... ok
+test_review_only (__main__.Planning.test_review_only) ... ok
+test_scope (__main__.Planning.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+
+V05: Partial. Checked review authorization, scope limit, duplicate and
+missing metadata, overlapping holds, stale generation and refreshed
+evidence, deterministic ordering and 36 policy combinations. No storage
+adapter or deletion path. Fixtures ended on exit. No live hold controls,
+erasure, restore or legal compliance checks performed.
+V06: Independent technical review and publication approval pending.
