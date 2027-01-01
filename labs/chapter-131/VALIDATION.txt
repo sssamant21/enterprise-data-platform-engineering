@@ -1,0 +1,29 @@
+Chapter 131 | 2027-01-01 UTC | Draft
+Windows, Python 3.13.15. Synthetic offline availability model.
+V01: Checked outline, navigation targets, chapter sections, lab and evidence paths.
+V02: Reviewed Google SRE guidance and AWS fault isolation documentation.
+Manual calculation: 540 x 20 + 60 x 120 = 18000 missed requests.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+3.13.15
+50 18000 99.910% 2000
+60 7200 99.964% 12800
+test_budget (__main__.Reliability.test_budget) ... ok
+test_grid (__main__.Reliability.test_grid) ... ok
+test_healthy (__main__.Reliability.test_healthy) ... ok
+test_invalid (__main__.Reliability.test_invalid) ... ok
+test_overlap (__main__.Reliability.test_overlap) ... ok
+test_recovery (__main__.Reliability.test_recovery) ... ok
+test_repeated_signal (__main__.Reliability.test_repeated_signal) ... ok
+test_weighting (__main__.Reliability.test_weighting) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.026s
+
+OK
+
+V05: Partial. Tested overlap, duplicate signals, modeled recovery, traffic
+weighting, budget boundaries, invalid inputs and 3216 state/rate cases.
+Fixtures ended on exit. No live failover, latency, access enforcement,
+monitoring or load tests were performed.
+V06: Independent technical review and publication approval pending.

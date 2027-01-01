@@ -5,8 +5,8 @@ Updated 2027-01-01 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 130 / 180 |
-| Local runtime labs | 125 executed; 825 unit tests passed across the 125 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 131 / 180 |
+| Local runtime labs | 126 executed; 833 unit tests passed across the 126 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -270,4 +270,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 130](chapters/130-security-and-governance-acceptance-lab.md) is drafted. Its [lab evidence](labs/chapter-130/VALIDATION.txt) records eight passing offline Python tests including 512 evidence subsets and three synthetic review decisions. Live control assessment, independent review and publication approval are pending.
 
-Next: Chapter 131 — Failure domains and availability targets.
+[Chapter 131](chapters/131-failure-domains-and-availability-targets.md) is drafted. Its [lab evidence](labs/chapter-131/VALIDATION.txt) records eight passing offline Python tests including 3,216 combinations of failure states and request rates. Live failover, independent review and publication approval are pending.
+
+Next: Chapter 132 — RPO, RTO and recovery dependencies.
