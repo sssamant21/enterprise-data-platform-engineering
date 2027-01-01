@@ -1,0 +1,33 @@
+Chapter 129 | 2027-01-01 UTC | Draft
+Windows, Python 3.13.15. Fictional task assignments and roster.
+V01: Checked outline, navigation targets, chapter sections, lab and evidence paths.
+V02: Reviewed UK government data ownership and quality guidance and
+NIST SP 800-53 Rev. 5. Matrix rules are illustrative local policy.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: Initial test_vacancy expectation omitted the informed owner on the
+repair row. Corrected that expected result after checking the matrix.
+Final python -B lab.py in isolated lab directory, exit 0
+3.13.15
+normal []
+vacancy [('define', 'vacant owner'), ('release', 'vacant owner'), ('repair', 'vacant owner')]
+conflict [('release', 'separate duties')]
+alternate []
+test_accountability (__main__.Governance.test_accountability) ... ok
+test_baseline (__main__.Governance.test_baseline) ... ok
+test_consultation (__main__.Governance.test_consultation) ... ok
+test_duplicate_role (__main__.Governance.test_duplicate_role) ... ok
+test_grid (__main__.Governance.test_grid) ... ok
+test_missing_task (__main__.Governance.test_missing_task) ... ok
+test_reassignment (__main__.Governance.test_reassignment) ... ok
+test_vacancy (__main__.Governance.test_vacancy) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.003s
+
+OK
+
+V05: Partial. Checked missing tasks, duplicate roles, vacancies,
+consultation routing, reassignment, separation and 48 combinations.
+Fixtures ended on exit. No directory, access rights, actual consultation,
+notification or live delegation checks ran.
+V06: Independent technical review and publication approval pending.
