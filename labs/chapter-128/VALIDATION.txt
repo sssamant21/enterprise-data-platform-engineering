@@ -1,0 +1,32 @@
+Chapter 128 | 2026-12-31 UTC | Draft
+Windows, Python 3.13.15. Synthetic offline control mapping exercise.
+V01: Checked outline, navigation targets, chapter sections, lab and evidence paths.
+V02: Reviewed GDPR Articles 5 and 25, NIST SP 800-53 and 800-53A Rev. 5,
+and OSCAL assessment material. The partial mappings are illustrative.
+Manual check: six expected observations, eight links, three unsupported.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+3.13.15
+minimum api covered
+minimum csv (('fields', 'missing'),)
+defaults api covered
+defaults csv (('fields', 'missing'), ('scope', 'failed'))
+test_case (__main__.Mapping.test_case) ... ok
+test_conflict (__main__.Mapping.test_conflict) ... ok
+test_empty (__main__.Mapping.test_empty) ... ok
+test_grid (__main__.Mapping.test_grid) ... ok
+test_metadata (__main__.Mapping.test_metadata) ... ok
+test_reassessment (__main__.Mapping.test_reassessment) ... ok
+test_release (__main__.Mapping.test_release) ... ok
+test_replay (__main__.Mapping.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.026s
+
+OK
+
+V05: Partial. Checked absent, prior-release and conflicting records,
+duplicate replay, metadata validation, reassessment and 729 combinations.
+Fixtures ended on exit. No live service, legal determination, evidence
+authentication or operational compliance assessment was performed.
+V06: Independent technical review and publication approval pending.
