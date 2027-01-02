@@ -1,0 +1,32 @@
+Chapter 132 | 2027-01-02 UTC | Draft
+Windows, Python 3.13.15. Synthetic offline recovery model.
+V01: Checked outline, navigation targets, chapter sections, lab and evidence paths.
+V02: Reviewed NIST RPO/RTO definitions, contingency planning reference and AWS
+recovery objective guidance. Hand check: r2 gap 600 - 588 = 12 minutes,
+baseline longest path 4 + 6 + 8 + 20 + 9 + 5 = 52 minutes.
+V03: python -m py_compile lab.py passed. No SQL or shell scripts.
+V04: python -B lab.py in isolated lab directory, exit 0
+3.13.15
+baseline r2 12 52 True True
+older r1 30 52 False True
+delay r2 12 64 True False
+boundary r2 12 60 True True
+test_base (__main__.Recovery.test_base) ... ok
+test_graph_errors (__main__.Recovery.test_graph_errors) ... ok
+test_grid (__main__.Recovery.test_grid) ... ok
+test_independent_goals (__main__.Recovery.test_independent_goals) ... ok
+test_invalid_manifests (__main__.Recovery.test_invalid_manifests) ... ok
+test_order (__main__.Recovery.test_order) ... ok
+test_point_boundary (__main__.Recovery.test_point_boundary) ... ok
+test_recovery (__main__.Recovery.test_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.050s
+
+OK
+
+V05: Partial. Tested invalid manifests, missing dependencies, cycles,
+independent target failures, boundary timing and 961 schedule combinations.
+Fixtures ended on exit. No live restore, access checks, failover or
+capacity validation was performed.
+V06: Independent technical review and publication approval pending.
