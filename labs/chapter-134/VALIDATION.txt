@@ -1,0 +1,19 @@
+Chapter 134 | 2027-01-02 UTC | Draft
+Windows, Python 3.13.15, SQLite 3.50.4. Private in-memory databases.
+V01: Checked outline, chapter sections, navigation and lab paths.
+V02: Reviewed PostgreSQL 17 archiving, dumps, backup verification and incremental reconstruction, Python sqlite3 backup and SQLite integrity checks.
+V03: python -m py_compile lab.py passed. Embedded SQL exercised at runtime. No separate shell scripts or configuration.
+V04: python -B lab.py in isolated lab directory, exit 0
+Python 3.13.15 SQLite 3.50.4
+Recovered rows and cents (4, 3000)
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.006s
+
+OK
+
+V05: Partial. SQLite backup and restore, replay boundaries, missing and duplicate events, wrong carrier and overshoot tested.
+python -B -c "import lab; lab.drill(((3, 'B', 300), lab.LOG[1]))"
+Expected rejection observed, exit 1, ValueError: receipts
+Connections closed by context managers. No durable database files. No PostgreSQL PITR, external storage, key or service recovery tests.
+V06: Independent technical review and publication approval pending.
