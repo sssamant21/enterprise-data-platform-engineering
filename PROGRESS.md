@@ -5,8 +5,8 @@ Updated 2027-01-02 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 134 / 180 |
-| Local runtime labs | 129 executed; 857 unit tests passed across the 129 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 135 / 180 |
+| Local runtime labs | 130 executed; 865 unit tests passed across the 130 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -278,4 +278,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 134](chapters/134-backup-strategy-and-recovery-validation.md) is drafted. Its [lab evidence](labs/chapter-134/VALIDATION.txt) records eight passing SQLite backup, replay and reconciliation tests and an expected wrong-carrier rejection. PostgreSQL recovery drills, independent review and publication approval are pending.
 
-Next: Chapter 135 — Cross-region recovery design.
+[Chapter 135](chapters/135-cross-region-recovery-design.md) is drafted. Its [lab evidence](labs/chapter-135/VALIDATION.txt) records eight passing offline Python tests including 400 queue drain simulations. Regional recovery drills, independent review and publication approval are pending.
+
+Next: Chapter 136 — Consistency and split-brain protection.
