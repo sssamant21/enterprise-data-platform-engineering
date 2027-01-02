@@ -5,8 +5,8 @@ Updated 2027-01-02 | Version 0.1
 | Item | Status |
 |---|---|
 | Master outline | 180 chapter titles across 18 parts |
-| Draft manuscripts | 136 / 180 |
-| Local runtime labs | 131 executed; 873 unit tests passed across the 131 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
+| Draft manuscripts | 137 / 180 |
+| Local runtime labs | 132 executed; 881 unit tests passed across the 132 labs. Chapters 050 and 060 each passed four additional offline checks, 070 passed five, and 080 and 090 each passed seven. Live MongoDB, PostgreSQL, Elasticsearch, Redis, Snowflake and S3 integration pending |
 | Independent technical review | Pending |
 | Publication-approved chapters | 0 / 180 |
 
@@ -282,4 +282,6 @@ Chapter 001: local link checks and Python execution completed; see [lab evidence
 
 [Chapter 136](chapters/136-consistency-and-split-brain-protection.md) is drafted. Its [lab evidence](labs/chapter-136/VALIDATION.txt) records eight passing offline Python tests including 120 delivery orders across a writer handoff. Live partition tests, independent review and publication approval are pending.
 
-Next: Chapter 137 — Pipeline replay and reconciliation.
+[Chapter 137](chapters/137-pipeline-replay-and-reconciliation.md) is drafted. Its [lab evidence](labs/chapter-137/VALIDATION.txt) records eight passing SQLite replay and reconciliation tests including rollback at five interruption points. Broker integration, independent review and publication approval are pending.
+
+Next: Chapter 138 — Application degraded-mode behavior.
